@@ -99,7 +99,7 @@
     "en": "Chernivtsi region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-11-29T19:14:34Z",
+   "updatedAt": "2026-11-29T19:35:34Z",
    "days": [
     "2026-11-29"
    ]
@@ -199,7 +199,7 @@
     "en": "Ternopil region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-11-29T18:49:37Z",
+   "updatedAt": "2026-11-29T19:35:34Z",
    "days": [
     "2026-11-29",
     "2026-11-30"
@@ -277,9 +277,10 @@
     "en": "Kyiv city"
    },
    "source": "yasno",
-   "updatedAt": "2026-11-28T22:07:35Z",
+   "updatedAt": "2026-11-29T19:35:34Z",
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ]
   }
  ]
