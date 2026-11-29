@@ -2,7 +2,7 @@
 import json
 import os
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 from . import regions, sources
 
@@ -10,6 +10,17 @@ ATTRIBUTION = ("Schedules are collected from public sources (listed in 'sources'
                "ones. Wattlo is not an official service.")
 # a source is usable if it has today for at least this part of the region's queues
 MIN_COVERAGE = 0.8
+# Some operators publish the schedule of a day only after midnight (Kharkiv: about 03:00). Until this hour (Kyiv)
+# a region whose last day is yesterday is waiting for the new day, which is not a failure of ours.
+ROLLOVER_GRACE_HOUR = 4
+
+
+def waiting_for_new_day(previous, now: datetime) -> bool:
+    """No source has today yet, the file has nothing newer than yesterday, and it is early in the morning."""
+    local = now.astimezone(sources.KYIV)
+    days = (previous or {}).get("days") or {}
+    yesterday = (local.date() - timedelta(days=1)).isoformat()
+    return local.hour < ROLLOVER_GRACE_HOUR and bool(days) and max(days) == yesterday
 
 
 def covers_today(result, region, today: str) -> bool:
@@ -121,7 +132,10 @@ def run(out_dir: str, site_dir: str = None, fetcher=sources.fetch, now: datetime
             doc["sources"] = report
             doc["source"] = None
             served = bool(previous) and today in (previous.get("days") or {})
-            failing += 0 if served else 1
+            if not served and waiting_for_new_day(previous, now):
+                print(f"{region.slug}: no schedule of the new day yet (the operator publishes it later)", file=sys.stderr)
+            else:
+                failing += 0 if served else 1
         else:
             doc = region_file(region, primary, result, report, previous, now)
             if changes is not None and changed_queues(previous, doc):

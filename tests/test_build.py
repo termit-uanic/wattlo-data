@@ -119,6 +119,29 @@ class Files(unittest.TestCase):
             self.assertIn(TODAY, doc["days"])
             self.assertIsNone(doc["source"])
 
+    def test_early_after_midnight_a_region_waiting_for_the_new_day_is_not_failing(self):
+        down = {"on": False}
+        def fetch(source, region, now=None):
+            if down["on"]:
+                raise sources.SourceError("down")
+            return result(region)
+        with tempfile.TemporaryDirectory() as out:
+            self.assertEqual(build.run(out, None, fetch, NOW), 0)
+            down["on"] = True
+            # 00:30 Kyiv of the next day: the last day in the files is yesterday, nobody has today yet
+            just_after_midnight = datetime(2026, 11, 21, 22, 30, tzinfo=timezone.utc)
+            self.assertEqual(build.run(out, None, fetch, just_after_midnight), 0)
+            # at 05:00 Kyiv it is no longer early: a region that is still without today fails
+            morning = datetime(2026, 11, 22, 3, 0, tzinfo=timezone.utc)
+            self.assertEqual(build.run(out, None, fetch, morning), 22)
+
+    def test_waiting_needs_a_file_whose_last_day_is_yesterday(self):
+        night = datetime(2026, 11, 21, 22, 30, tzinfo=timezone.utc)  # 00:30 on the 22nd, Kyiv
+        self.assertTrue(build.waiting_for_new_day({"days": {"2026-11-21": {}}}, night))
+        self.assertFalse(build.waiting_for_new_day({"days": {"2026-11-20": {}}}, night))  # older: something is wrong
+        self.assertFalse(build.waiting_for_new_day({"days": {}}, night))
+        self.assertFalse(build.waiting_for_new_day(None, night))
+
 
 if __name__ == "__main__":
     unittest.main()
