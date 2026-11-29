@@ -44,7 +44,7 @@
     "en": "Odesa region"
    },
    "source": "dtek_data",
-   "updatedAt": "2026-11-29T03:49:35Z",
+   "updatedAt": "2026-11-29T04:35:34Z",
    "days": [
     "2026-11-29"
    ]
@@ -67,7 +67,7 @@
     "uk": "Черкаська область",
     "en": "Cherkasy region"
    },
-   "source": "oe_data",
+   "source": "bezsvitla",
    "updatedAt": "2026-11-28T22:00:39Z",
    "days": [
     "2026-11-29"
@@ -91,7 +91,7 @@
     "uk": "Чернівецька область",
     "en": "Chernivtsi region"
    },
-   "source": null,
+   "source": "bezsvitla",
    "updatedAt": "2026-11-29T04:21:40Z",
    "days": [
     "2026-11-29"
