@@ -96,7 +96,7 @@
     "en": "Chernivtsi region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-11-29T14:49:36Z",
+   "updatedAt": "2026-11-29T18:55:42Z",
    "days": [
     "2026-11-29"
    ]
@@ -221,9 +221,10 @@
     "en": "Volyn region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-11-29T14:56:41Z",
+   "updatedAt": "2026-11-29T18:55:42Z",
    "days": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
    ]
   },
   {
