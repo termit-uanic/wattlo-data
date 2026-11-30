@@ -104,7 +104,7 @@
     "en": "Ivano-Frankivsk region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-11-30T13:21:36Z",
+   "updatedAt": "2026-11-30T17:56:35Z",
    "days": [
     "2026-11-30"
    ]
@@ -128,7 +128,7 @@
     "en": "Kirovohrad region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-11-30T16:14:37Z",
+   "updatedAt": "2026-11-30T17:56:35Z",
    "days": [
     "2026-11-30"
    ]
@@ -188,9 +188,10 @@
     "en": "Ternopil region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-11-30T16:35:36Z",
+   "updatedAt": "2026-11-30T17:56:35Z",
    "days": [
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-01"
    ]
   },
   {
@@ -200,7 +201,7 @@
     "en": "Vinnytsia region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-11-30T17:49:36Z",
+   "updatedAt": "2026-11-30T17:56:35Z",
    "days": [
     "2026-11-30",
     "2026-12-01"
@@ -213,7 +214,7 @@
     "en": "Volyn region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-11-30T16:21:46Z",
+   "updatedAt": "2026-11-30T17:56:35Z",
    "days": [
     "2026-11-30"
    ]
