@@ -8,9 +8,8 @@
     "en": "Poltava region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-11-30T20:56:34Z",
+   "updatedAt": "2026-11-30T22:07:39Z",
    "days": [
-    "2026-11-30",
     "2026-12-01"
    ]
   },
@@ -45,9 +44,8 @@
     "en": "Odesa region"
    },
    "source": "dtek_data",
-   "updatedAt": "2026-11-30T22:00:36Z",
+   "updatedAt": "2026-11-30T22:07:39Z",
    "days": [
-    "2026-11-30",
     "2026-12-01"
    ]
   },
@@ -58,9 +56,8 @@
     "en": "Kyiv region"
    },
    "source": "dtek_data",
-   "updatedAt": "2026-11-30T22:00:36Z",
+   "updatedAt": "2026-11-30T22:07:39Z",
    "days": [
-    "2026-11-30",
     "2026-12-01"
    ]
   },
@@ -130,10 +127,10 @@
     "uk": "Кіровоградська область",
     "en": "Kirovohrad region"
    },
-   "source": null,
-   "updatedAt": "2026-11-30T17:56:35Z",
+   "source": "bezsvitla",
+   "updatedAt": "2026-11-30T22:07:39Z",
    "days": [
-    "2026-11-30"
+    "2026-12-01"
    ]
   },
   {
@@ -155,7 +152,7 @@
     "en": "Mykolaiv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-11-30T22:00:36Z",
+   "updatedAt": "2026-11-30T22:07:39Z",
    "days": [
     "2026-12-01"
    ]
