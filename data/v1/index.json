@@ -56,9 +56,10 @@
     "en": "Kyiv region"
    },
    "source": "dtek_data",
-   "updatedAt": "2026-11-30T08:07:36Z",
+   "updatedAt": "2026-11-30T18:14:45Z",
    "days": [
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-01"
    ]
   },
   {
@@ -80,9 +81,10 @@
     "en": "Chernihiv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-11-30T09:14:41Z",
+   "updatedAt": "2026-11-30T18:14:45Z",
    "days": [
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-01"
    ]
   },
   {
@@ -152,9 +154,10 @@
     "en": "Mykolaiv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-11-30T14:21:37Z",
+   "updatedAt": "2026-11-30T18:14:45Z",
    "days": [
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-01"
    ]
   },
   {
