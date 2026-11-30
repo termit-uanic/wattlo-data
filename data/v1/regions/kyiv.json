@@ -67,20 +67,20 @@
   "59.1",
   "60.1"
  ],
- "source": "yasno",
+ "source": "dtek_data",
  "sources": [
   {
    "id": "yasno",
    "name": "yasno.ua",
    "url": "https://yasno.ua/",
-   "ok": true
+   "ok": false,
+   "error": "no schedule of today for most queues"
   },
   {
    "id": "dtek_data",
    "name": "outage-data-ua (GitHub)",
    "url": "https://github.com/Baskerville42/outage-data-ua",
-   "ok": true,
-   "agreement": 1.0
+   "ok": true
   },
   {
    "id": "bezsvitla",
