@@ -81,9 +81,10 @@
     "en": "Chernihiv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-01T05:49:35Z",
+   "updatedAt": "2026-12-01T18:07:37Z",
    "days": [
-    "2026-12-01"
+    "2026-12-01",
+    "2026-12-02"
    ]
   },
   {
@@ -190,7 +191,7 @@
     "en": "Ternopil region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-01T17:49:37Z",
+   "updatedAt": "2026-12-01T18:07:37Z",
    "days": [
     "2026-12-01"
    ]
