@@ -109,9 +109,10 @@
     "en": "Ivano-Frankivsk region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-01T18:49:40Z",
+   "updatedAt": "2026-12-01T19:14:37Z",
    "days": [
-    "2026-12-01"
+    "2026-12-01",
+    "2026-12-02"
    ]
   },
   {
@@ -210,7 +211,7 @@
     "en": "Vinnytsia region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-01T19:00:35Z",
+   "updatedAt": "2026-12-01T19:14:37Z",
    "days": [
     "2026-12-01",
     "2026-12-02"
