@@ -188,7 +188,7 @@
     "en": "Ternopil region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-01T16:28:46Z",
+   "updatedAt": "2026-12-01T16:35:40Z",
    "days": [
     "2026-12-01"
    ]
@@ -259,7 +259,7 @@
     "uk": "Київ",
     "en": "Kyiv city"
    },
-   "source": "dtek_data",
+   "source": "yasno",
    "updatedAt": "2026-12-01T08:35:35Z",
    "days": [
     "2026-12-01"
