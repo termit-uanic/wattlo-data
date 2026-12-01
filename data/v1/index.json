@@ -34,9 +34,10 @@
     "en": "Dnipropetrovsk region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-01T07:07:36Z",
+   "updatedAt": "2026-12-01T19:28:38Z",
    "days": [
-    "2026-12-01"
+    "2026-12-01",
+    "2026-12-02"
    ]
   },
   {
@@ -199,7 +200,7 @@
     "en": "Ternopil region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-01T19:21:35Z",
+   "updatedAt": "2026-12-01T19:28:38Z",
    "days": [
     "2026-12-01",
     "2026-12-02"
