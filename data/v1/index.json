@@ -142,9 +142,10 @@
     "en": "Lviv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-01T16:42:35Z",
+   "updatedAt": "2026-12-01T18:14:37Z",
    "days": [
-    "2026-12-01"
+    "2026-12-01",
+    "2026-12-02"
    ]
   },
   {
@@ -191,7 +192,7 @@
     "en": "Ternopil region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-01T18:07:37Z",
+   "updatedAt": "2026-12-01T18:14:37Z",
    "days": [
     "2026-12-01"
    ]
@@ -216,7 +217,7 @@
     "en": "Volyn region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-01T17:42:38Z",
+   "updatedAt": "2026-12-01T18:14:37Z",
    "days": [
     "2026-12-01"
    ]
