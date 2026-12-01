@@ -97,7 +97,7 @@
     "en": "Chernivtsi region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-01T14:07:38Z",
+   "updatedAt": "2026-12-01T18:49:40Z",
    "days": [
     "2026-12-01"
    ]
@@ -109,7 +109,7 @@
     "en": "Ivano-Frankivsk region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-01T14:56:36Z",
+   "updatedAt": "2026-12-01T18:49:40Z",
    "days": [
     "2026-12-01"
    ]
@@ -221,9 +221,10 @@
     "en": "Volyn region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-01T18:14:37Z",
+   "updatedAt": "2026-12-01T18:49:40Z",
    "days": [
-    "2026-12-01"
+    "2026-12-01",
+    "2026-12-02"
    ]
   },
   {
