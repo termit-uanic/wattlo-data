@@ -45,9 +45,10 @@
     "en": "Odesa region"
    },
    "source": "dtek_data",
-   "updatedAt": "2026-12-02T15:14:46Z",
+   "updatedAt": "2026-12-02T19:35:40Z",
    "days": [
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
    ]
   },
   {
@@ -81,9 +82,10 @@
     "en": "Chernihiv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-01T22:00:36Z",
+   "updatedAt": "2026-12-02T19:35:40Z",
    "days": [
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
    ]
   },
   {
@@ -155,9 +157,10 @@
     "en": "Mykolaiv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-02T09:28:35Z",
+   "updatedAt": "2026-12-02T19:35:40Z",
    "days": [
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
    ]
   },
   {
@@ -193,7 +196,7 @@
     "en": "Ternopil region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-02T13:35:37Z",
+   "updatedAt": "2026-12-02T19:35:40Z",
    "days": [
     "2026-12-02"
    ]
@@ -231,9 +234,10 @@
     "en": "Zakarpattia region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-01T22:00:36Z",
+   "updatedAt": "2026-12-02T19:35:40Z",
    "days": [
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
    ]
   },
   {
