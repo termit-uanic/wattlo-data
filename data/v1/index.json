@@ -8,9 +8,8 @@
     "en": "Poltava region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-02T18:49:38Z",
+   "updatedAt": "2026-12-02T22:07:37Z",
    "days": [
-    "2026-12-02",
     "2026-12-03"
    ]
   },
@@ -45,9 +44,8 @@
     "en": "Odesa region"
    },
    "source": "dtek_data",
-   "updatedAt": "2026-12-02T21:07:44Z",
+   "updatedAt": "2026-12-02T22:07:37Z",
    "days": [
-    "2026-12-02",
     "2026-12-03"
    ]
   },
@@ -58,9 +56,8 @@
     "en": "Kyiv region"
    },
    "source": "dtek_data",
-   "updatedAt": "2026-12-02T20:21:39Z",
+   "updatedAt": "2026-12-02T22:07:37Z",
    "days": [
-    "2026-12-02",
     "2026-12-03"
    ]
   },
