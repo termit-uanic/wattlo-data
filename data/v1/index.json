@@ -21,9 +21,10 @@
     "en": "Kharkiv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-01T22:00:36Z",
+   "updatedAt": "2026-12-02T20:07:37Z",
    "days": [
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-03"
    ]
   },
   {
@@ -83,7 +84,7 @@
     "en": "Chernihiv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-02T19:35:40Z",
+   "updatedAt": "2026-12-02T20:07:37Z",
    "days": [
     "2026-12-02",
     "2026-12-03"
@@ -199,7 +200,7 @@
     "en": "Ternopil region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-02T19:56:40Z",
+   "updatedAt": "2026-12-02T20:07:37Z",
    "days": [
     "2026-12-02",
     "2026-12-03"
