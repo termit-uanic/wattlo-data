@@ -8,9 +8,10 @@
     "en": "Poltava region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-03T18:07:35Z",
+   "updatedAt": "2026-12-03T18:42:47Z",
    "days": [
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-04"
    ]
   },
   {
@@ -176,7 +177,7 @@
     "en": "Sumy region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-03T17:56:36Z",
+   "updatedAt": "2026-12-03T18:42:47Z",
    "days": [
     "2026-12-03"
    ]
