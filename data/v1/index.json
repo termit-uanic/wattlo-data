@@ -8,9 +8,8 @@
     "en": "Poltava region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-03T21:49:36Z",
+   "updatedAt": "2026-12-03T22:07:36Z",
    "days": [
-    "2026-12-03",
     "2026-12-04"
    ]
   },
@@ -128,10 +127,10 @@
     "uk": "Кіровоградська область",
     "en": "Kirovohrad region"
    },
-   "source": null,
-   "updatedAt": "2026-12-03T18:56:43Z",
+   "source": "bezsvitla",
+   "updatedAt": "2026-12-03T22:07:36Z",
    "days": [
-    "2026-12-03"
+    "2026-12-04"
    ]
   },
   {
