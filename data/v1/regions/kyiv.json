@@ -79,8 +79,8 @@
    "id": "dtek_data",
    "name": "outage-data-ua (GitHub)",
    "url": "https://github.com/Baskerville42/outage-data-ua",
-   "ok": true,
-   "agreement": 1.0
+   "ok": false,
+   "error": "file not updated since 2026-11-30T08:21:05.598000+00:00"
   },
   {
    "id": "bezsvitla",
