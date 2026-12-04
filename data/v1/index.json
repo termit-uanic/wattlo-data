@@ -43,8 +43,8 @@
     "uk": "Одеська область",
     "en": "Odesa region"
    },
-   "source": "dtek_data",
-   "updatedAt": "2026-12-04T12:56:36Z",
+   "source": "bezsvitla",
+   "updatedAt": "2026-12-04T13:07:37Z",
    "days": [
     "2026-12-04"
    ]
@@ -55,7 +55,7 @@
     "uk": "Київська область",
     "en": "Kyiv region"
    },
-   "source": "dtek_data",
+   "source": "bezsvitla",
    "updatedAt": "2026-12-04T11:42:35Z",
    "days": [
     "2026-12-04"
