@@ -26,7 +26,7 @@
    "name": "outage-data-ua (GitHub)",
    "url": "https://github.com/Baskerville42/outage-data-ua",
    "ok": false,
-   "error": "file not updated since 2026-11-30T08:21:05.651000+00:00"
+   "error": "HTTPError: HTTP Error 404: Not Found"
   },
   {
    "id": "bezsvitla",
