@@ -92,9 +92,10 @@
     "en": "Chernivtsi region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-05T18:42:33Z",
+   "updatedAt": "2026-12-05T18:56:33Z",
    "days": [
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06"
    ]
   },
   {
@@ -165,9 +166,10 @@
     "en": "Rivne region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-05T10:35:43Z",
+   "updatedAt": "2026-12-05T18:56:33Z",
    "days": [
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06"
    ]
   },
   {
@@ -249,7 +251,7 @@
     "en": "Zhytomyr region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-05T18:42:33Z",
+   "updatedAt": "2026-12-05T18:56:33Z",
    "days": [
     "2026-12-05",
     "2026-12-06"
