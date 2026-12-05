@@ -92,7 +92,7 @@
     "en": "Chernivtsi region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-05T17:56:33Z",
+   "updatedAt": "2026-12-05T18:42:33Z",
    "days": [
     "2026-12-05"
    ]
@@ -248,9 +248,10 @@
     "en": "Zhytomyr region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-05T17:28:33Z",
+   "updatedAt": "2026-12-05T18:42:33Z",
    "days": [
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06"
    ]
   },
   {
