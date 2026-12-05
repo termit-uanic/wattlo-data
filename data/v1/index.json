@@ -8,9 +8,10 @@
     "en": "Poltava region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-05T13:00:44Z",
+   "updatedAt": "2026-12-05T19:21:34Z",
    "days": [
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06"
    ]
   },
   {
@@ -56,9 +57,10 @@
     "en": "Kyiv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-05T19:07:34Z",
+   "updatedAt": "2026-12-05T19:21:34Z",
    "days": [
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06"
    ]
   },
   {
@@ -68,9 +70,10 @@
     "en": "Cherkasy region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-05T07:42:36Z",
+   "updatedAt": "2026-12-05T19:21:34Z",
    "days": [
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06"
    ]
   },
   {
@@ -117,9 +120,10 @@
     "en": "Khmelnytskyi region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-05T13:07:34Z",
+   "updatedAt": "2026-12-05T19:21:34Z",
    "days": [
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06"
    ]
   },
   {
@@ -192,9 +196,10 @@
     "en": "Ternopil region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-05T16:35:40Z",
+   "updatedAt": "2026-12-05T19:21:34Z",
    "days": [
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06"
    ]
   },
   {
@@ -229,9 +234,10 @@
     "en": "Zakarpattia region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-05T10:35:43Z",
+   "updatedAt": "2026-12-05T19:21:34Z",
    "days": [
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06"
    ]
   },
   {
