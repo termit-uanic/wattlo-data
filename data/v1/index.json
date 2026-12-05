@@ -85,9 +85,10 @@
     "en": "Chernihiv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-05T09:21:35Z",
+   "updatedAt": "2026-12-05T20:42:34Z",
    "days": [
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06"
    ]
   },
   {
@@ -264,7 +265,7 @@
     "en": "Zhytomyr region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-05T19:49:33Z",
+   "updatedAt": "2026-12-05T20:42:34Z",
    "days": [
     "2026-12-05",
     "2026-12-06"
