@@ -57,7 +57,7 @@
     "en": "Kyiv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-06T08:21:42Z",
+   "updatedAt": "2026-12-06T17:28:35Z",
    "days": [
     "2026-12-06"
    ]
@@ -141,9 +141,10 @@
     "en": "Lviv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-06T16:49:34Z",
+   "updatedAt": "2026-12-06T17:28:35Z",
    "days": [
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-07"
    ]
   },
   {
@@ -153,9 +154,10 @@
     "en": "Mykolaiv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-06T04:42:33Z",
+   "updatedAt": "2026-12-06T17:28:35Z",
    "days": [
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-07"
    ]
   },
   {
