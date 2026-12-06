@@ -19,18 +19,17 @@
   "6.1",
   "6.2"
  ],
- "source": null,
+ "source": "bezsvitla",
  "sources": [
   {
    "id": "bezsvitla",
    "name": "bezsvitla.com.ua",
    "url": "https://bezsvitla.com.ua/",
-   "ok": false,
-   "error": "no schedule of today for most queues"
+   "ok": true
   }
  ],
  "days": {
-  "2026-12-06": {
+  "2026-12-07": {
    "1.1": "000000000000001100000000000011110000000000001111",
    "1.2": "000000000000000000000000000011110000111100000000",
    "2.1": "000000000000000000000000000000110000111100000000",
@@ -45,6 +44,6 @@
    "6.2": "000000000000000011110000000000001111000000000000"
   }
  },
- "updatedAt": "2026-12-06T12:42:36Z",
+ "updatedAt": "2026-12-06T22:07:34Z",
  "attribution": "Schedules are collected from public sources (listed in 'sources'); the operators publish the official ones. Wattlo is not an official service."
 }
