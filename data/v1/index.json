@@ -202,7 +202,7 @@
     "en": "Vinnytsia region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-06T17:00:34Z",
+   "updatedAt": "2026-12-06T17:14:38Z",
    "days": [
     "2026-12-06",
     "2026-12-07"
@@ -239,9 +239,10 @@
     "en": "Zaporizhzhia region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-05T22:00:34Z",
+   "updatedAt": "2026-12-06T17:14:38Z",
    "days": [
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-07"
    ]
   },
   {
@@ -251,9 +252,10 @@
     "en": "Zhytomyr region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-06T15:49:33Z",
+   "updatedAt": "2026-12-06T17:14:38Z",
    "days": [
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-07"
    ]
   },
   {
