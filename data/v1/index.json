@@ -8,9 +8,10 @@
     "en": "Poltava region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-06T16:42:33Z",
+   "updatedAt": "2026-12-06T16:56:37Z",
    "days": [
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-07"
    ]
   },
   {
@@ -44,7 +45,7 @@
     "en": "Odesa region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-06T15:56:35Z",
+   "updatedAt": "2026-12-06T16:56:37Z",
    "days": [
     "2026-12-06"
    ]
@@ -201,9 +202,10 @@
     "en": "Vinnytsia region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-06T15:56:35Z",
+   "updatedAt": "2026-12-06T16:56:37Z",
    "days": [
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-07"
    ]
   },
   {
