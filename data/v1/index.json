@@ -58,7 +58,7 @@
     "en": "Kyiv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-07T13:00:34Z",
+   "updatedAt": "2026-12-07T19:49:33Z",
    "days": [
     "2026-12-07"
    ]
@@ -83,7 +83,7 @@
     "en": "Chernihiv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-07T12:07:37Z",
+   "updatedAt": "2026-12-07T19:49:33Z",
    "days": [
     "2026-12-07"
    ]
@@ -108,9 +108,10 @@
     "en": "Ivano-Frankivsk region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-07T16:49:34Z",
+   "updatedAt": "2026-12-07T19:49:33Z",
    "days": [
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
    ]
   },
   {
