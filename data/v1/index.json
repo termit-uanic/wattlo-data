@@ -21,9 +21,10 @@
     "en": "Kharkiv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-06T22:00:42Z",
+   "updatedAt": "2026-12-07T20:07:35Z",
    "days": [
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
    ]
   },
   {
@@ -238,9 +239,10 @@
     "en": "Zakarpattia region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-07T10:49:34Z",
+   "updatedAt": "2026-12-07T20:07:35Z",
    "days": [
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
    ]
   },
   {
@@ -263,7 +265,7 @@
     "en": "Zhytomyr region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-07T18:49:35Z",
+   "updatedAt": "2026-12-07T20:07:35Z",
    "days": [
     "2026-12-07",
     "2026-12-08"
