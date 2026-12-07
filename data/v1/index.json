@@ -45,9 +45,10 @@
     "en": "Odesa region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-07T17:35:36Z",
+   "updatedAt": "2026-12-07T19:35:41Z",
    "days": [
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
    ]
   },
   {
@@ -69,9 +70,10 @@
     "en": "Cherkasy region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-07T15:21:34Z",
+   "updatedAt": "2026-12-07T19:35:41Z",
    "days": [
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
    ]
   },
   {
@@ -93,9 +95,10 @@
     "en": "Chernivtsi region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-07T17:35:36Z",
+   "updatedAt": "2026-12-07T19:35:41Z",
    "days": [
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
    ]
   },
   {
@@ -117,9 +120,10 @@
     "en": "Khmelnytskyi region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-07T12:14:36Z",
+   "updatedAt": "2026-12-07T19:35:41Z",
    "days": [
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
    ]
   },
   {
@@ -141,9 +145,10 @@
     "en": "Lviv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-07T16:42:37Z",
+   "updatedAt": "2026-12-07T19:35:41Z",
    "days": [
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
    ]
   },
   {
@@ -153,9 +158,10 @@
     "en": "Mykolaiv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-07T17:42:34Z",
+   "updatedAt": "2026-12-07T19:35:41Z",
    "days": [
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
    ]
   },
   {
@@ -190,9 +196,10 @@
     "en": "Ternopil region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-07T16:56:33Z",
+   "updatedAt": "2026-12-07T19:35:41Z",
    "days": [
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
    ]
   },
   {
@@ -264,9 +271,10 @@
     "en": "Kyiv city"
    },
    "source": "yasno",
-   "updatedAt": "2026-12-06T22:00:42Z",
+   "updatedAt": "2026-12-07T19:35:41Z",
    "days": [
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
    ]
   }
  ]
