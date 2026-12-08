@@ -8,9 +8,8 @@
     "en": "Poltava region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-08T20:14:41Z",
+   "updatedAt": "2026-12-08T22:07:36Z",
    "days": [
-    "2026-12-08",
     "2026-12-09"
    ]
   },
@@ -128,10 +127,10 @@
     "uk": "Кіровоградська область",
     "en": "Kirovohrad region"
    },
-   "source": null,
-   "updatedAt": "2026-12-08T21:14:34Z",
+   "source": "bezsvitla",
+   "updatedAt": "2026-12-08T22:07:36Z",
    "days": [
-    "2026-12-08"
+    "2026-12-09"
    ]
   },
   {
@@ -261,9 +260,8 @@
     "en": "Kyiv city"
    },
    "source": "yasno",
-   "updatedAt": "2026-12-08T19:21:37Z",
+   "updatedAt": "2026-12-08T22:07:36Z",
    "days": [
-    "2026-12-08",
     "2026-12-09"
    ]
   }
