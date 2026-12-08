@@ -31,7 +31,7 @@
     "uk": "Дніпропетровська область",
     "en": "Dnipropetrovsk region"
    },
-   "source": "bezsvitla",
+   "source": null,
    "updatedAt": "2026-12-07T22:00:33Z",
    "days": [
     "2026-12-08"
@@ -92,7 +92,7 @@
     "en": "Chernivtsi region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-08T04:21:35Z",
+   "updatedAt": "2026-12-08T05:28:34Z",
    "days": [
     "2026-12-08"
    ]
@@ -140,7 +140,7 @@
     "en": "Lviv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-08T05:00:41Z",
+   "updatedAt": "2026-12-08T05:28:34Z",
    "days": [
     "2026-12-08"
    ]
@@ -248,7 +248,7 @@
     "en": "Zhytomyr region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-08T04:28:34Z",
+   "updatedAt": "2026-12-08T05:28:34Z",
    "days": [
     "2026-12-08"
    ]
