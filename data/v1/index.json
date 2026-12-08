@@ -21,9 +21,10 @@
     "en": "Kharkiv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-07T22:00:33Z",
+   "updatedAt": "2026-12-08T19:56:34Z",
    "days": [
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09"
    ]
   },
   {
@@ -33,9 +34,10 @@
     "en": "Dnipropetrovsk region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-08T10:35:34Z",
+   "updatedAt": "2026-12-08T19:56:34Z",
    "days": [
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09"
    ]
   },
   {
@@ -57,7 +59,7 @@
     "en": "Kyiv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-08T19:42:37Z",
+   "updatedAt": "2026-12-08T19:56:34Z",
    "days": [
     "2026-12-08",
     "2026-12-09"
@@ -222,7 +224,7 @@
     "en": "Volyn region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-08T19:28:35Z",
+   "updatedAt": "2026-12-08T19:56:34Z",
    "days": [
     "2026-12-08",
     "2026-12-09"
