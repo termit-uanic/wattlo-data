@@ -8,9 +8,10 @@
     "en": "Poltava region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-08T17:00:36Z",
+   "updatedAt": "2026-12-08T18:42:33Z",
    "days": [
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09"
    ]
   },
   {
@@ -212,7 +213,7 @@
     "en": "Volyn region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-08T17:21:35Z",
+   "updatedAt": "2026-12-08T18:42:33Z",
    "days": [
     "2026-12-08"
    ]
