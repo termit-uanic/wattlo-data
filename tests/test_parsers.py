@@ -112,7 +112,7 @@ class Regions(unittest.TestCase):
         self.assertEqual(len(regions.REGIONS), 23)
         self.assertEqual(len({r.slug for r in regions.REGIONS}), 23)
         for r in regions.REGIONS:
-            if r.slug != "dnipro-cek":  # CEK has no page of its own: bezsvitla mixes it with DnEM
+            if r.slug not in ("dnipro-cek", "dnipropetrovska-oblast"):  # bezsvitla mixes the two Dnipro operators
                 self.assertIn("bezsvitla", r.sources, r.slug)  # every other region has its page there
             if "yasno" in r.sources:
                 self.assertIsNotNone(r.yasno, r.slug)

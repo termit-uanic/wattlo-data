@@ -37,9 +37,9 @@ REGIONS = [
     Region("kharkivska-oblast", "Харківська область", "Kharkiv region", TWELVE, (BZ, "oe_data"), data_file="Kharkivoblenerho.json"),
     # ДнЕМ (DTEK Dnipro networks): 18 queues. Its YASNO feed has no X.2 queues, those belong to ЦЕК below.
     Region("dnipropetrovska-oblast", "Дніпропетровська область", "Dnipropetrovsk region", DNEM_QUEUES,
-           ("yasno", "dtek_data", BZ), yasno=(3, 301), data_file="dnipro.json"),
-    # ЦЕК (the central electric networks of Dnipro): 12 queues, a separate scheme. Only YASNO has it: the page of
-    # bezsvitla.com.ua mixes both operators under the same queue names, so it is not a source for either of them.
+           ("yasno", "dtek_data"), yasno=(3, 301), data_file="dnipro.json"),
+    # ЦЕК (the central electric networks of Dnipro): 12 queues, a separate scheme. Only YASNO has it. The page of
+    # bezsvitla.com.ua mixes both Dnipro operators under the same queue names, so it is not a source for either.
     Region("dnipro-cek", "Дніпро (ЦЕК)", "Dnipro (CEK)", TWELVE, ("yasno",), yasno=(3, 303)),
     Region("odeska-oblast", "Одеська область", "Odesa region", TWELVE, ("dtek_data", BZ), data_file="odesa.json"),
     Region("kyivska-oblast", "Київська область", "Kyiv region", TWELVE, ("dtek_data", BZ), data_file="kyiv-region.json"),
