@@ -2,8 +2,8 @@
  "version": 1,
  "region": "dnipropetrovska-oblast",
  "name": {
-  "uk": "Дніпропетровська область",
-  "en": "Dnipropetrovsk region"
+  "uk": "Дніпропетровська область (ДнЕМ)",
+  "en": "Dnipropetrovsk region (DnEM)"
  },
  "queues": [
   "1.1",
