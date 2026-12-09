@@ -59,7 +59,7 @@
     "en": "Odesa region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-09T19:14:45Z",
+   "updatedAt": "2026-12-09T20:49:41Z",
    "days": [
     "2026-12-09",
     "2026-12-10"
@@ -98,9 +98,10 @@
     "en": "Chernihiv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-09T10:21:37Z",
+   "updatedAt": "2026-12-09T20:49:41Z",
    "days": [
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-10"
    ]
   },
   {
@@ -123,7 +124,7 @@
     "en": "Ivano-Frankivsk region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-09T19:56:41Z",
+   "updatedAt": "2026-12-09T20:49:41Z",
    "days": [
     "2026-12-09",
     "2026-12-10"
