@@ -36,7 +36,7 @@ REGIONS = [
     Region("poltavska-oblast", "Полтавська область", "Poltava region", TWELVE, ("oe_data", BZ), data_file="Poltavaoblenergo.json"),  # the file has the half hours of switching, as poe.pl.ua does
     Region("kharkivska-oblast", "Харківська область", "Kharkiv region", TWELVE, (BZ, "oe_data"), data_file="Kharkivoblenerho.json"),
     # ДнЕМ (DTEK Dnipro networks): 18 queues. Its YASNO feed has no X.2 queues, those belong to ЦЕК below.
-    Region("dnipropetrovska-oblast", "Дніпропетровська область", "Dnipropetrovsk region", DNEM_QUEUES,
+    Region("dnipropetrovska-oblast", "Дніпропетровська область (ДнЕМ)", "Dnipropetrovsk region (DnEM)", DNEM_QUEUES,
            ("yasno", "dtek_data"), yasno=(3, 301), data_file="dnipro.json"),
     # ЦЕК (the central electric networks of Dnipro): 12 queues, a separate scheme. Only YASNO has it. The page of
     # bezsvitla.com.ua mixes both Dnipro operators under the same queue names, so it is not a source for either.
