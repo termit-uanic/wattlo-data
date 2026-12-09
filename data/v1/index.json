@@ -31,8 +31,20 @@
     "uk": "Дніпропетровська область",
     "en": "Dnipropetrovsk region"
    },
-   "source": "bezsvitla",
-   "updatedAt": "2026-12-08T22:00:37Z",
+   "source": "yasno",
+   "updatedAt": "2026-12-09T18:07:36Z",
+   "days": [
+    "2026-12-09"
+   ]
+  },
+  {
+   "region": "dnipro-cek",
+   "name": {
+    "uk": "Дніпро (ЦЕК)",
+    "en": "Dnipro (CEK)"
+   },
+   "source": "yasno",
+   "updatedAt": "2026-12-09T18:07:36Z",
    "days": [
     "2026-12-09"
    ]
