@@ -8,9 +8,8 @@
     "en": "Poltava region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-09T18:49:33Z",
+   "updatedAt": "2026-12-09T22:07:34Z",
    "days": [
-    "2026-12-09",
     "2026-12-10"
    ]
   },
@@ -33,9 +32,8 @@
     "en": "Dnipropetrovsk region (DnEM)"
    },
    "source": "yasno",
-   "updatedAt": "2026-12-09T20:21:36Z",
+   "updatedAt": "2026-12-09T22:07:34Z",
    "days": [
-    "2026-12-09",
     "2026-12-10"
    ]
   },
@@ -46,9 +44,8 @@
     "en": "Dnipro (CEK)"
    },
    "source": "yasno",
-   "updatedAt": "2026-12-09T21:07:37Z",
+   "updatedAt": "2026-12-09T22:07:34Z",
    "days": [
-    "2026-12-09",
     "2026-12-10"
    ]
   },
@@ -142,10 +139,10 @@
     "uk": "Кіровоградська область",
     "en": "Kirovohrad region"
    },
-   "source": null,
-   "updatedAt": "2026-12-09T19:35:36Z",
+   "source": "bezsvitla",
+   "updatedAt": "2026-12-09T22:07:34Z",
    "days": [
-    "2026-12-09"
+    "2026-12-10"
    ]
   },
   {
@@ -275,9 +272,8 @@
     "en": "Kyiv city"
    },
    "source": "yasno",
-   "updatedAt": "2026-12-09T19:49:36Z",
+   "updatedAt": "2026-12-09T22:07:34Z",
    "days": [
-    "2026-12-09",
     "2026-12-10"
    ]
   }
