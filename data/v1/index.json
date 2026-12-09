@@ -57,9 +57,10 @@
     "en": "Odesa region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-09T12:56:34Z",
+   "updatedAt": "2026-12-09T19:14:45Z",
    "days": [
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-10"
    ]
   },
   {
@@ -228,9 +229,10 @@
     "en": "Volyn region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-09T18:56:34Z",
+   "updatedAt": "2026-12-09T19:14:45Z",
    "days": [
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-10"
    ]
   },
   {
@@ -265,7 +267,7 @@
     "en": "Zhytomyr region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-09T18:42:38Z",
+   "updatedAt": "2026-12-09T19:14:45Z",
    "days": [
     "2026-12-09",
     "2026-12-10"
