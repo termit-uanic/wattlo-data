@@ -56,6 +56,22 @@ class Yasno(unittest.TestCase):
         r = sources.parse_yasno(text, ["3.1", "4.1"])
         self.assertEqual(r, {"3.1": {"2026-11-21": "0" * 48}})
 
+    def test_dnipro_operators_have_their_own_queues(self):
+        # DnEM (operator 301) has 18 queues X.1, CEK (303) has 12: the queue lists of the regions must match them
+        dnem = sources.parse_yasno(fixture("yasno_dnem.json"), regions.DNEM_QUEUES)
+        cek = sources.parse_yasno(fixture("yasno_cek.json"), regions.TWELVE)
+        self.assertEqual(sorted(dnem), sorted(regions.DNEM_QUEUES))
+        self.assertEqual(sorted(cek), sorted(regions.TWELVE))
+        for rows in (dnem, cek):
+            for days in rows.values():
+                self.assertTrue(all(len(v) == sources.SLOTS for v in days.values()))
+        # the same queue name, a different schedule in each operator
+        self.assertNotEqual(dnem["3.1"], cek["3.1"])
+        by = {r.slug: r for r in regions.REGIONS}
+        self.assertEqual(by["dnipropetrovska-oblast"].yasno, (3, 301))
+        self.assertEqual(by["dnipro-cek"].yasno, (3, 303))
+        self.assertEqual(by["dnipro-cek"].sources, ("yasno",))
+
 
 class Mirror(unittest.TestCase):
     now = datetime(2026, 11, 21, 10, 0, tzinfo=timezone.utc)
@@ -93,10 +109,11 @@ class Mirror(unittest.TestCase):
 
 class Regions(unittest.TestCase):
     def test_the_table(self):
-        self.assertEqual(len(regions.REGIONS), 22)
-        self.assertEqual(len({r.slug for r in regions.REGIONS}), 22)
+        self.assertEqual(len(regions.REGIONS), 23)
+        self.assertEqual(len({r.slug for r in regions.REGIONS}), 23)
         for r in regions.REGIONS:
-            self.assertIn("bezsvitla", r.sources, r.slug)  # every region has its page there
+            if r.slug != "dnipro-cek":  # CEK has no page of its own: bezsvitla mixes it with DnEM
+                self.assertIn("bezsvitla", r.sources, r.slug)  # every other region has its page there
             if "yasno" in r.sources:
                 self.assertIsNotNone(r.yasno, r.slug)
             if any(s in regions.RAW_BASE for s in r.sources):

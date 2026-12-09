@@ -100,7 +100,7 @@ class Files(unittest.TestCase):
             with open(os.path.join(site, "regions", "kyiv.json"), encoding="utf-8") as f:
                 self.assertEqual(json.load(f)["checkedAt"], "2026-11-21T10:00:00Z")
             with open(os.path.join(out, "index.json"), encoding="utf-8") as f:
-                self.assertEqual(len(json.load(f)["regions"]), 22)
+                self.assertEqual(len(json.load(f)["regions"]), 23)
 
     def test_a_region_without_a_source_keeps_its_old_file_and_counts_as_failing_without_today(self):
         calls = {"n": 0}
@@ -113,7 +113,7 @@ class Files(unittest.TestCase):
             self.assertEqual(build.run(out, None, fetch, NOW), 0)
             # the next day nothing answers: the files are kept, but they have no day of today
             next_day = datetime(2026, 11, 22, 10, 0, tzinfo=timezone.utc)
-            self.assertEqual(build.run(out, None, fetch, next_day), 22)
+            self.assertEqual(build.run(out, None, fetch, next_day), 23)
             with open(os.path.join(out, "regions", "kyiv.json"), encoding="utf-8") as f:
                 doc = json.load(f)
             self.assertIn(TODAY, doc["days"])
@@ -133,7 +133,7 @@ class Files(unittest.TestCase):
             self.assertEqual(build.run(out, None, fetch, just_after_midnight), 0)
             # at 05:00 Kyiv it is no longer early: a region that is still without today fails
             morning = datetime(2026, 11, 22, 3, 0, tzinfo=timezone.utc)
-            self.assertEqual(build.run(out, None, fetch, morning), 22)
+            self.assertEqual(build.run(out, None, fetch, morning), 23)
 
     def test_waiting_needs_a_file_whose_last_day_is_yesterday(self):
         night = datetime(2026, 11, 21, 22, 30, tzinfo=timezone.utc)  # 00:30 on the 22nd, Kyiv
