@@ -121,9 +121,10 @@
     "en": "Ivano-Frankivsk region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-10T17:35:36Z",
+   "updatedAt": "2026-12-10T19:49:43Z",
    "days": [
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ]
   },
   {
@@ -171,7 +172,7 @@
     "en": "Mykolaiv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-10T19:42:37Z",
+   "updatedAt": "2026-12-10T19:49:43Z",
    "days": [
     "2026-12-10",
     "2026-12-11"
