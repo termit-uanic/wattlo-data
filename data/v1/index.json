@@ -33,9 +33,8 @@
     "en": "Dnipropetrovsk region (DnEM)"
    },
    "source": "yasno",
-   "updatedAt": "2026-12-10T21:07:35Z",
+   "updatedAt": "2026-12-10T22:07:44Z",
    "days": [
-    "2026-12-10",
     "2026-12-11"
    ]
   },
@@ -46,9 +45,8 @@
     "en": "Dnipro (CEK)"
    },
    "source": "yasno",
-   "updatedAt": "2026-12-10T20:07:35Z",
+   "updatedAt": "2026-12-10T22:07:44Z",
    "days": [
-    "2026-12-10",
     "2026-12-11"
    ]
   },
@@ -72,9 +70,8 @@
     "en": "Kyiv region"
    },
    "source": "dtek_data",
-   "updatedAt": "2026-12-10T20:49:36Z",
+   "updatedAt": "2026-12-10T22:07:44Z",
    "days": [
-    "2026-12-10",
     "2026-12-11"
    ]
   },
@@ -144,10 +141,10 @@
     "uk": "Кіровоградська область",
     "en": "Kirovohrad region"
    },
-   "source": null,
-   "updatedAt": "2026-12-10T02:07:36Z",
+   "source": "bezsvitla",
+   "updatedAt": "2026-12-10T22:07:44Z",
    "days": [
-    "2026-12-10"
+    "2026-12-11"
    ]
   },
   {
