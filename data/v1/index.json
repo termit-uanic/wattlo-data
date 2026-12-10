@@ -175,7 +175,7 @@
     "en": "Mykolaiv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-10T20:07:35Z",
+   "updatedAt": "2026-12-10T20:56:43Z",
    "days": [
     "2026-12-10",
     "2026-12-11"
@@ -214,9 +214,10 @@
     "en": "Ternopil region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-10T12:35:34Z",
+   "updatedAt": "2026-12-10T20:56:43Z",
    "days": [
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ]
   },
   {
@@ -226,7 +227,7 @@
     "en": "Vinnytsia region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-10T19:42:37Z",
+   "updatedAt": "2026-12-10T20:56:43Z",
    "days": [
     "2026-12-10",
     "2026-12-11"
