@@ -37,8 +37,8 @@
    "id": "dtek_data",
    "name": "outage-data-ua (GitHub)",
    "url": "https://github.com/Baskerville42/outage-data-ua",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 404: Not Found"
+   "ok": true,
+   "agreement": 1.0
   }
  ],
  "days": {

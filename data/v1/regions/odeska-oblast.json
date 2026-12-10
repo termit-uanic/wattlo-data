@@ -19,20 +19,20 @@
   "6.1",
   "6.2"
  ],
- "source": "bezsvitla",
+ "source": "dtek_data",
  "sources": [
   {
    "id": "dtek_data",
    "name": "outage-data-ua (GitHub)",
    "url": "https://github.com/Baskerville42/outage-data-ua",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 404: Not Found"
+   "ok": true
   },
   {
    "id": "bezsvitla",
    "name": "bezsvitla.com.ua",
    "url": "https://bezsvitla.com.ua/",
-   "ok": true
+   "ok": true,
+   "agreement": 1.0
   }
  ],
  "days": {
