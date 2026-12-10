@@ -72,9 +72,10 @@
     "en": "Kyiv region"
    },
    "source": "dtek_data",
-   "updatedAt": "2026-12-10T01:21:34Z",
+   "updatedAt": "2026-12-10T20:14:36Z",
    "days": [
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ]
   },
   {
@@ -263,9 +264,10 @@
     "en": "Zaporizhzhia region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-09T22:00:36Z",
+   "updatedAt": "2026-12-10T20:14:36Z",
    "days": [
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ]
   },
   {
