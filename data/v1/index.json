@@ -58,9 +58,10 @@
     "en": "Odesa region"
    },
    "source": "dtek_data",
-   "updatedAt": "2026-12-10T17:49:35Z",
+   "updatedAt": "2026-12-10T19:28:37Z",
    "days": [
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ]
   },
   {
@@ -82,9 +83,10 @@
     "en": "Cherkasy region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-09T22:00:36Z",
+   "updatedAt": "2026-12-10T19:28:37Z",
    "days": [
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ]
   },
   {
@@ -106,9 +108,10 @@
     "en": "Chernivtsi region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-10T17:28:46Z",
+   "updatedAt": "2026-12-10T19:28:37Z",
    "days": [
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ]
   },
   {
@@ -245,9 +248,10 @@
     "en": "Zakarpattia region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-09T22:00:36Z",
+   "updatedAt": "2026-12-10T19:28:37Z",
    "days": [
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ]
   },
   {
