@@ -19,7 +19,7 @@
     "uk": "Харківська область",
     "en": "Kharkiv region"
    },
-   "source": "oe_data",
+   "source": "bezsvitla",
    "updatedAt": "2026-12-09T22:00:36Z",
    "days": [
     "2026-12-10"
@@ -55,7 +55,7 @@
     "uk": "Одеська область",
     "en": "Odesa region"
    },
-   "source": null,
+   "source": "bezsvitla",
    "updatedAt": "2026-12-10T01:21:34Z",
    "days": [
     "2026-12-10"
@@ -67,7 +67,7 @@
     "uk": "Київська область",
     "en": "Kyiv region"
    },
-   "source": null,
+   "source": "bezsvitla",
    "updatedAt": "2026-12-10T01:21:34Z",
    "days": [
     "2026-12-10"
