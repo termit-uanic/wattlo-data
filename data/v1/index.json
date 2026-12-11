@@ -32,9 +32,8 @@
     "en": "Dnipropetrovsk region (DnEM)"
    },
    "source": "yasno",
-   "updatedAt": "2026-12-11T20:35:35Z",
+   "updatedAt": "2026-12-11T22:07:34Z",
    "days": [
-    "2026-12-11",
     "2026-12-12"
    ]
   },
@@ -45,9 +44,8 @@
     "en": "Dnipro (CEK)"
    },
    "source": "yasno",
-   "updatedAt": "2026-12-11T20:21:35Z",
+   "updatedAt": "2026-12-11T22:07:34Z",
    "days": [
-    "2026-12-11",
     "2026-12-12"
    ]
   },
@@ -58,9 +56,8 @@
     "en": "Odesa region"
    },
    "source": "dtek_data",
-   "updatedAt": "2026-12-11T21:42:36Z",
+   "updatedAt": "2026-12-11T22:07:34Z",
    "days": [
-    "2026-12-11",
     "2026-12-12"
    ]
   },
@@ -71,9 +68,8 @@
     "en": "Kyiv region"
    },
    "source": "dtek_data",
-   "updatedAt": "2026-12-11T20:00:44Z",
+   "updatedAt": "2026-12-11T22:07:34Z",
    "days": [
-    "2026-12-11",
     "2026-12-12"
    ]
   },
@@ -143,10 +139,10 @@
     "uk": "Кіровоградська область",
     "en": "Kirovohrad region"
    },
-   "source": null,
-   "updatedAt": "2026-12-11T04:42:34Z",
+   "source": "bezsvitla",
+   "updatedAt": "2026-12-11T22:07:34Z",
    "days": [
-    "2026-12-11"
+    "2026-12-12"
    ]
   },
   {
@@ -276,8 +272,9 @@
     "en": "Kyiv city"
    },
    "source": "yasno",
-   "updatedAt": "2026-12-11T22:00:34Z",
+   "updatedAt": "2026-12-11T22:07:34Z",
    "days": [
+    "2026-12-11",
     "2026-12-12"
    ]
   }
