@@ -153,9 +153,10 @@
     "en": "Lviv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-11T16:42:34Z",
+   "updatedAt": "2026-12-11T19:07:36Z",
    "days": [
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-12"
    ]
   },
   {
@@ -177,9 +178,10 @@
     "en": "Rivne region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-10T22:00:35Z",
+   "updatedAt": "2026-12-11T19:07:36Z",
    "days": [
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-12"
    ]
   },
   {
@@ -214,9 +216,10 @@
     "en": "Vinnytsia region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-11T15:56:35Z",
+   "updatedAt": "2026-12-11T19:07:36Z",
    "days": [
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-12"
    ]
   },
   {
@@ -262,7 +265,7 @@
     "en": "Zhytomyr region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-11T18:56:37Z",
+   "updatedAt": "2026-12-11T19:07:36Z",
    "days": [
     "2026-12-11",
     "2026-12-12"
