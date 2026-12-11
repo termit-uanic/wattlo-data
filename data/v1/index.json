@@ -117,7 +117,7 @@
     "en": "Ivano-Frankivsk region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-11T16:35:35Z",
+   "updatedAt": "2026-12-11T18:56:37Z",
    "days": [
     "2026-12-11"
    ]
@@ -189,9 +189,10 @@
     "en": "Sumy region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-11T18:42:36Z",
+   "updatedAt": "2026-12-11T18:56:37Z",
    "days": [
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-12"
    ]
   },
   {
@@ -261,9 +262,10 @@
     "en": "Zhytomyr region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-11T15:42:54Z",
+   "updatedAt": "2026-12-11T18:56:37Z",
    "days": [
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-12"
    ]
   },
   {
