@@ -34,9 +34,10 @@
     "en": "Dnipropetrovsk region (DnEM)"
    },
    "source": "yasno",
-   "updatedAt": "2026-12-10T22:07:44Z",
+   "updatedAt": "2026-12-11T20:35:35Z",
    "days": [
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-12"
    ]
   },
   {
@@ -213,9 +214,10 @@
     "en": "Ternopil region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-11T16:56:37Z",
+   "updatedAt": "2026-12-11T20:35:35Z",
    "days": [
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-12"
    ]
   },
   {
