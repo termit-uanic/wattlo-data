@@ -8,7 +8,7 @@
     "en": "Poltava region"
    },
    "source": "poe",
-   "updatedAt": "2026-12-11T19:56:35Z",
+   "updatedAt": "2026-12-11T21:42:36Z",
    "days": [
     "2026-12-11",
     "2026-12-12"
@@ -60,9 +60,10 @@
     "en": "Odesa region"
    },
    "source": "dtek_data",
-   "updatedAt": "2026-12-11T19:14:34Z",
+   "updatedAt": "2026-12-11T21:42:36Z",
    "days": [
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-12"
    ]
   },
   {
