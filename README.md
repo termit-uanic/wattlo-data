@@ -66,8 +66,10 @@ In the order they are tried (see `collector/regions.py`; the first one that has 
   collected by volunteers. They sometimes lag behind the sites by hours, so bezsvitla.com.ua goes before them.
 * [bezsvitla.com.ua](https://bezsvitla.com.ua/): the page of every region (its terms allow using the materials with an
   active link to it, which is what `sources` is for).
-* poe.pl.ua, the official schedule of Poltava region, does not answer to requests from outside Ukraine (the GitHub runners
-  are in the USA), so it is not used here; the Wattlo app asks it directly.
+* poe.pl.ua, the official schedule of Poltava region, goes first there. It does not answer to requests from outside Ukraine
+  (the GitHub runners are in the USA), so the collector asks it through a Ukrainian proxy, which is set by the secrets
+  `POE_PROXY_USER` and `POE_PROXY_PASSWORD` of the repository. Without them, or when the proxy fails, the next source of the
+  region is used, as for any other source.
 
 The hours of the volunteers' files (`yes`, `no`, `first`, `second`, `maybe`, `mfirst`, `msecond`) were checked against
 poe.pl.ua on all queues of Poltava region: `msecond` is off in the first half of the hour and "may be off" in the second,

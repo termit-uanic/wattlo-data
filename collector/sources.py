@@ -6,7 +6,9 @@ A parser gives {queue: {"2026-11-22": "0011..."}}; a queue or a day that the sou
 import gzip
 import html
 import json
+import os
 import re
+import urllib.parse
 import urllib.request
 from datetime import date, datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
@@ -158,6 +160,31 @@ def parse_mirror(text: str, queues, now: datetime = None):
     return out
 
 
+# ---------------------------------------------------------------- poe.pl.ua
+
+_POE_ROW_RE = re.compile(r'<td class="gpv-q"[^>]*>\s*(\d\.\d)\s*</td>(.*?)</tr>', re.S)
+_POE_CELL_RE = re.compile(r'<td class="gpv-c gpv-s(\d)')
+POE_URL = "https://www.poe.pl.ua/customs/newgpv-info.php"
+
+
+def parse_poe(page: str, queues):
+    """newgpv-info.php: a table with a row per queue and 48 cells gpv-s1 (on), gpv-s2 (off), gpv-s3 (switching: "may
+    be off"). Returns {queue: day}; empty if the day is not published yet."""
+    start = page.find('class="gpv-hview')
+    start = max(start, 0)
+    end = page.find('class="gpv-vview', start)  # the second (vertical) table repeats the first
+    table = page[start:end if end >= 0 else len(page)]
+    out = {}
+    for m in _POE_ROW_RE.finditer(table):
+        q = m.group(1)
+        if q not in queues or q in out:
+            continue
+        cells = _POE_CELL_RE.findall(m.group(2))
+        if len(cells) == SLOTS:
+            out[q] = "".join({"1": "0", "3": "2"}.get(c, "1") for c in cells)
+    return out
+
+
 # ---------------------------------------------------------------- fetching
 
 def http_get(url: str, timeout: int = 30) -> str:
@@ -175,12 +202,58 @@ def http_get(url: str, timeout: int = 30) -> str:
     return text
 
 
-def fetch(source: str, region: regions.Region, getter=http_get, now: datetime = None):
+POE_PROXY_HOST = "brd.superproxy.io:44445"
+
+
+def http_post_poe(url: str, body: str, timeout: int = 40) -> str:
+    """POST through a Ukrainian proxy: poe.pl.ua does not answer to the USA. The proxy comes from the environment
+    (POE_PROXY_USER, POE_PROXY_PASSWORD, and POE_PROXY_HOST if it is not the default one); without it the source
+    is simply not available."""
+    user, password = os.environ.get("POE_PROXY_USER"), os.environ.get("POE_PROXY_PASSWORD")
+    if not user or not password:
+        raise SourceError("no proxy configured")
+    host = os.environ.get("POE_PROXY_HOST") or POE_PROXY_HOST
+    proxy = f"http://{urllib.parse.quote(user, safe='')}:{urllib.parse.quote(password, safe='')}@{host}"
+    opener = urllib.request.build_opener(urllib.request.ProxyHandler({"https": proxy, "http": proxy}))
+    req = urllib.request.Request(url, data=body.encode(), headers={
+        "User-Agent": USER_AGENT, "Accept-Encoding": "gzip", "Content-Type": "application/x-www-form-urlencoded",
+        "X-Requested-With": "XMLHttpRequest"})
+    try:
+        with opener.open(req, timeout=timeout) as r:
+            raw = r.read()
+            if r.headers.get("Content-Encoding") == "gzip":
+                raw = gzip.decompress(raw)
+    except Exception as e:  # the message must not carry the proxy address with its password
+        raise SourceError(f"proxy request failed: {type(e).__name__}") from e
+    return raw.decode("utf-8", "replace")
+
+
+def fetch_poe(region: regions.Region, poster, now: datetime):
+    """Today and tomorrow, a request each. Today must work; a failed or empty tomorrow is just not there yet."""
+    today = today_kyiv(now)
+    out = {}
+    for offset in (0, 1):
+        day = today + timedelta(days=offset)
+        body = "seldate=" + urllib.parse.quote('{"date_in":"%s"}' % day.strftime("%d-%m-%Y"))
+        try:
+            queues = parse_poe(poster(POE_URL, body), region.queues)
+        except SourceError:
+            if offset == 0:
+                raise
+            continue
+        for q, states in queues.items():
+            out.setdefault(q, {})[day.isoformat()] = states
+    return out
+
+
+def fetch(source: str, region: regions.Region, getter=http_get, now: datetime = None, poster=http_post_poe):
     """{queue: {day: states}} of the region from the source; raises SourceError."""
     now = now or datetime.now(timezone.utc)
     if source == "bezsvitla":
         text = getter(f"https://bezsvitla.com.ua/{region.slug}")
         return parse_bezsvitla(text, region.queues, today_kyiv(now))
+    if source == "poe":
+        return fetch_poe(region, poster, now)
     if source == "yasno":
         rid, did = region.yasno
         text = getter(f"https://app.yasno.ua/api/blackout-service/public/shutdowns/regions/{rid}/dsos/{did}/planned-outages")

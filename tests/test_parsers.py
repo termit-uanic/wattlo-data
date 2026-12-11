@@ -124,3 +124,76 @@ class Regions(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Poe(unittest.TestCase):
+    def test_the_table_of_all_queues(self):
+        r = sources.parse_poe(fixture("poe_gpv.html"), regions.TWELVE)
+        self.assertEqual(sorted(r), sorted(regions.TWELVE))
+        for day in r.values():
+            self.assertEqual(len(day), 48)
+            self.assertLessEqual(set(day), {"0", "1", "2"})
+        # the cells of the first row in the file, read independently of the parser
+        page = fixture("poe_gpv.html")
+        row = page[page.index(">1.1</td>"):]
+        row = row[:row.index("</tr>")]
+        import re
+        cells = re.findall(r"gpv-c gpv-s(\d)", row)
+        self.assertEqual(r["1.1"], "".join({"1": "0", "2": "1", "3": "2"}[c] for c in cells))
+
+    def test_a_day_that_is_not_published_is_empty(self):
+        self.assertEqual(sources.parse_poe("<div>немає даних</div>", regions.TWELVE), {})
+
+    def test_queues_of_other_regions_are_ignored(self):
+        self.assertEqual(sources.parse_poe(fixture("poe_gpv.html"), ["1.1"]).keys(), {"1.1"})
+
+    def test_fetch_asks_today_and_tomorrow(self):
+        asked = []
+        def poster(url, body):
+            asked.append(body)
+            return fixture("poe_gpv.html") if len(asked) == 1 else "<div></div>"
+        region = next(r for r in regions.REGIONS if r.slug == "poltavska-oblast")
+        now = datetime(2026, 12, 11, 8, 0, tzinfo=timezone.utc)
+        out = sources.fetch("poe", region, now=now, poster=poster)
+        self.assertEqual(list(out["1.1"]), ["2026-12-11"])  # tomorrow is not published yet
+        self.assertIn("11-12-2026", __import__("urllib.parse").parse.unquote(asked[0]))
+        self.assertIn("12-12-2026", __import__("urllib.parse").parse.unquote(asked[1]))
+
+    def test_a_failed_today_is_an_error_a_failed_tomorrow_is_not(self):
+        region = next(r for r in regions.REGIONS if r.slug == "poltavska-oblast")
+        now = datetime(2026, 12, 11, 8, 0, tzinfo=timezone.utc)
+        def down(url, body):
+            raise sources.SourceError("proxy request failed: URLError")
+        with self.assertRaises(sources.SourceError):
+            sources.fetch("poe", region, now=now, poster=down)
+        calls = []
+        def second_fails(url, body):
+            calls.append(1)
+            if len(calls) == 2:
+                raise sources.SourceError("x")
+            return fixture("poe_gpv.html")
+        self.assertIn("1.1", sources.fetch("poe", region, now=now, poster=second_fails))
+
+    def test_without_a_proxy_the_source_is_not_available(self):
+        import os
+        old = {k: os.environ.pop(k, None) for k in ("POE_PROXY_USER", "POE_PROXY_PASSWORD")}
+        try:
+            with self.assertRaises(sources.SourceError):
+                sources.http_post_poe(sources.POE_URL, "x=1")
+        finally:
+            for k, v in old.items():
+                if v is not None:
+                    os.environ[k] = v
+
+    def test_poltava_falls_back_when_poe_does_not_answer(self):
+        from collector import build
+        region = next(r for r in regions.REGIONS if r.slug == "poltavska-oblast")
+        self.assertEqual(region.sources[0], "poe")
+        today = "2026-12-11"
+        def fetcher(source, region, now=None):
+            if source == "poe":
+                raise sources.SourceError("no proxy configured")
+            return {q: {today: "0" * 48} for q in region.queues}
+        primary, result, report = build.collect_region(region, fetcher, datetime(2026, 12, 11, 8, 0, tzinfo=timezone.utc))
+        self.assertEqual(primary, "oe_data")
+        self.assertFalse(report[0]["ok"])

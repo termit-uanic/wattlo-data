@@ -29,6 +29,10 @@ jobs:
       - name: Collect
         id: collect
         continue-on-error: true  # the files of the regions that do work are still published
+        env:
+          # a Ukrainian proxy for poe.pl.ua (it does not answer to the USA); without the secrets that source is skipped
+          POE_PROXY_USER: ${{ secrets.POE_PROXY_USER }}
+          POE_PROXY_PASSWORD: ${{ secrets.POE_PROXY_PASSWORD }}
         run: python -m collector data/v1 --site _site/v1 --changes /tmp/changes.json
 
       - name: Commit the schedules if they changed

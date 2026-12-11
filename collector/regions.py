@@ -6,8 +6,9 @@ Mirrors core/src/main/kotlin/app/wattlo/Data.kt of the app (the enum Region). A 
   oe_data     the JSON files of github.com/yaroslav2901/OE_OUTAGE_DATA (needs data_file)
   voe_data    the JSON file of github.com/vn-progr/gpv-voe-vinnytsia (needs data_file)
   bezsvitla   the page of the region on bezsvitla.com.ua (every region has one)
-The sites of the power companies themselves (poe.pl.ua for Poltava) do not answer to requests from abroad
-(GitHub's runners are in the USA), so they are not here; the app asks poe.pl.ua itself.
+  poe         poe.pl.ua, the official schedule of Poltava region. The site does not answer to requests from abroad
+              (GitHub's runners are in the USA), so it is asked through a Ukrainian proxy (see sources.http_post_poe);
+              without the proxy, or when it fails, the next source of the region is used.
 """
 from dataclasses import dataclass
 from typing import Optional, Tuple
@@ -33,7 +34,7 @@ class Region:
 BZ = "bezsvitla"
 
 REGIONS = [
-    Region("poltavska-oblast", "Полтавська область", "Poltava region", TWELVE, ("oe_data", BZ), data_file="Poltavaoblenergo.json"),  # the file has the half hours of switching, as poe.pl.ua does
+    Region("poltavska-oblast", "Полтавська область", "Poltava region", TWELVE, ("poe", "oe_data", BZ), data_file="Poltavaoblenergo.json"),  # the file has the half hours of switching, as poe.pl.ua does
     Region("kharkivska-oblast", "Харківська область", "Kharkiv region", TWELVE, (BZ, "oe_data"), data_file="Kharkivoblenerho.json"),
     # ДнЕМ (DTEK Dnipro networks): 18 queues. Its YASNO feed has no X.2 queues, those belong to ЦЕК below.
     Region("dnipropetrovska-oblast", "Дніпропетровська область (ДнЕМ)", "Dnipropetrovsk region (DnEM)", DNEM_QUEUES,
@@ -69,6 +70,7 @@ RAW_BASE = {
     "voe_data": "https://raw.githubusercontent.com/vn-progr/gpv-voe-vinnytsia/main/data/",
 }
 SOURCE_INFO = {
+    "poe": ("poe.pl.ua", "https://www.poe.pl.ua/disconnection/power-outages/"),
     "yasno": ("yasno.ua", "https://yasno.ua/"),
     "dtek_data": ("outage-data-ua (GitHub)", "https://github.com/Baskerville42/outage-data-ua"),
     "oe_data": ("OE_OUTAGE_DATA (GitHub)", "https://github.com/yaroslav2901/OE_OUTAGE_DATA"),
