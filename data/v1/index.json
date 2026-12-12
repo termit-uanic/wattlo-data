@@ -34,9 +34,10 @@
     "en": "Dnipropetrovsk region (DnEM)"
    },
    "source": "yasno",
-   "updatedAt": "2026-12-11T22:07:34Z",
+   "updatedAt": "2026-12-12T20:49:33Z",
    "days": [
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-13"
    ]
   },
   {
@@ -289,9 +290,10 @@
     "en": "Kyiv city"
    },
    "source": "yasno",
-   "updatedAt": "2026-12-12T13:49:35Z",
+   "updatedAt": "2026-12-12T20:49:33Z",
    "days": [
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-13"
    ]
   }
  ]
