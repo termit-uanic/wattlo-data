@@ -32,12 +32,12 @@
    "name": "bezsvitla.com.ua",
    "url": "https://bezsvitla.com.ua/",
    "ok": true,
-   "agreement": 0.917
+   "agreement": 1.0
   }
  ],
  "days": {
   "2026-12-12": {
-   "1.1": "000000000000000000000000000000001111111111110000",
+   "1.1": "000000000000011110000000000000001111111111110000",
    "1.2": "000000000000111111111110000000000011111111110000",
    "2.1": "000000000000000000000000000011111111111000000000",
    "2.2": "000000000000000000000000000011111111111000000000",
@@ -51,6 +51,6 @@
    "6.2": "001111000000000000000011111111111110000000011111"
   }
  },
- "updatedAt": "2026-12-12T03:56:33Z",
+ "updatedAt": "2026-12-12T04:28:35Z",
  "attribution": "Schedules are collected from public sources (listed in 'sources'); the operators publish the official ones. Wattlo is not an official service."
 }
