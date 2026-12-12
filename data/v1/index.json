@@ -31,7 +31,7 @@
     "uk": "Дніпропетровська область (ДнЕМ)",
     "en": "Dnipropetrovsk region (DnEM)"
    },
-   "source": "yasno",
+   "source": "dtek_data",
    "updatedAt": "2026-12-11T22:07:34Z",
    "days": [
     "2026-12-12"
@@ -43,7 +43,7 @@
     "uk": "Дніпро (ЦЕК)",
     "en": "Dnipro (CEK)"
    },
-   "source": "yasno",
+   "source": null,
    "updatedAt": "2026-12-11T22:07:34Z",
    "days": [
     "2026-12-12"
@@ -68,7 +68,7 @@
     "en": "Kyiv region"
    },
    "source": "dtek_data",
-   "updatedAt": "2026-12-12T09:49:35Z",
+   "updatedAt": "2026-12-12T10:42:37Z",
    "days": [
     "2026-12-12"
    ]
@@ -271,7 +271,7 @@
     "uk": "Київ",
     "en": "Kyiv city"
    },
-   "source": "yasno",
+   "source": "dtek_data",
    "updatedAt": "2026-12-11T22:14:34Z",
    "days": [
     "2026-12-12"
