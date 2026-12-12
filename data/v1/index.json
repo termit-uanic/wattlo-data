@@ -99,9 +99,10 @@
     "en": "Chernihiv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-12T16:42:34Z",
+   "updatedAt": "2026-12-12T21:00:39Z",
    "days": [
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-13"
    ]
   },
   {
@@ -175,7 +176,7 @@
     "en": "Mykolaiv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-12T19:49:39Z",
+   "updatedAt": "2026-12-12T21:00:39Z",
    "days": [
     "2026-12-12",
     "2026-12-13"
