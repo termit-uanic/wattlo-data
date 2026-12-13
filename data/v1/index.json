@@ -32,9 +32,8 @@
     "en": "Dnipropetrovsk region (DnEM)"
    },
    "source": "yasno",
-   "updatedAt": "2026-12-13T20:05:39Z",
+   "updatedAt": "2026-12-13T22:07:40Z",
    "days": [
-    "2026-12-13",
     "2026-12-14"
    ]
   },
@@ -142,10 +141,10 @@
     "uk": "Кіровоградська область",
     "en": "Kirovohrad region"
    },
-   "source": null,
-   "updatedAt": "2026-12-13T12:49:33Z",
+   "source": "bezsvitla",
+   "updatedAt": "2026-12-13T22:07:40Z",
    "days": [
-    "2026-12-13"
+    "2026-12-14"
    ]
   },
   {
@@ -275,9 +274,8 @@
     "en": "Kyiv city"
    },
    "source": "yasno",
-   "updatedAt": "2026-12-13T19:07:35Z",
+   "updatedAt": "2026-12-13T22:07:40Z",
    "days": [
-    "2026-12-13",
     "2026-12-14"
    ]
   }
