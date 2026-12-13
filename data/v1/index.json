@@ -105,9 +105,10 @@
     "en": "Chernivtsi region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-13T18:00:37Z",
+   "updatedAt": "2026-12-13T18:21:34Z",
    "days": [
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-14"
    ]
   },
   {
@@ -117,9 +118,10 @@
     "en": "Ivano-Frankivsk region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-13T13:42:35Z",
+   "updatedAt": "2026-12-13T18:21:34Z",
    "days": [
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-14"
    ]
   },
   {
@@ -263,7 +265,7 @@
     "en": "Zhytomyr region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-13T18:14:34Z",
+   "updatedAt": "2026-12-13T18:21:34Z",
    "days": [
     "2026-12-13",
     "2026-12-14"
