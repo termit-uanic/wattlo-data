@@ -19,14 +19,13 @@
   "6.1",
   "6.2"
  ],
- "source": null,
+ "source": "yasno",
  "sources": [
   {
    "id": "yasno",
    "name": "yasno.ua",
    "url": "https://yasno.ua/",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true
   }
  ],
  "days": {
