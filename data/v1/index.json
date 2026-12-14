@@ -8,7 +8,7 @@
     "en": "Poltava region"
    },
    "source": "poe",
-   "updatedAt": "2026-12-14T18:28:35Z",
+   "updatedAt": "2026-12-14T19:56:35Z",
    "days": [
     "2026-12-14",
     "2026-12-15"
@@ -46,9 +46,10 @@
     "en": "Dnipro (CEK)"
    },
    "source": "yasno",
-   "updatedAt": "2026-12-13T22:00:38Z",
+   "updatedAt": "2026-12-14T19:56:35Z",
    "days": [
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
    ]
   },
   {
@@ -109,7 +110,7 @@
     "en": "Chernivtsi region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-14T18:49:45Z",
+   "updatedAt": "2026-12-14T19:56:35Z",
    "days": [
     "2026-12-14"
    ]
@@ -121,7 +122,7 @@
     "en": "Ivano-Frankivsk region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-14T19:21:34Z",
+   "updatedAt": "2026-12-14T19:56:35Z",
    "days": [
     "2026-12-14",
     "2026-12-15"
@@ -134,9 +135,10 @@
     "en": "Khmelnytskyi region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-14T19:07:35Z",
+   "updatedAt": "2026-12-14T19:56:35Z",
    "days": [
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
    ]
   },
   {
@@ -146,7 +148,7 @@
     "en": "Kirovohrad region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-14T17:49:41Z",
+   "updatedAt": "2026-12-14T19:56:35Z",
    "days": [
     "2026-12-14"
    ]
@@ -170,7 +172,7 @@
     "en": "Mykolaiv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-14T19:42:35Z",
+   "updatedAt": "2026-12-14T19:56:35Z",
    "days": [
     "2026-12-14",
     "2026-12-15"
