@@ -8,9 +8,10 @@
     "en": "Poltava region"
    },
    "source": "poe",
-   "updatedAt": "2026-12-14T12:56:34Z",
+   "updatedAt": "2026-12-14T18:28:35Z",
    "days": [
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
    ]
   },
   {
@@ -116,7 +117,7 @@
     "en": "Ivano-Frankivsk region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-14T18:21:58Z",
+   "updatedAt": "2026-12-14T18:28:35Z",
    "days": [
     "2026-12-14"
    ]
@@ -164,7 +165,7 @@
     "en": "Mykolaiv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-14T14:42:39Z",
+   "updatedAt": "2026-12-14T18:28:35Z",
    "days": [
     "2026-12-14",
     "2026-12-15"
