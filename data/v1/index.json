@@ -70,9 +70,10 @@
     "en": "Kyiv region"
    },
    "source": "dtek_data",
-   "updatedAt": "2026-12-14T18:07:35Z",
+   "updatedAt": "2026-12-14T19:28:36Z",
    "days": [
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
    ]
   },
   {
@@ -218,9 +219,10 @@
     "en": "Vinnytsia region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-14T18:42:42Z",
+   "updatedAt": "2026-12-14T19:28:36Z",
    "days": [
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
    ]
   },
   {
@@ -254,9 +256,10 @@
     "en": "Zaporizhzhia region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-13T22:00:38Z",
+   "updatedAt": "2026-12-14T19:28:36Z",
    "days": [
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
    ]
   },
   {
@@ -266,7 +269,7 @@
     "en": "Zhytomyr region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-14T19:00:36Z",
+   "updatedAt": "2026-12-14T19:28:36Z",
    "days": [
     "2026-12-14",
     "2026-12-15"
