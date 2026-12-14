@@ -70,7 +70,7 @@
     "en": "Kyiv region"
    },
    "source": "dtek_data",
-   "updatedAt": "2026-12-14T19:28:36Z",
+   "updatedAt": "2026-12-14T19:42:35Z",
    "days": [
     "2026-12-14",
     "2026-12-15"
@@ -169,7 +169,7 @@
     "en": "Mykolaiv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-14T18:28:35Z",
+   "updatedAt": "2026-12-14T19:42:35Z",
    "days": [
     "2026-12-14",
     "2026-12-15"
@@ -182,9 +182,10 @@
     "en": "Rivne region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-14T17:56:35Z",
+   "updatedAt": "2026-12-14T19:42:35Z",
    "days": [
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
    ]
   },
   {
