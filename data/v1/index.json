@@ -31,10 +31,10 @@
     "uk": "Дніпропетровська область (ДнЕМ)",
     "en": "Dnipropetrovsk region (DnEM)"
    },
-   "source": null,
-   "updatedAt": "2026-12-14T13:21:35Z",
+   "source": "yasno",
+   "updatedAt": "2026-12-14T22:07:37Z",
    "days": [
-    "2026-12-14"
+    "2026-12-15"
    ]
   },
   {
@@ -56,9 +56,8 @@
     "en": "Odesa region"
    },
    "source": "dtek_data",
-   "updatedAt": "2026-12-14T21:56:35Z",
+   "updatedAt": "2026-12-14T22:07:37Z",
    "days": [
-    "2026-12-14",
     "2026-12-15"
    ]
   },
@@ -69,9 +68,8 @@
     "en": "Kyiv region"
    },
    "source": "dtek_data",
-   "updatedAt": "2026-12-14T21:42:34Z",
+   "updatedAt": "2026-12-14T22:07:37Z",
    "days": [
-    "2026-12-14",
     "2026-12-15"
    ]
   },
@@ -141,10 +139,10 @@
     "uk": "Кіровоградська область",
     "en": "Kirovohrad region"
    },
-   "source": null,
-   "updatedAt": "2026-12-14T19:56:35Z",
+   "source": "bezsvitla",
+   "updatedAt": "2026-12-14T22:07:37Z",
    "days": [
-    "2026-12-14"
+    "2026-12-15"
    ]
   },
   {
@@ -201,10 +199,10 @@
     "uk": "Тернопільська область",
     "en": "Ternopil region"
    },
-   "source": null,
-   "updatedAt": "2026-12-14T20:07:34Z",
+   "source": "bezsvitla",
+   "updatedAt": "2026-12-14T22:07:37Z",
    "days": [
-    "2026-12-14"
+    "2026-12-15"
    ]
   },
   {
@@ -274,9 +272,8 @@
     "en": "Kyiv city"
    },
    "source": "yasno",
-   "updatedAt": "2026-12-14T19:21:34Z",
+   "updatedAt": "2026-12-14T22:07:37Z",
    "days": [
-    "2026-12-14",
     "2026-12-15"
    ]
   }
