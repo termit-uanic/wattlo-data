@@ -165,7 +165,7 @@
     "en": "Mykolaiv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-15T17:56:39Z",
+   "updatedAt": "2026-12-15T19:00:37Z",
    "days": [
     "2026-12-15"
    ]
@@ -189,9 +189,10 @@
     "en": "Sumy region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-15T13:42:35Z",
+   "updatedAt": "2026-12-15T19:00:37Z",
    "days": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   {
