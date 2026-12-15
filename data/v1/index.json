@@ -8,9 +8,8 @@
     "en": "Poltava region"
    },
    "source": "poe",
-   "updatedAt": "2026-12-15T21:42:36Z",
+   "updatedAt": "2026-12-15T22:00:34Z",
    "days": [
-    "2026-12-15",
     "2026-12-16"
    ]
   },
@@ -21,9 +20,8 @@
     "en": "Kharkiv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-15T19:21:37Z",
+   "updatedAt": "2026-12-15T22:00:34Z",
    "days": [
-    "2026-12-15",
     "2026-12-16"
    ]
   },
@@ -86,9 +84,8 @@
     "en": "Cherkasy region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-15T19:49:42Z",
+   "updatedAt": "2026-12-15T22:00:34Z",
    "days": [
-    "2026-12-15",
     "2026-12-16"
    ]
   },
@@ -99,9 +96,8 @@
     "en": "Chernihiv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-15T21:56:39Z",
+   "updatedAt": "2026-12-15T22:00:34Z",
    "days": [
-    "2026-12-15",
     "2026-12-16"
    ]
   },
@@ -112,9 +108,8 @@
     "en": "Chernivtsi region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-15T19:28:35Z",
+   "updatedAt": "2026-12-15T22:00:34Z",
    "days": [
-    "2026-12-15",
     "2026-12-16"
    ]
   },
@@ -125,9 +120,8 @@
     "en": "Ivano-Frankivsk region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-15T20:00:43Z",
+   "updatedAt": "2026-12-15T22:00:34Z",
    "days": [
-    "2026-12-15",
     "2026-12-16"
    ]
   },
@@ -138,9 +132,8 @@
     "en": "Khmelnytskyi region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-15T19:28:35Z",
+   "updatedAt": "2026-12-15T22:00:34Z",
    "days": [
-    "2026-12-15",
     "2026-12-16"
    ]
   },
@@ -150,7 +143,7 @@
     "uk": "Кіровоградська область",
     "en": "Kirovohrad region"
    },
-   "source": "bezsvitla",
+   "source": null,
    "updatedAt": "2026-12-15T20:42:33Z",
    "days": [
     "2026-12-15"
@@ -163,9 +156,8 @@
     "en": "Lviv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-15T21:42:36Z",
+   "updatedAt": "2026-12-15T22:00:34Z",
    "days": [
-    "2026-12-15",
     "2026-12-16"
    ]
   },
@@ -176,9 +168,8 @@
     "en": "Mykolaiv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-15T21:35:35Z",
+   "updatedAt": "2026-12-15T22:00:34Z",
    "days": [
-    "2026-12-15",
     "2026-12-16"
    ]
   },
@@ -189,9 +180,8 @@
     "en": "Rivne region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-15T19:42:42Z",
+   "updatedAt": "2026-12-15T22:00:34Z",
    "days": [
-    "2026-12-15",
     "2026-12-16"
    ]
   },
@@ -202,9 +192,8 @@
     "en": "Sumy region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-15T19:49:42Z",
+   "updatedAt": "2026-12-15T22:00:34Z",
    "days": [
-    "2026-12-15",
     "2026-12-16"
    ]
   },
@@ -215,9 +204,8 @@
     "en": "Ternopil region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-15T21:42:36Z",
+   "updatedAt": "2026-12-15T22:00:34Z",
    "days": [
-    "2026-12-15",
     "2026-12-16"
    ]
   },
@@ -228,9 +216,8 @@
     "en": "Vinnytsia region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-15T21:56:39Z",
+   "updatedAt": "2026-12-15T22:00:34Z",
    "days": [
-    "2026-12-15",
     "2026-12-16"
    ]
   },
@@ -241,9 +228,8 @@
     "en": "Volyn region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-15T19:56:42Z",
+   "updatedAt": "2026-12-15T22:00:34Z",
    "days": [
-    "2026-12-15",
     "2026-12-16"
    ]
   },
@@ -254,9 +240,8 @@
     "en": "Zakarpattia region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-15T19:49:42Z",
+   "updatedAt": "2026-12-15T22:00:34Z",
    "days": [
-    "2026-12-15",
     "2026-12-16"
    ]
   },
@@ -267,9 +252,8 @@
     "en": "Zaporizhzhia region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-15T20:42:33Z",
+   "updatedAt": "2026-12-15T22:00:34Z",
    "days": [
-    "2026-12-15",
     "2026-12-16"
    ]
   },
@@ -280,9 +264,8 @@
     "en": "Zhytomyr region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-15T20:42:33Z",
+   "updatedAt": "2026-12-15T22:00:34Z",
    "days": [
-    "2026-12-15",
     "2026-12-16"
    ]
   },
