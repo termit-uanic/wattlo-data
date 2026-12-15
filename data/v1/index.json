@@ -58,7 +58,7 @@
     "en": "Odesa region"
    },
    "source": "dtek_data",
-   "updatedAt": "2026-12-15T20:00:43Z",
+   "updatedAt": "2026-12-15T20:07:38Z",
    "days": [
     "2026-12-15",
     "2026-12-16"
@@ -96,9 +96,10 @@
     "en": "Chernihiv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-15T10:28:33Z",
+   "updatedAt": "2026-12-15T20:07:38Z",
    "days": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   {
