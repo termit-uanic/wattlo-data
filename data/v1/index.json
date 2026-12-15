@@ -7,7 +7,7 @@
     "uk": "Полтавська область",
     "en": "Poltava region"
    },
-   "source": "poe",
+   "source": "oe_data",
    "updatedAt": "2026-12-15T20:42:33Z",
    "days": [
     "2026-12-15",
@@ -60,7 +60,7 @@
     "en": "Odesa region"
    },
    "source": "dtek_data",
-   "updatedAt": "2026-12-15T20:07:38Z",
+   "updatedAt": "2026-12-15T21:35:35Z",
    "days": [
     "2026-12-15",
     "2026-12-16"
@@ -176,7 +176,7 @@
     "en": "Mykolaiv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-15T21:28:38Z",
+   "updatedAt": "2026-12-15T21:35:35Z",
    "days": [
     "2026-12-15",
     "2026-12-16"
@@ -215,7 +215,7 @@
     "en": "Ternopil region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-15T21:28:38Z",
+   "updatedAt": "2026-12-15T21:35:35Z",
    "days": [
     "2026-12-15",
     "2026-12-16"
