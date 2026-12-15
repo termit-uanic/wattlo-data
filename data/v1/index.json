@@ -176,7 +176,7 @@
     "en": "Mykolaiv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-15T19:35:35Z",
+   "updatedAt": "2026-12-15T21:28:38Z",
    "days": [
     "2026-12-15",
     "2026-12-16"
@@ -215,9 +215,10 @@
     "en": "Ternopil region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-15T16:14:35Z",
+   "updatedAt": "2026-12-15T21:28:38Z",
    "days": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   {
