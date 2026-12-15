@@ -21,9 +21,10 @@
     "en": "Kharkiv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-14T22:00:34Z",
+   "updatedAt": "2026-12-15T19:21:37Z",
    "days": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   {
@@ -105,7 +106,7 @@
     "en": "Chernivtsi region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-15T19:14:40Z",
+   "updatedAt": "2026-12-15T19:21:37Z",
    "days": [
     "2026-12-15"
    ]
@@ -250,9 +251,10 @@
     "en": "Zaporizhzhia region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-14T22:00:34Z",
+   "updatedAt": "2026-12-15T19:21:37Z",
    "days": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
    ]
   },
   {
