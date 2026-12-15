@@ -7,8 +7,8 @@
     "uk": "Полтавська область",
     "en": "Poltava region"
    },
-   "source": "oe_data",
-   "updatedAt": "2026-12-15T20:42:33Z",
+   "source": "poe",
+   "updatedAt": "2026-12-15T21:42:36Z",
    "days": [
     "2026-12-15",
     "2026-12-16"
@@ -163,7 +163,7 @@
     "en": "Lviv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-15T20:00:43Z",
+   "updatedAt": "2026-12-15T21:42:36Z",
    "days": [
     "2026-12-15",
     "2026-12-16"
@@ -215,7 +215,7 @@
     "en": "Ternopil region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-15T21:35:35Z",
+   "updatedAt": "2026-12-15T21:42:36Z",
    "days": [
     "2026-12-15",
     "2026-12-16"
