@@ -106,7 +106,7 @@
     "en": "Chernivtsi region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-16T13:35:34Z",
+   "updatedAt": "2026-12-16T18:35:35Z",
    "days": [
     "2026-12-16"
    ]
@@ -178,9 +178,10 @@
     "en": "Rivne region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-15T22:00:34Z",
+   "updatedAt": "2026-12-16T18:35:35Z",
    "days": [
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
    ]
   },
   {
@@ -190,9 +191,10 @@
     "en": "Sumy region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-16T12:14:44Z",
+   "updatedAt": "2026-12-16T18:35:35Z",
    "days": [
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
    ]
   },
   {
@@ -202,7 +204,7 @@
     "en": "Ternopil region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-16T18:28:35Z",
+   "updatedAt": "2026-12-16T18:35:35Z",
    "days": [
     "2026-12-16"
    ]
