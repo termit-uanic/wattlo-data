@@ -19,27 +19,27 @@
   "6.1",
   "6.2"
  ],
- "source": "oe_data",
+ "source": "poe",
  "sources": [
   {
    "id": "poe",
    "name": "poe.pl.ua",
    "url": "https://www.poe.pl.ua/disconnection/power-outages/",
-   "ok": false,
-   "error": "proxy request failed: URLError"
+   "ok": true
   },
   {
    "id": "oe_data",
    "name": "OE_OUTAGE_DATA (GitHub)",
    "url": "https://github.com/yaroslav2901/OE_OUTAGE_DATA",
-   "ok": true
+   "ok": true,
+   "agreement": 0.917
   },
   {
    "id": "bezsvitla",
    "name": "bezsvitla.com.ua",
    "url": "https://bezsvitla.com.ua/",
    "ok": true,
-   "agreement": 0.917
+   "agreement": 1.0
   }
  ],
  "days": {
@@ -48,7 +48,7 @@
    "1.2": "000000000111112000000111111120000111111120000111",
    "2.1": "000000000011111112000011111112000011111120000011",
    "2.2": "000000000001111111200001111111200001111112000001",
-   "3.1": "002000000000111111120000111111120000111111200000",
+   "3.1": "212000000000111111120000111111120000111111200000",
    "3.2": "111200000000011111112000011111112000011111120000",
    "4.1": "111111200000001111111200001111111200001111112000",
    "4.2": "011111120000000011111120000111111120000111111200",
@@ -58,6 +58,6 @@
    "6.2": "000000011112000000011111112000011111112000011111"
   }
  },
- "updatedAt": "2026-12-16T00:00:35Z",
+ "updatedAt": "2026-12-16T00:07:34Z",
  "attribution": "Schedules are collected from public sources (listed in 'sources'); the operators publish the official ones. Wattlo is not an official service."
 }
