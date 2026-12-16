@@ -108,9 +108,10 @@
     "en": "Chernivtsi region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-16T18:35:35Z",
+   "updatedAt": "2026-12-16T20:00:35Z",
    "days": [
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
    ]
   },
   {
@@ -210,7 +211,7 @@
     "en": "Ternopil region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-16T19:56:35Z",
+   "updatedAt": "2026-12-16T20:00:35Z",
    "days": [
     "2026-12-16",
     "2026-12-17"
