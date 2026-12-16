@@ -82,9 +82,10 @@
     "en": "Cherkasy region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-16T18:14:57Z",
+   "updatedAt": "2026-12-16T19:00:36Z",
    "days": [
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
    ]
   },
   {
@@ -94,9 +95,10 @@
     "en": "Chernihiv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-16T14:56:36Z",
+   "updatedAt": "2026-12-16T19:00:36Z",
    "days": [
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
    ]
   },
   {
@@ -206,7 +208,7 @@
     "en": "Ternopil region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-16T18:42:34Z",
+   "updatedAt": "2026-12-16T19:00:36Z",
    "days": [
     "2026-12-16"
    ]
