@@ -152,7 +152,7 @@
     "en": "Lviv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-16T22:00:34Z",
+   "updatedAt": "2026-12-17T04:14:33Z",
    "days": [
     "2026-12-17"
    ]
@@ -224,7 +224,7 @@
     "en": "Volyn region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-16T22:00:34Z",
+   "updatedAt": "2026-12-17T04:14:33Z",
    "days": [
     "2026-12-17"
    ]
@@ -247,8 +247,8 @@
     "uk": "Запорізька область",
     "en": "Zaporizhzhia region"
    },
-   "source": "bezsvitla",
-   "updatedAt": "2026-12-16T22:00:34Z",
+   "source": "oe_data",
+   "updatedAt": "2026-12-17T04:14:33Z",
    "days": [
     "2026-12-17"
    ]
@@ -259,7 +259,7 @@
     "uk": "Житомирська область",
     "en": "Zhytomyr region"
    },
-   "source": "bezsvitla",
+   "source": "oe_data",
    "updatedAt": "2026-12-17T00:35:57Z",
    "days": [
     "2026-12-17"
