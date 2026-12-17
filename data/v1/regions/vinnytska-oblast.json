@@ -32,7 +32,7 @@
    "name": "gpv-voe-vinnytsia (GitHub)",
    "url": "https://github.com/vn-progr/gpv-voe-vinnytsia",
    "ok": true,
-   "agreement": 0.667
+   "agreement": 0.75
   }
  ],
  "days": {
@@ -47,10 +47,10 @@
    "4.2": "000000001111000011111111000011111111000011111111",
    "5.1": "110000000000111100001111111100001111111100000000",
    "5.2": "110000000000111100001111111100000000111100000000",
-   "6.1": "111100000000111100001111111100001111110000000000",
+   "6.1": "111100000000111100001111111100001111110000001111",
    "6.2": "111100000000111100001111111100001111111100001111"
   }
  },
- "updatedAt": "2026-12-17T19:21:34Z",
+ "updatedAt": "2026-12-17T19:28:33Z",
  "attribution": "Schedules are collected from public sources (listed in 'sources'); the operators publish the official ones. Wattlo is not an official service."
 }
