@@ -256,9 +256,10 @@
     "en": "Zaporizhzhia region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-17T04:21:35Z",
+   "updatedAt": "2026-12-17T20:00:39Z",
    "days": [
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
    ]
   },
   {
@@ -268,7 +269,7 @@
     "en": "Zhytomyr region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-17T19:56:46Z",
+   "updatedAt": "2026-12-17T20:00:39Z",
    "days": [
     "2026-12-17",
     "2026-12-18"
