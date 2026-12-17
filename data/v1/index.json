@@ -82,7 +82,7 @@
     "en": "Cherkasy region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-17T09:49:41Z",
+   "updatedAt": "2026-12-17T20:07:43Z",
    "days": [
     "2026-12-17"
    ]
@@ -106,9 +106,10 @@
     "en": "Chernivtsi region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-17T17:07:45Z",
+   "updatedAt": "2026-12-17T20:07:43Z",
    "days": [
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
    ]
   },
   {
@@ -244,9 +245,10 @@
     "en": "Zakarpattia region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-16T22:00:34Z",
+   "updatedAt": "2026-12-17T20:07:43Z",
    "days": [
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
    ]
   },
   {
