@@ -33,9 +33,8 @@
     "en": "Dnipropetrovsk region (DnEM)"
    },
    "source": "yasno",
-   "updatedAt": "2026-12-18T20:35:57Z",
+   "updatedAt": "2026-12-18T22:08:01Z",
    "days": [
-    "2026-12-18",
     "2026-12-19"
    ]
   },
@@ -46,9 +45,8 @@
     "en": "Dnipro (CEK)"
    },
    "source": "yasno",
-   "updatedAt": "2026-12-18T20:49:50Z",
+   "updatedAt": "2026-12-18T22:08:01Z",
    "days": [
-    "2026-12-18",
     "2026-12-19"
    ]
   },
@@ -59,9 +57,8 @@
     "en": "Odesa region"
    },
    "source": "dtek_data",
-   "updatedAt": "2026-12-18T22:00:37Z",
+   "updatedAt": "2026-12-18T22:08:01Z",
    "days": [
-    "2026-12-18",
     "2026-12-19"
    ]
   },
@@ -72,9 +69,8 @@
     "en": "Kyiv region"
    },
    "source": "dtek_data",
-   "updatedAt": "2026-12-18T21:49:38Z",
+   "updatedAt": "2026-12-18T22:08:01Z",
    "days": [
-    "2026-12-18",
     "2026-12-19"
    ]
   },
@@ -85,9 +81,8 @@
     "en": "Cherkasy region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-18T19:49:38Z",
+   "updatedAt": "2026-12-18T22:08:01Z",
    "days": [
-    "2026-12-18",
     "2026-12-19"
    ]
   },
@@ -136,9 +131,8 @@
     "en": "Khmelnytskyi region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-18T20:14:37Z",
+   "updatedAt": "2026-12-18T22:08:01Z",
    "days": [
-    "2026-12-18",
     "2026-12-19"
    ]
   },
@@ -161,9 +155,8 @@
     "en": "Lviv region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-18T19:00:43Z",
+   "updatedAt": "2026-12-18T22:08:01Z",
    "days": [
-    "2026-12-18",
     "2026-12-19"
    ]
   },
@@ -222,10 +215,10 @@
     "uk": "Вінницька область",
     "en": "Vinnytsia region"
    },
-   "source": null,
-   "updatedAt": "2026-12-18T17:49:42Z",
+   "source": "voe_data",
+   "updatedAt": "2026-12-18T22:08:01Z",
    "days": [
-    "2026-12-18"
+    "2026-12-19"
    ]
   },
   {
@@ -286,9 +279,8 @@
     "en": "Kyiv city"
    },
    "source": "yasno",
-   "updatedAt": "2026-12-18T20:00:40Z",
+   "updatedAt": "2026-12-18T22:08:01Z",
    "days": [
-    "2026-12-18",
     "2026-12-19"
    ]
   }
