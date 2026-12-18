@@ -8,7 +8,7 @@
     "en": "Poltava region"
    },
    "source": "poe",
-   "updatedAt": "2026-12-18T19:42:38Z",
+   "updatedAt": "2026-12-18T21:14:41Z",
    "days": [
     "2026-12-18",
     "2026-12-19"
@@ -99,9 +99,10 @@
     "en": "Chernihiv region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-18T06:56:40Z",
+   "updatedAt": "2026-12-18T21:14:41Z",
    "days": [
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
    ]
   },
   {
