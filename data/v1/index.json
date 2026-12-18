@@ -133,9 +133,10 @@
     "en": "Khmelnytskyi region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-17T22:00:41Z",
+   "updatedAt": "2026-12-18T20:14:37Z",
    "days": [
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
    ]
   },
   {
@@ -256,7 +257,7 @@
     "en": "Zaporizhzhia region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-18T19:49:38Z",
+   "updatedAt": "2026-12-18T20:14:37Z",
    "days": [
     "2026-12-18",
     "2026-12-19"
