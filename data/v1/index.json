@@ -68,7 +68,7 @@
     "en": "Kyiv region"
    },
    "source": "dtek_data",
-   "updatedAt": "2026-12-18T06:42:33Z",
+   "updatedAt": "2026-12-18T06:56:40Z",
    "days": [
     "2026-12-18"
    ]
@@ -80,7 +80,7 @@
     "en": "Cherkasy region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-18T06:49:34Z",
+   "updatedAt": "2026-12-18T06:56:40Z",
    "days": [
     "2026-12-18"
    ]
@@ -92,7 +92,7 @@
     "en": "Chernihiv region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-17T22:00:41Z",
+   "updatedAt": "2026-12-18T06:56:40Z",
    "days": [
     "2026-12-18"
    ]
@@ -260,7 +260,7 @@
     "en": "Zhytomyr region"
    },
    "source": "bezsvitla",
-   "updatedAt": "2026-12-18T06:28:41Z",
+   "updatedAt": "2026-12-18T06:56:40Z",
    "days": [
     "2026-12-18"
    ]
