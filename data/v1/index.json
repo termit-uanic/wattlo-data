@@ -58,7 +58,7 @@
     "en": "Odesa region"
    },
    "source": "dtek_data",
-   "updatedAt": "2026-12-18T19:49:38Z",
+   "updatedAt": "2026-12-18T19:56:37Z",
    "days": [
     "2026-12-18",
     "2026-12-19"
@@ -71,7 +71,7 @@
     "en": "Kyiv region"
    },
    "source": "dtek_data",
-   "updatedAt": "2026-12-18T19:28:38Z",
+   "updatedAt": "2026-12-18T19:56:37Z",
    "days": [
     "2026-12-18",
     "2026-12-19"
@@ -269,7 +269,7 @@
     "en": "Zhytomyr region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-18T19:14:40Z",
+   "updatedAt": "2026-12-18T19:56:37Z",
    "days": [
     "2026-12-18",
     "2026-12-19"
