@@ -8,9 +8,8 @@
     "en": "Poltava region"
    },
    "source": "poe",
-   "updatedAt": "2026-12-18T21:21:38Z",
+   "updatedAt": "2026-12-18T22:00:37Z",
    "days": [
-    "2026-12-18",
     "2026-12-19"
    ]
   },
@@ -60,7 +59,7 @@
     "en": "Odesa region"
    },
    "source": "dtek_data",
-   "updatedAt": "2026-12-18T20:49:50Z",
+   "updatedAt": "2026-12-18T22:00:37Z",
    "days": [
     "2026-12-18",
     "2026-12-19"
@@ -223,7 +222,7 @@
     "uk": "Вінницька область",
     "en": "Vinnytsia region"
    },
-   "source": "voe_data",
+   "source": null,
    "updatedAt": "2026-12-18T17:49:42Z",
    "days": [
     "2026-12-18"
@@ -274,7 +273,7 @@
     "en": "Zhytomyr region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-18T21:56:43Z",
+   "updatedAt": "2026-12-18T22:00:37Z",
    "days": [
     "2026-12-18",
     "2026-12-19"
