@@ -19,7 +19,7 @@
     "uk": "Харківська область",
     "en": "Kharkiv region"
    },
-   "source": "oe_data",
+   "source": "bezsvitla",
    "updatedAt": "2026-12-17T22:00:41Z",
    "days": [
     "2026-12-18"
@@ -79,7 +79,7 @@
     "uk": "Черкаська область",
     "en": "Cherkasy region"
    },
-   "source": "oe_data",
+   "source": "bezsvitla",
    "updatedAt": "2026-12-18T06:56:40Z",
    "days": [
     "2026-12-18"
@@ -91,7 +91,7 @@
     "uk": "Чернігівська область",
     "en": "Chernihiv region"
    },
-   "source": "oe_data",
+   "source": "bezsvitla",
    "updatedAt": "2026-12-18T06:56:40Z",
    "days": [
     "2026-12-18"
@@ -103,8 +103,8 @@
     "uk": "Чернівецька область",
     "en": "Chernivtsi region"
    },
-   "source": null,
-   "updatedAt": "2026-12-18T08:21:53Z",
+   "source": "bezsvitla",
+   "updatedAt": "2026-12-18T15:35:38Z",
    "days": [
     "2026-12-18"
    ]
@@ -115,7 +115,7 @@
     "uk": "Івано-Франківська область",
     "en": "Ivano-Frankivsk region"
    },
-   "source": "oe_data",
+   "source": "bezsvitla",
    "updatedAt": "2026-12-18T14:07:37Z",
    "days": [
     "2026-12-18"
@@ -127,7 +127,7 @@
     "uk": "Хмельницька область",
     "en": "Khmelnytskyi region"
    },
-   "source": "oe_data",
+   "source": "bezsvitla",
    "updatedAt": "2026-12-17T22:00:41Z",
    "days": [
     "2026-12-18"
@@ -139,7 +139,7 @@
     "uk": "Кіровоградська область",
     "en": "Kirovohrad region"
    },
-   "source": null,
+   "source": "bezsvitla",
    "updatedAt": "2026-12-18T08:14:46Z",
    "days": [
     "2026-12-18"
@@ -151,7 +151,7 @@
     "uk": "Львівська область",
     "en": "Lviv region"
    },
-   "source": "oe_data",
+   "source": "bezsvitla",
    "updatedAt": "2026-12-18T11:42:38Z",
    "days": [
     "2026-12-18"
@@ -163,8 +163,8 @@
     "uk": "Миколаївська область",
     "en": "Mykolaiv region"
    },
-   "source": null,
-   "updatedAt": "2026-12-17T22:00:41Z",
+   "source": "bezsvitla",
+   "updatedAt": "2026-12-18T15:35:38Z",
    "days": [
     "2026-12-18"
    ]
@@ -175,7 +175,7 @@
     "uk": "Рівненська область",
     "en": "Rivne region"
    },
-   "source": "oe_data",
+   "source": "bezsvitla",
    "updatedAt": "2026-12-17T22:00:41Z",
    "days": [
     "2026-12-18"
@@ -187,8 +187,8 @@
     "uk": "Сумська область",
     "en": "Sumy region"
    },
-   "source": null,
-   "updatedAt": "2026-12-18T11:14:33Z",
+   "source": "bezsvitla",
+   "updatedAt": "2026-12-18T15:35:38Z",
    "days": [
     "2026-12-18"
    ]
@@ -199,8 +199,8 @@
     "uk": "Тернопільська область",
     "en": "Ternopil region"
    },
-   "source": null,
-   "updatedAt": "2026-12-18T11:14:33Z",
+   "source": "bezsvitla",
+   "updatedAt": "2026-12-18T15:35:38Z",
    "days": [
     "2026-12-18"
    ]
@@ -211,8 +211,8 @@
     "uk": "Вінницька область",
     "en": "Vinnytsia region"
    },
-   "source": "voe_data",
-   "updatedAt": "2026-12-18T14:28:38Z",
+   "source": "bezsvitla",
+   "updatedAt": "2026-12-18T15:35:38Z",
    "days": [
     "2026-12-18"
    ]
@@ -223,8 +223,8 @@
     "uk": "Волинська область",
     "en": "Volyn region"
    },
-   "source": null,
-   "updatedAt": "2026-12-18T11:14:33Z",
+   "source": "bezsvitla",
+   "updatedAt": "2026-12-18T15:35:38Z",
    "days": [
     "2026-12-18"
    ]
@@ -235,7 +235,7 @@
     "uk": "Закарпатська область",
     "en": "Zakarpattia region"
    },
-   "source": "oe_data",
+   "source": "bezsvitla",
    "updatedAt": "2026-12-17T22:00:41Z",
    "days": [
     "2026-12-18"
@@ -247,8 +247,8 @@
     "uk": "Запорізька область",
     "en": "Zaporizhzhia region"
    },
-   "source": "oe_data",
-   "updatedAt": "2026-12-18T11:42:38Z",
+   "source": "bezsvitla",
+   "updatedAt": "2026-12-18T15:35:38Z",
    "days": [
     "2026-12-18"
    ]
@@ -259,7 +259,7 @@
     "uk": "Житомирська область",
     "en": "Zhytomyr region"
    },
-   "source": "oe_data",
+   "source": "bezsvitla",
    "updatedAt": "2026-12-18T15:07:39Z",
    "days": [
     "2026-12-18"
