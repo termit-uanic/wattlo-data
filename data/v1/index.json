@@ -58,7 +58,7 @@
     "en": "Odesa region"
    },
    "source": "dtek_data",
-   "updatedAt": "2026-12-18T19:07:45Z",
+   "updatedAt": "2026-12-18T19:49:38Z",
    "days": [
     "2026-12-18",
     "2026-12-19"
@@ -84,9 +84,10 @@
     "en": "Cherkasy region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-18T06:56:40Z",
+   "updatedAt": "2026-12-18T19:49:38Z",
    "days": [
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
    ]
   },
   {
@@ -255,7 +256,7 @@
     "en": "Zaporizhzhia region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-18T19:42:38Z",
+   "updatedAt": "2026-12-18T19:49:38Z",
    "days": [
     "2026-12-18",
     "2026-12-19"
