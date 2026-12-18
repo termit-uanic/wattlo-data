@@ -187,7 +187,7 @@
     "uk": "Сумська область",
     "en": "Sumy region"
    },
-   "source": null,
+   "source": "bezsvitla",
    "updatedAt": "2026-12-18T11:14:33Z",
    "days": [
     "2026-12-18"
@@ -199,7 +199,7 @@
     "uk": "Тернопільська область",
     "en": "Ternopil region"
    },
-   "source": null,
+   "source": "bezsvitla",
    "updatedAt": "2026-12-18T11:14:33Z",
    "days": [
     "2026-12-18"
@@ -211,7 +211,7 @@
     "uk": "Вінницька область",
     "en": "Vinnytsia region"
    },
-   "source": "voe_data",
+   "source": "bezsvitla",
    "updatedAt": "2026-12-18T09:42:40Z",
    "days": [
     "2026-12-18"
@@ -223,7 +223,7 @@
     "uk": "Волинська область",
     "en": "Volyn region"
    },
-   "source": null,
+   "source": "bezsvitla",
    "updatedAt": "2026-12-18T11:14:33Z",
    "days": [
     "2026-12-18"
@@ -235,7 +235,7 @@
     "uk": "Закарпатська область",
     "en": "Zakarpattia region"
    },
-   "source": "oe_data",
+   "source": "bezsvitla",
    "updatedAt": "2026-12-17T22:00:41Z",
    "days": [
     "2026-12-18"
@@ -247,8 +247,8 @@
     "uk": "Запорізька область",
     "en": "Zaporizhzhia region"
    },
-   "source": "oe_data",
-   "updatedAt": "2026-12-18T11:28:33Z",
+   "source": "bezsvitla",
+   "updatedAt": "2026-12-18T11:35:40Z",
    "days": [
     "2026-12-18"
    ]
@@ -259,7 +259,7 @@
     "uk": "Житомирська область",
     "en": "Zhytomyr region"
    },
-   "source": "oe_data",
+   "source": "bezsvitla",
    "updatedAt": "2026-12-18T10:00:37Z",
    "days": [
     "2026-12-18"
