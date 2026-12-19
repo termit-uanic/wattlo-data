@@ -137,9 +137,10 @@
     "en": "Khmelnytskyi region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-19T18:21:35Z",
+   "updatedAt": "2026-12-19T21:21:50Z",
    "days": [
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
    ]
   },
   {
@@ -273,7 +274,7 @@
     "en": "Zhytomyr region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-19T17:42:38Z",
+   "updatedAt": "2026-12-19T21:21:50Z",
    "days": [
     "2026-12-19",
     "2026-12-20"
