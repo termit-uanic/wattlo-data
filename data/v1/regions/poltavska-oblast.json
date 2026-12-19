@@ -32,7 +32,7 @@
    "name": "OE_OUTAGE_DATA (GitHub)",
    "url": "https://github.com/yaroslav2901/OE_OUTAGE_DATA",
    "ok": true,
-   "agreement": 1.0
+   "agreement": 0.833
   },
   {
    "id": "bezsvitla",
@@ -54,10 +54,10 @@
    "4.2": "000000000000000000000111111120000111111120000111",
    "5.1": "000000000000000012000011111112000011111120000011",
    "5.2": "000000000000000011200001111111200001111112000001",
-   "6.1": "000000000000012011120000111111120000111111200000",
-   "6.2": "000000000000011111112000011111112000011111120000"
+   "6.1": "000000000000000011120000111111120000111111200000",
+   "6.2": "000000000000001111112000011111112000011111120000"
   }
  },
- "updatedAt": "2026-12-19T03:14:53Z",
+ "updatedAt": "2026-12-19T03:28:37Z",
  "attribution": "Schedules are collected from public sources (listed in 'sources'); the operators publish the official ones. Wattlo is not an official service."
 }
