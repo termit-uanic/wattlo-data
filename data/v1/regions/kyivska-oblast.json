@@ -28,11 +28,11 @@
    "ok": true
   },
   {
-   "id": "bezsvitla",
-   "name": "bezsvitla.com.ua",
-   "url": "https://bezsvitla.com.ua/",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "id": "svitlobot",
+   "name": "Світлобот / Svitlobot (svitlobot.in.ua, CC BY 4.0)",
+   "url": "https://github.com/Svitlobot-official/timetables",
+   "ok": true,
+   "agreement": 1.0
   }
  ],
  "days": {

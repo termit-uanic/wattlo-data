@@ -22,17 +22,17 @@
  "source": "voe_data",
  "sources": [
   {
-   "id": "bezsvitla",
-   "name": "bezsvitla.com.ua",
-   "url": "https://bezsvitla.com.ua/",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  {
    "id": "voe_data",
    "name": "gpv-voe-vinnytsia (GitHub)",
    "url": "https://github.com/vn-progr/gpv-voe-vinnytsia",
    "ok": true
+  },
+  {
+   "id": "svitlobot",
+   "name": "Світлобот / Svitlobot (svitlobot.in.ua, CC BY 4.0)",
+   "url": "https://github.com/Svitlobot-official/timetables",
+   "ok": true,
+   "agreement": 0.0
   }
  ],
  "days": {
