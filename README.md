@@ -25,7 +25,7 @@ and Wear OS watch app), collected from public sources into one small JSON file p
 
 `v1/index.json` lists the regions: `{"version": 1, "regions": [{"region", "name": {"uk", "en"}, "source", "updatedAt", "days"}]}`.
 
-`v1/regions/<region>.json` (the name of the file is the page of the region on bezsvitla.com.ua):
+`v1/regions/<region>.json` (the name of the file is the slug of the region):
 
 ```json
 {
@@ -63,9 +63,22 @@ In the order they are tried (see `collector/regions.py`; the first one that has 
   Dnipropetrovsk region, Odesa region).
 * [yaroslav2901/OE_OUTAGE_DATA](https://github.com/yaroslav2901/OE_OUTAGE_DATA) and
   [vn-progr/gpv-voe-vinnytsia](https://github.com/vn-progr/gpv-voe-vinnytsia): the JSON of the regional power companies,
-  collected by volunteers. They sometimes lag behind the sites by hours, so bezsvitla.com.ua goes before them.
+  collected by volunteers. They can lag behind the sites by hours.
+* The public preview of the official Telegram channel of the operator (`t.me/s/<channel>`), when it posts the schedule
+  as text ("Черга 1.1: 12-14, 16-18"): Kirovohrad region (`SvitloKropyvnytskyiMisto`), where it goes first. Other
+  operators post pictures or free text, so only the channels that were checked are used.
+* [Svitlobot timetables](https://github.com/Svitlobot-official/timetables) (CC BY 4.0, [Світлобот](https://svitlobot.in.ua)):
+  a JSON per queue for every region. It is a mirror of the sources above (and of the channels), so it can lag and is
+  tried after the first-hand ones; it is the only source of some regions (Mykolaiv, Sumy, Volyn, Chernivtsi).
 * [bezsvitla.com.ua](https://bezsvitla.com.ua/): the page of every region (its terms allow using the materials with an
-  active link to it, which is what `sources` is for).
+  active link to it, which is what `sources` is for). Since 2026-12-20 the site asks for a browser check and answers
+  the collector with 403, so it is the last resort of every chain and **is switched off** (its parser is kept).
+
+Any source can be switched off without touching the chains: `DISABLED_SOURCES` in `collector/regions.py` (now
+`bezsvitla`), or the environment variable `COLLECTOR_DISABLED_SOURCES` with ids separated by commas, which replaces that
+list (`COLLECTOR_DISABLED_SOURCES=` empty switches everything on, `COLLECTOR_DISABLED_SOURCES=bezsvitla,telegram` turns
+off two). A switched-off source is not asked and does not appear in `sources` of the files. In a GitHub Actions workflow
+it is an `env:` entry of the collector step; an unknown id stops the run, so a typo is not silent.
 * poe.pl.ua, the official schedule of Poltava region, goes first there. It does not answer to requests from outside Ukraine
   (the GitHub runners are in the USA), so the collector asks it through a Ukrainian proxy, which is set by the secrets
   `POE_PROXY_USER` and `POE_PROXY_PASSWORD` of the repository. Without them, or when the proxy fails, the next source of the

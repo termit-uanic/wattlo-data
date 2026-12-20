@@ -1,14 +1,17 @@
+import dataclasses
 import json
 import os
 import tempfile
 import unittest
+from unittest import mock
 from datetime import datetime, timezone
 
 from collector import build, regions, sources
 
 NOW = datetime(2026, 11, 21, 10, 0, tzinfo=timezone.utc)
 TODAY, TOMORROW = "2026-11-21", "2026-11-22"
-LVIV = next(r for r in regions.REGIONS if r.slug == "lvivska-oblast")
+# the chain is fixed here, so the tests do not depend on how regions.py orders the sources
+LVIV = dataclasses.replace(next(r for r in regions.REGIONS if r.slug == "lvivska-oblast"), sources=("bezsvitla", "oe_data"))
 
 
 def day(*off):
@@ -23,6 +26,11 @@ def result(region, **per_queue):
 
 
 class Merge(unittest.TestCase):
+    def setUp(self):  # every source is on here: the chain of the tests has bezsvitla in it
+        patcher = mock.patch.dict(os.environ, {regions.DISABLED_ENV: ""})
+        patcher.start()
+        self.addCleanup(patcher.stop)
+
     def fetcher(self, answers):
         def fetch(source, region, now=None):
             a = answers[source]
@@ -71,6 +79,11 @@ class Merge(unittest.TestCase):
 
 
 class Files(unittest.TestCase):
+    def setUp(self):
+        patcher = mock.patch.dict(os.environ, {regions.DISABLED_ENV: ""})
+        patcher.start()
+        self.addCleanup(patcher.stop)
+
     def test_updated_at_moves_only_with_the_schedule(self):
         res = result(LVIV)
         doc = build.region_file(LVIV, "bezsvitla", res, [], None, NOW)
@@ -103,14 +116,14 @@ class Files(unittest.TestCase):
                 self.assertEqual(len(json.load(f)["regions"]), 23)
 
     def test_a_region_without_a_source_keeps_its_old_file_and_counts_as_failing_without_today(self):
-        calls = {"n": 0}
+        down = {"on": False}
         def fetch(source, region, now=None):
-            calls["n"] += 1
-            if calls["n"] > 60:  # the second run: everything is down
+            if down["on"]:  # the second run: everything is down
                 raise sources.SourceError("down")
             return result(region)
         with tempfile.TemporaryDirectory() as out:
             self.assertEqual(build.run(out, None, fetch, NOW), 0)
+            down["on"] = True
             # the next day nothing answers: the files are kept, but they have no day of today
             next_day = datetime(2026, 11, 22, 10, 0, tzinfo=timezone.utc)
             self.assertEqual(build.run(out, None, fetch, next_day), 23)

@@ -47,8 +47,13 @@ def collect_region(region, fetcher=sources.fetch, now: datetime = None):
     now = now or datetime.now(timezone.utc)
     today = sources.today_kyiv(now).isoformat()
     report, results = [], {}
+    off = regions.disabled_sources()
     for source in region.sources:
+        if source in off:
+            continue  # switched off (see regions.DISABLED_SOURCES): not asked and not in the report
         name, url = regions.SOURCE_INFO[source]
+        if source == "telegram" and region.telegram:
+            url = "https://t.me/" + region.telegram
         entry = {"id": source, "name": name, "url": url}
         try:
             result = fetcher(source, region, now=now)

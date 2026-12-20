@@ -70,7 +70,8 @@ class Yasno(unittest.TestCase):
         by = {r.slug: r for r in regions.REGIONS}
         self.assertEqual(by["dnipropetrovska-oblast"].yasno, (3, 301))
         self.assertEqual(by["dnipro-cek"].yasno, (3, 303))
-        self.assertEqual(by["dnipro-cek"].sources, ("yasno",))
+        self.assertEqual(by["dnipro-cek"].sources[0], "yasno")
+        self.assertNotIn("bezsvitla", by["dnipro-cek"].sources)  # it mixes both operators
 
 
 class Mirror(unittest.TestCase):

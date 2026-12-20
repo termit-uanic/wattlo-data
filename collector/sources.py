@@ -10,6 +10,7 @@ import os
 import re
 import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
@@ -160,6 +161,103 @@ def parse_mirror(text: str, queues, now: datetime = None):
     return out
 
 
+# ---------------------------------------------------------------- Svitlobot (a mirror, JSON per queue)
+
+# "slots" of a day: 24 values, one per hour: 0 power on, 1 off the whole hour, 2 off the first half, 3 off the second
+_SVITLOBOT_HOUR = {0: "00", 1: "11", 2: "10", 3: "01"}
+
+
+def parse_svitlobot_queue(text: str, now: datetime = None):
+    """One group file (<region>/<group>.json) -> {day: states}. A day with null slots is not published yet.
+    A file whose source has not been updated for MAX_FILE_AGE is refused: the mirror keeps the last week as it was."""
+    now = now or datetime.now(timezone.utc)
+    root = json.loads(text)
+    stamp = root.get("source_updated_at") or root.get("updated_at")
+    if isinstance(stamp, str):
+        try:
+            updated = datetime.fromisoformat(stamp)
+        except ValueError:
+            updated = None
+        if updated is not None and now - updated > MAX_FILE_AGE:
+            raise SourceError(f"file not updated since {stamp}")
+    out = {}
+    for d in root.get("days") or []:
+        slots = d.get("slots")
+        if not isinstance(slots, list) or len(slots) != 24 or not all(s in _SVITLOBOT_HOUR for s in slots):
+            continue
+        out[d["date"]] = "".join(_SVITLOBOT_HOUR[s] for s in slots)
+    return out
+
+
+# ---------------------------------------------------------------- the public preview of a Telegram channel
+
+_TG_POST_RE = re.compile(r'data-post="[^"]+/(\d+)"(.*?)(?=data-post="|\Z)', re.S)
+_TG_TEXT_RE = re.compile(r'class="tgme_widget_message_text[^"]*"[^>]*>(.*?)</div>', re.S)
+_TG_TIME_RE = re.compile(r'<time[^>]*datetime="([^"]+)"')
+_TG_DATE_RE = re.compile(r"(\d\d)\.(\d\d)\.(\d{4})")
+_TG_LINE_RE = re.compile(r"(?:Черга|Підчерга|Група)\s+(\d+(?:\.\d+)?)\s*:?\s*(.*)", re.I)
+_TG_RANGE_RE = re.compile(r"(\d{1,2})(?::(\d\d))?\s*[-–—]\s*(\d{1,2})(?::(\d\d))?")
+
+
+def _tg_text(fragment: str) -> str:
+    fragment = re.sub(r"<br\s*/?>", "\n", fragment)
+    return html.unescape(re.sub(r"<[^>]+>", "", fragment))
+
+
+def _tg_states(rest: str):
+    """The hours of one line ("12-14, 16-18" or "08:30-10:00") -> a day; None if the line gives no hours."""
+    ranges = _TG_RANGE_RE.findall(rest)
+    if not ranges:
+        return "0" * SLOTS if re.search(r"немає|не плануєтьс|не передбачен|відсутн", rest, re.I) else None
+    flags = ["0"] * SLOTS
+    for h1, m1, h2, m2 in ranges:
+        a = int(h1) * 2 + (int(m1) // 30 if m1 else 0)
+        b = min(SLOTS, int(h2) * 2 + (int(m2) // 30 if m2 else 0))
+        if not 0 <= a < b:
+            return None
+        for k in range(a, b):
+            flags[k] = "1"
+    return "".join(flags)
+
+
+def parse_telegram(page: str, queues, now: datetime = None):
+    """The posts of the channel with lines "Черга 2.1: 12-14, 16-18" under a date ("На 20.12.2026 ... "). For every
+    date the latest post that has the date wins (the operator reissues the whole schedule when it changes).
+    Hours "h1-h2" are the hours without power, "24" ends the day. A post that lists less than 80% of the queues, or
+    has no date, is not a schedule and is skipped."""
+    now = now or datetime.now(timezone.utc)
+    best = {}  # day -> (posted at, {queue: states})
+    for m in _TG_POST_RE.finditer(page):
+        body = m.group(2)
+        t = _TG_TEXT_RE.search(body)
+        when = _TG_TIME_RE.search(body)
+        if not t or not when:
+            continue
+        text = _tg_text(t.group(1))
+        d = _TG_DATE_RE.search(text.split("Черга", 1)[0])
+        if not d:
+            continue
+        try:
+            day = date(int(d.group(3)), int(d.group(2)), int(d.group(1))).isoformat()
+            posted = datetime.fromisoformat(when.group(1))
+        except ValueError:
+            continue
+        found = {}
+        for line in text.splitlines():
+            lm = _TG_LINE_RE.match(line.strip())
+            if lm and lm.group(1) in queues:
+                states = _tg_states(lm.group(2))
+                if states is not None:
+                    found[lm.group(1)] = states
+        if len(found) >= 0.8 * len(queues) and (day not in best or posted >= best[day][0]):
+            best[day] = (posted, found)
+    out = {}
+    for day, (_, found) in best.items():
+        for q, states in found.items():
+            out.setdefault(q, {})[day] = states
+    return out
+
+
 # ---------------------------------------------------------------- poe.pl.ua
 
 _POE_ROW_RE = re.compile(r'<td class="gpv-q"[^>]*>\s*(\d\.\d)\s*</td>(.*?)</tr>', re.S)
@@ -245,6 +343,26 @@ def fetch_poe(region: regions.Region, poster, now: datetime):
             out.setdefault(q, {})[day.isoformat()] = states
     return out
 
+SVITLOBOT_RAW = "https://raw.githubusercontent.com/Svitlobot-official/timetables/main/"
+TELEGRAM_PREVIEW = "https://t.me/s/"
+
+
+def fetch_svitlobot(region: regions.Region, getter, now: datetime):
+    """A file per queue. Queues that fail are left out; coverage is judged by the caller (MIN_COVERAGE), but if the
+    very first requests all fail the source is down."""
+    def one(q):
+        try:
+            return q, parse_svitlobot_queue(getter(f"{SVITLOBOT_RAW}{region.svitlobot}/{q}.json"), now)
+        except (SourceError, ValueError, KeyError, TypeError) as e:
+            return q, e
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        got = list(pool.map(one, region.queues))
+    out = {q: days for q, days in got if isinstance(days, dict) and days}
+    if not out:
+        errors = [e for _, e in got if isinstance(e, Exception)]
+        raise SourceError(str(errors[0]) if errors else "no queue has a schedule")
+    return out
+
 
 def fetch(source: str, region: regions.Region, getter=http_get, now: datetime = None, poster=http_post_poe):
     """{queue: {day: states}} of the region from the source; raises SourceError."""
@@ -254,6 +372,14 @@ def fetch(source: str, region: regions.Region, getter=http_get, now: datetime = 
         return parse_bezsvitla(text, region.queues, today_kyiv(now))
     if source == "poe":
         return fetch_poe(region, poster, now)
+    if source == "svitlobot":
+        if not region.svitlobot:
+            raise SourceError("the region is not in Svitlobot")
+        return fetch_svitlobot(region, getter, now)
+    if source == "telegram":
+        if not region.telegram:
+            raise SourceError("no Telegram channel known")
+        return parse_telegram(getter(TELEGRAM_PREVIEW + region.telegram), region.queues, now)
     if source == "yasno":
         rid, did = region.yasno
         text = getter(f"https://app.yasno.ua/api/blackout-service/public/shutdowns/regions/{rid}/dsos/{did}/planned-outages")
