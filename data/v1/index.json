@@ -8,9 +8,8 @@
     "en": "Poltava region"
    },
    "source": "poe",
-   "updatedAt": "2026-12-20T21:07:39Z",
+   "updatedAt": "2026-12-20T22:00:49Z",
    "days": [
-    "2026-12-20",
     "2026-12-21"
    ]
   },
@@ -47,9 +46,8 @@
     "en": "Dnipro (CEK)"
    },
    "source": "yasno",
-   "updatedAt": "2026-12-20T18:28:37Z",
+   "updatedAt": "2026-12-20T22:00:49Z",
    "days": [
-    "2026-12-20",
     "2026-12-21"
    ]
   },
@@ -111,7 +109,7 @@
     "uk": "Чернівецька область",
     "en": "Chernivtsi region"
    },
-   "source": "svitlobot",
+   "source": null,
    "updatedAt": "2026-12-20T10:14:39Z",
    "days": [
     "2026-12-14",
