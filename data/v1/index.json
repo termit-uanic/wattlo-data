@@ -68,7 +68,7 @@
     "en": "Kyiv region"
    },
    "source": "dtek_data",
-   "updatedAt": "2026-12-21T14:42:55Z",
+   "updatedAt": "2026-12-21T17:35:40Z",
    "days": [
     "2026-12-21"
    ]
@@ -140,9 +140,8 @@
     "en": "Kirovohrad region"
    },
    "source": "telegram",
-   "updatedAt": "2026-12-21T16:00:41Z",
+   "updatedAt": "2026-12-21T17:35:40Z",
    "days": [
-    "2026-12-19",
     "2026-12-20",
     "2026-12-21"
    ]
