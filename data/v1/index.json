@@ -117,9 +117,10 @@
     "en": "Ivano-Frankivsk region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-21T15:21:41Z",
+   "updatedAt": "2026-12-21T18:42:38Z",
    "days": [
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
    ]
   },
   {
@@ -167,9 +168,10 @@
     "en": "Mykolaiv region"
    },
    "source": "svitlobot",
-   "updatedAt": "2026-12-21T17:56:40Z",
+   "updatedAt": "2026-12-21T18:42:38Z",
    "days": [
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
    ]
   },
   {
