@@ -20,9 +20,8 @@
     "en": "Kharkiv region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-21T18:00:38Z",
+   "updatedAt": "2026-12-21T22:14:39Z",
    "days": [
-    "2026-12-21",
     "2026-12-22"
    ]
   },
@@ -69,7 +68,7 @@
     "en": "Kyiv region"
    },
    "source": "dtek_data",
-   "updatedAt": "2026-12-21T22:07:39Z",
+   "updatedAt": "2026-12-21T22:14:39Z",
    "days": [
     "2026-12-22"
    ]
@@ -93,9 +92,8 @@
     "en": "Chernihiv region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-21T20:07:38Z",
+   "updatedAt": "2026-12-21T22:14:39Z",
    "days": [
-    "2026-12-21",
     "2026-12-22"
    ]
   },
@@ -106,7 +104,7 @@
     "en": "Chernivtsi region"
    },
    "source": "svitlobot",
-   "updatedAt": "2026-12-21T22:07:39Z",
+   "updatedAt": "2026-12-21T22:14:39Z",
    "days": [
     "2026-12-21",
     "2026-12-22"
@@ -119,9 +117,8 @@
     "en": "Ivano-Frankivsk region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-21T18:42:38Z",
+   "updatedAt": "2026-12-21T22:14:39Z",
    "days": [
-    "2026-12-21",
     "2026-12-22"
    ]
   },
@@ -132,9 +129,8 @@
     "en": "Khmelnytskyi region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-21T19:56:40Z",
+   "updatedAt": "2026-12-21T22:14:39Z",
    "days": [
-    "2026-12-21",
     "2026-12-22"
    ]
   },
@@ -159,9 +155,8 @@
     "en": "Lviv region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-21T18:35:39Z",
+   "updatedAt": "2026-12-21T22:14:39Z",
    "days": [
-    "2026-12-21",
     "2026-12-22"
    ]
   },
@@ -210,9 +205,8 @@
     "en": "Ternopil region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-21T20:42:40Z",
+   "updatedAt": "2026-12-21T22:14:39Z",
    "days": [
-    "2026-12-21",
     "2026-12-22"
    ]
   },
@@ -248,9 +242,8 @@
     "en": "Zakarpattia region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-21T18:28:40Z",
+   "updatedAt": "2026-12-21T22:14:39Z",
    "days": [
-    "2026-12-21",
     "2026-12-22"
    ]
   },
@@ -261,9 +254,8 @@
     "en": "Zaporizhzhia region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-21T21:49:39Z",
+   "updatedAt": "2026-12-21T22:14:39Z",
    "days": [
-    "2026-12-21",
     "2026-12-22"
    ]
   },
@@ -274,9 +266,8 @@
     "en": "Zhytomyr region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-21T20:35:40Z",
+   "updatedAt": "2026-12-21T22:14:39Z",
    "days": [
-    "2026-12-21",
     "2026-12-22"
    ]
   },
