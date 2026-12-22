@@ -8,7 +8,7 @@
     "en": "Poltava region"
    },
    "source": "poe",
-   "updatedAt": "2026-12-22T04:14:37Z",
+   "updatedAt": "2026-12-22T04:28:55Z",
    "days": [
     "2026-12-22"
    ]
@@ -56,7 +56,7 @@
     "en": "Odesa region"
    },
    "source": "dtek_data",
-   "updatedAt": "2026-12-21T22:07:39Z",
+   "updatedAt": "2026-12-22T04:28:55Z",
    "days": [
     "2026-12-22"
    ]
@@ -141,7 +141,7 @@
     "en": "Kirovohrad region"
    },
    "source": "telegram",
-   "updatedAt": "2026-12-22T04:14:37Z",
+   "updatedAt": "2026-12-22T04:28:55Z",
    "days": [
     "2026-12-21",
     "2026-12-22"
@@ -265,7 +265,7 @@
     "en": "Zhytomyr region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-22T04:07:40Z",
+   "updatedAt": "2026-12-22T04:28:55Z",
    "days": [
     "2026-12-22"
    ]
