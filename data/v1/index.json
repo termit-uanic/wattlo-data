@@ -8,9 +8,8 @@
     "en": "Poltava region"
    },
    "source": "poe",
-   "updatedAt": "2026-12-22T21:00:41Z",
+   "updatedAt": "2026-12-22T22:00:37Z",
    "days": [
-    "2026-12-22",
     "2026-12-23"
    ]
   },
@@ -111,7 +110,7 @@
     "uk": "Чернівецька область",
     "en": "Chernivtsi region"
    },
-   "source": "svitlobot",
+   "source": null,
    "updatedAt": "2026-12-22T19:14:37Z",
    "days": [
     "2026-12-21",
@@ -245,7 +244,7 @@
     "uk": "Волинська область",
     "en": "Volyn region"
    },
-   "source": "svitlobot",
+   "source": null,
    "updatedAt": "2026-12-22T18:56:46Z",
    "days": [
     "2026-12-21",
