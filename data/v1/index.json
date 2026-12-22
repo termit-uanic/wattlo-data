@@ -20,9 +20,8 @@
     "en": "Kharkiv region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-22T19:07:54Z",
+   "updatedAt": "2026-12-22T22:14:55Z",
    "days": [
-    "2026-12-22",
     "2026-12-23"
    ]
   },
@@ -69,9 +68,8 @@
     "en": "Kyiv region"
    },
    "source": "dtek_data",
-   "updatedAt": "2026-12-22T20:42:38Z",
+   "updatedAt": "2026-12-22T22:14:55Z",
    "days": [
-    "2026-12-22",
     "2026-12-23"
    ]
   },
@@ -82,9 +80,8 @@
     "en": "Cherkasy region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-22T19:35:38Z",
+   "updatedAt": "2026-12-22T22:14:55Z",
    "days": [
-    "2026-12-22",
     "2026-12-23"
    ]
   },
@@ -95,9 +92,8 @@
     "en": "Chernihiv region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-22T19:49:59Z",
+   "updatedAt": "2026-12-22T22:14:55Z",
    "days": [
-    "2026-12-22",
     "2026-12-23"
    ]
   },
@@ -186,9 +182,8 @@
     "en": "Rivne region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-22T18:35:45Z",
+   "updatedAt": "2026-12-22T22:14:55Z",
    "days": [
-    "2026-12-22",
     "2026-12-23"
    ]
   },
@@ -213,9 +208,8 @@
     "en": "Ternopil region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-22T18:42:39Z",
+   "updatedAt": "2026-12-22T22:14:55Z",
    "days": [
-    "2026-12-22",
     "2026-12-23"
    ]
   },
@@ -252,9 +246,8 @@
     "en": "Zakarpattia region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-22T19:14:37Z",
+   "updatedAt": "2026-12-22T22:14:55Z",
    "days": [
-    "2026-12-22",
     "2026-12-23"
    ]
   },
@@ -265,9 +258,8 @@
     "en": "Zaporizhzhia region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-22T21:49:42Z",
+   "updatedAt": "2026-12-22T22:14:55Z",
    "days": [
-    "2026-12-22",
     "2026-12-23"
    ]
   },
@@ -278,9 +270,8 @@
     "en": "Zhytomyr region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-22T19:07:54Z",
+   "updatedAt": "2026-12-22T22:14:55Z",
    "days": [
-    "2026-12-22",
     "2026-12-23"
    ]
   },
@@ -291,9 +282,8 @@
     "en": "Kyiv city"
    },
    "source": "dtek_data",
-   "updatedAt": "2026-12-22T19:35:38Z",
+   "updatedAt": "2026-12-22T22:14:55Z",
    "days": [
-    "2026-12-22",
     "2026-12-23"
    ]
   }
