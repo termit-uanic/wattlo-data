@@ -19,7 +19,7 @@
   "6.1",
   "6.2"
  ],
- "source": null,
+ "source": "svitlobot",
  "sources": [
   {
    "id": "oe_data",
@@ -32,8 +32,7 @@
    "id": "svitlobot",
    "name": "Світлобот / Svitlobot (svitlobot.in.ua, CC BY 4.0)",
    "url": "https://github.com/Svitlobot-official/timetables",
-   "ok": false,
-   "error": "no schedule of today for most queues"
+   "ok": true
   }
  ],
  "days": {
