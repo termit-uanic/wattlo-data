@@ -8,9 +8,8 @@
     "en": "Poltava region"
    },
    "source": "poe",
-   "updatedAt": "2026-12-23T21:07:40Z",
+   "updatedAt": "2026-12-23T22:00:41Z",
    "days": [
-    "2026-12-23",
     "2026-12-24"
    ]
   },
@@ -111,7 +110,7 @@
     "uk": "Чернівецька область",
     "en": "Chernivtsi region"
    },
-   "source": "svitlobot",
+   "source": null,
    "updatedAt": "2026-12-23T08:42:38Z",
    "days": [
     "2026-12-21",
@@ -125,7 +124,7 @@
     "uk": "Івано-Франківська область",
     "en": "Ivano-Frankivsk region"
    },
-   "source": "oe_data",
+   "source": null,
    "updatedAt": "2026-12-23T14:49:37Z",
    "days": [
     "2026-12-23"
@@ -137,7 +136,7 @@
     "uk": "Хмельницька область",
     "en": "Khmelnytskyi region"
    },
-   "source": "oe_data",
+   "source": null,
    "updatedAt": "2026-12-23T19:28:43Z",
    "days": [
     "2026-12-23",
@@ -164,7 +163,7 @@
     "uk": "Львівська область",
     "en": "Lviv region"
    },
-   "source": "oe_data",
+   "source": null,
    "updatedAt": "2026-12-23T14:14:42Z",
    "days": [
     "2026-12-23"
@@ -191,7 +190,7 @@
     "uk": "Рівненська область",
     "en": "Rivne region"
    },
-   "source": "oe_data",
+   "source": null,
    "updatedAt": "2026-12-22T22:14:55Z",
    "days": [
     "2026-12-23"
@@ -218,7 +217,7 @@
     "uk": "Тернопільська область",
     "en": "Ternopil region"
    },
-   "source": "oe_data",
+   "source": null,
    "updatedAt": "2026-12-23T12:56:38Z",
    "days": [
     "2026-12-23"
@@ -230,10 +229,13 @@
     "uk": "Вінницька область",
     "en": "Vinnytsia region"
    },
-   "source": "voe_data",
-   "updatedAt": "2026-12-23T18:42:43Z",
+   "source": "svitlobot",
+   "updatedAt": "2026-12-23T22:00:41Z",
    "days": [
-    "2026-12-23"
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24"
    ]
   },
   {
@@ -256,7 +258,7 @@
     "uk": "Закарпатська область",
     "en": "Zakarpattia region"
    },
-   "source": "oe_data",
+   "source": null,
    "updatedAt": "2026-12-22T22:14:55Z",
    "days": [
     "2026-12-23"

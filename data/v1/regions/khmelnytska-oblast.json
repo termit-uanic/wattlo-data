@@ -19,13 +19,14 @@
   "6.1",
   "6.2"
  ],
- "source": "oe_data",
+ "source": null,
  "sources": [
   {
    "id": "oe_data",
    "name": "OE_OUTAGE_DATA (GitHub)",
    "url": "https://github.com/yaroslav2901/OE_OUTAGE_DATA",
-   "ok": true
+   "ok": false,
+   "error": "no schedule of today for most queues"
   },
   {
    "id": "svitlobot",
