@@ -34,9 +34,10 @@
     "en": "Dnipropetrovsk region (DnEM)"
    },
    "source": "yasno",
-   "updatedAt": "2026-12-23T16:54:48Z",
+   "updatedAt": "2026-12-23T20:42:40Z",
    "days": [
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
    ]
   },
   {
@@ -46,9 +47,10 @@
     "en": "Dnipro (CEK)"
    },
    "source": "yasno",
-   "updatedAt": "2026-12-23T07:42:37Z",
+   "updatedAt": "2026-12-23T20:42:40Z",
    "days": [
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
    ]
   },
   {
