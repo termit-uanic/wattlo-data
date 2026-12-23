@@ -118,7 +118,7 @@
     "en": "Ivano-Frankivsk region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-23T13:21:39Z",
+   "updatedAt": "2026-12-23T14:49:37Z",
    "days": [
     "2026-12-23"
    ]
@@ -142,9 +142,8 @@
     "en": "Kirovohrad region"
    },
    "source": "telegram",
-   "updatedAt": "2026-12-23T07:49:40Z",
+   "updatedAt": "2026-12-23T14:49:37Z",
    "days": [
-    "2026-12-21",
     "2026-12-22",
     "2026-12-23"
    ]
@@ -270,7 +269,7 @@
     "en": "Zhytomyr region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-23T13:07:40Z",
+   "updatedAt": "2026-12-23T14:49:37Z",
    "days": [
     "2026-12-23"
    ]
