@@ -19,15 +19,13 @@
   "6.1",
   "6.2"
  ],
- "source": null,
+ "source": "oe_data",
  "sources": [
   {
    "id": "oe_data",
    "name": "OE_OUTAGE_DATA (GitHub)",
    "url": "https://github.com/yaroslav2901/OE_OUTAGE_DATA",
-   "ok": false,
-   "error": "the file has no day of today",
-   "noSchedule": true
+   "ok": true
   },
   {
    "id": "svitlobot",
@@ -39,7 +37,7 @@
   }
  ],
  "days": {
-  "2026-12-24": {
+  "2026-12-25": {
    "1.1": "000000000000000000000000000000000000000000000000",
    "1.2": "000000000000000000000000000000000000000000000000",
    "2.1": "000000000000000000000000000000000000000000000000",
@@ -54,6 +52,6 @@
    "6.2": "000000000000000000000000000000000000000000000000"
   }
  },
- "updatedAt": "2026-12-24T11:49:55Z",
+ "updatedAt": "2026-12-24T22:07:40Z",
  "attribution": "Schedules are collected from public sources (listed in 'sources'); the operators publish the official ones. Wattlo is not an official service."
 }
