@@ -113,8 +113,9 @@ jobs:
             git push
           fi
 
-      - name: Fail if a region is not served
+      # A schedule that the operator has not published is only a warning (see collector/build.py)
+      - name: Fail if no source of a region answers
         if: steps.collect.outcome == 'failure'
         run: |
-          echo "A region has no schedule of today from any source (see the Collect step)" >&2
+          echo "No source answers for a region without a schedule of today (see the Collect step)" >&2
           exit 1

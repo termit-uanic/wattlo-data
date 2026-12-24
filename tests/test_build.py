@@ -1,3 +1,5 @@
+import io
+import contextlib
 import dataclasses
 import json
 import os
@@ -131,6 +133,17 @@ class Files(unittest.TestCase):
                 doc = json.load(f)
             self.assertIn(TODAY, doc["days"])
             self.assertIsNone(doc["source"])
+
+    def test_a_region_whose_sources_have_no_schedule_does_not_fail_the_run(self):
+        def stale(source, region, now=None):
+            if source == "svitlobot":
+                raise sources.SourceError("down")
+            raise sources.NoSchedule("the file has no day of today")
+
+        with tempfile.TemporaryDirectory() as out, contextlib.redirect_stdout(io.StringIO()) as log:
+            failing = build.run(out, None, stale, NOW)
+        self.assertEqual(failing, 0)
+        self.assertIn("::warning::lvivska-oblast", log.getvalue())
 
     def test_early_after_midnight_a_region_waiting_for_the_new_day_is_not_failing(self):
         down = {"on": False}

@@ -27,6 +27,11 @@ class SourceError(Exception):
     """The source did not give a usable answer (the text is for the log and for the report)."""
 
 
+class NoSchedule(SourceError):
+    """The source answered, but it has no fresh schedule: the operator has not published one, or the mirror is behind.
+    Nothing of ours is broken, so it does not fail the run."""
+
+
 def today_kyiv(now: datetime = None) -> date:
     return (now or datetime.now(timezone.utc)).astimezone(KYIV).date()
 
@@ -143,7 +148,7 @@ def parse_mirror(text: str, queues, now: datetime = None):
     else:
         updated = None
     if updated is not None and now - updated > MAX_FILE_AGE:
-        raise SourceError(f"file not updated since {updated.isoformat()}")
+        raise NoSchedule(f"file not updated since {updated.isoformat()}")
     data = (root.get("fact") or {}).get("data") or {}
     out = {}
     for key, groups in data.items():
@@ -157,7 +162,7 @@ def parse_mirror(text: str, queues, now: datetime = None):
                 continue
             out.setdefault(q, {})[day] = "".join(_HOUR.get(hours.get(str(h), ""), "00") for h in range(1, 25))
     if out and today_kyiv(now).isoformat() not in {d for days in out.values() for d in days}:
-        raise SourceError("the file has no day of today")
+        raise NoSchedule("the file has no day of today")
     return out
 
 
@@ -179,7 +184,7 @@ def parse_svitlobot_queue(text: str, now: datetime = None):
         except ValueError:
             updated = None
         if updated is not None and now - updated > MAX_FILE_AGE:
-            raise SourceError(f"file not updated since {stamp}")
+            raise NoSchedule(f"file not updated since {stamp}")
     out = {}
     for d in root.get("days") or []:
         slots = d.get("slots")
@@ -360,7 +365,10 @@ def fetch_svitlobot(region: regions.Region, getter, now: datetime):
     out = {q: days for q, days in got if isinstance(days, dict) and days}
     if not out:
         errors = [e for _, e in got if isinstance(e, Exception)]
-        raise SourceError(str(errors[0]) if errors else "no queue has a schedule")
+        answered = [e for e in errors if isinstance(e, NoSchedule)]
+        if errors and not answered:
+            raise SourceError(str(errors[0]))  # not a single file could be read
+        raise NoSchedule(str(answered[0]) if answered else "no queue has a schedule")
     return out
 
 

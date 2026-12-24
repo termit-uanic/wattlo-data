@@ -1,4 +1,4 @@
-"""python -m collector OUT_DIR [--site SITE_DIR]: collect all regions; the exit code is 1 if a region is not served for today."""
+"""python -m collector OUT_DIR [--site SITE_DIR]: collect all regions; the exit code is 1 if a region has no schedule of today because no source answers."""
 import argparse
 import json
 import sys
@@ -16,5 +16,5 @@ if args.changes:
     with open(args.changes, "w", encoding="utf-8") as f:
         json.dump(changes, f)
 if failing:
-    print(f"{failing} region(s) are not served for today", file=sys.stderr)
+    print(f"{failing} region(s) are not served for today: no source answers", file=sys.stderr)
 sys.exit(1 if failing else 0)

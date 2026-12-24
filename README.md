@@ -91,8 +91,12 @@ poe.pl.ua on all queues of Poltava region: `msecond` is off in the first half of
 ## Run and test
 
 ```bash
-python -m collector data/v1 --site _site/v1     # exit code 1: a region has no schedule of today from any source
+python -m collector data/v1 --site _site/v1     # exit code 1: see below
 python -m unittest discover -s tests -t .
 ```
+
+A run fails when a region has no schedule of today **and none of its sources answers**: something is broken. When a source
+answers but has nothing fresh (the operator has not published the day, a mirror is behind, too few queues), the run only
+gets a warning (`::warning::` in the log of GitHub Actions), and the file of the region keeps what it had.
 
 MIT, see [LICENSE](LICENSE).

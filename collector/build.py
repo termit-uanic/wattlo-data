@@ -58,12 +58,14 @@ def collect_region(region, fetcher=sources.fetch, now: datetime = None):
         try:
             result = fetcher(source, region, now=now)
             if not covers_today(result, region, today):
-                raise sources.SourceError("no schedule of today for most queues")
+                raise sources.NoSchedule("no schedule of today for most queues")
             results[source] = result
             entry["ok"] = True
         except (sources.SourceError, ValueError, KeyError, TypeError) as e:
             entry["ok"] = False
             entry["error"] = str(e)[:200]
+            if isinstance(e, sources.NoSchedule):
+                entry["noSchedule"] = True
         report.append(entry)
     primary = next((s for s in region.sources if s in results), None)
     for entry in report:
@@ -123,7 +125,8 @@ def run(out_dir: str, site_dir: str = None, fetcher=sources.fetch, now: datetime
     """Writes out_dir/regions/<slug>.json and out_dir/index.json (no clock in them: they change only with the
     schedules, so they can be committed). With site_dir, the same files with "checkedAt" go there (to be published).
     With a dict as "changes", it gets {region: [queues whose schedule changed]}.
-    Returns the number of regions that are not served for today."""
+    Returns the number of regions that are not served for today AND none of whose sources answered: that is a breakage.
+    A region whose sources answer but have no schedule of today only gets a warning."""
     now = now or datetime.now(timezone.utc)
     today = sources.today_kyiv(now).isoformat()
     index, failing = [], 0
@@ -139,6 +142,9 @@ def run(out_dir: str, site_dir: str = None, fetcher=sources.fetch, now: datetime
             served = bool(previous) and today in (previous.get("days") or {})
             if not served and waiting_for_new_day(previous, now):
                 print(f"{region.slug}: no schedule of the new day yet (the operator publishes it later)", file=sys.stderr)
+            elif not served and any(e.get("noSchedule") for e in report):
+                # a warning in the run of GitHub Actions: nothing to repair here, so no failed run and no mail
+                print(f"::warning::{region.slug}: the sources have no schedule of today", flush=True)
             else:
                 failing += 0 if served else 1
         else:
