@@ -55,9 +55,12 @@
     "uk": "Одеська область",
     "en": "Odesa region"
    },
-   "source": "dtek_data",
-   "updatedAt": "2026-12-24T06:07:49Z",
+   "source": "svitlobot",
+   "updatedAt": "2026-12-24T11:07:42Z",
    "days": [
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
     "2026-12-24"
    ]
   },
@@ -170,7 +173,7 @@
     "en": "Mykolaiv region"
    },
    "source": "svitlobot",
-   "updatedAt": "2026-12-24T09:35:37Z",
+   "updatedAt": "2026-12-24T11:07:42Z",
    "days": [
     "2026-12-21",
     "2026-12-22",
@@ -197,7 +200,7 @@
     "en": "Sumy region"
    },
    "source": "svitlobot",
-   "updatedAt": "2026-12-24T10:00:41Z",
+   "updatedAt": "2026-12-24T11:07:42Z",
    "days": [
     "2026-12-21",
     "2026-12-22",
@@ -249,7 +252,7 @@
     "uk": "Закарпатська область",
     "en": "Zakarpattia region"
    },
-   "source": "svitlobot",
+   "source": null,
    "updatedAt": "2026-12-23T22:07:38Z",
    "days": [
     "2026-12-21",
