@@ -19,22 +19,20 @@
   "6.1",
   "6.2"
  ],
- "source": null,
+ "source": "oe_data",
  "sources": [
   {
    "id": "oe_data",
    "name": "OE_OUTAGE_DATA (GitHub)",
    "url": "https://github.com/yaroslav2901/OE_OUTAGE_DATA",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
+   "ok": true
   },
   {
    "id": "svitlobot",
    "name": "Світлобот / Svitlobot (svitlobot.in.ua, CC BY 4.0)",
    "url": "https://github.com/Svitlobot-official/timetables",
-   "ok": false,
-   "error": "no schedule of today for most queues",
-   "noSchedule": true
+   "ok": true,
+   "agreement": 1.0
   }
  ],
  "days": {

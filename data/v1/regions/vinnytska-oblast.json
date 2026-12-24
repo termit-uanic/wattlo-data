@@ -19,22 +19,20 @@
   "6.1",
   "6.2"
  ],
- "source": null,
+ "source": "voe_data",
  "sources": [
   {
    "id": "voe_data",
    "name": "gpv-voe-vinnytsia (GitHub)",
    "url": "https://github.com/vn-progr/gpv-voe-vinnytsia",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
+   "ok": true
   },
   {
    "id": "svitlobot",
    "name": "Світлобот / Svitlobot (svitlobot.in.ua, CC BY 4.0)",
    "url": "https://github.com/Svitlobot-official/timetables",
-   "ok": false,
-   "error": "no schedule of today for most queues",
-   "noSchedule": true
+   "ok": true,
+   "agreement": 0.167
   }
  ],
  "days": {
