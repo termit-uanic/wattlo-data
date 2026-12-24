@@ -74,7 +74,8 @@
    "name": "yasno.ua",
    "url": "https://yasno.ua/",
    "ok": false,
-   "error": "no schedule of today for most queues"
+   "error": "no schedule of today for most queues",
+   "noSchedule": true
   },
   {
    "id": "dtek_data",
