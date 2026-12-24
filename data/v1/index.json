@@ -118,7 +118,7 @@
     "uk": "Івано-Франківська область",
     "en": "Ivano-Frankivsk region"
    },
-   "source": null,
+   "source": "oe_data",
    "updatedAt": "2026-12-24T11:49:55Z",
    "days": [
     "2026-12-24"
@@ -170,7 +170,7 @@
     "en": "Mykolaiv region"
    },
    "source": "svitlobot",
-   "updatedAt": "2026-12-24T13:35:40Z",
+   "updatedAt": "2026-12-24T13:42:37Z",
    "days": [
     "2026-12-21",
     "2026-12-22",
@@ -196,7 +196,7 @@
     "uk": "Сумська область",
     "en": "Sumy region"
    },
-   "source": null,
+   "source": "svitlobot",
    "updatedAt": "2026-12-24T11:14:40Z",
    "days": [
     "2026-12-21",
@@ -249,7 +249,7 @@
     "uk": "Закарпатська область",
     "en": "Zakarpattia region"
    },
-   "source": null,
+   "source": "svitlobot",
    "updatedAt": "2026-12-23T22:07:38Z",
    "days": [
     "2026-12-21",
@@ -277,7 +277,7 @@
     "en": "Zhytomyr region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-24T12:49:39Z",
+   "updatedAt": "2026-12-24T13:42:37Z",
    "days": [
     "2026-12-24"
    ]
