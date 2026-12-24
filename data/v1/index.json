@@ -177,7 +177,7 @@
     "uk": "Миколаївська область",
     "en": "Mykolaiv region"
    },
-   "source": "svitlobot",
+   "source": null,
    "updatedAt": "2026-12-24T20:35:40Z",
    "days": [
     "2026-12-21",
@@ -205,7 +205,7 @@
     "uk": "Сумська область",
     "en": "Sumy region"
    },
-   "source": "svitlobot",
+   "source": null,
    "updatedAt": "2026-12-24T18:42:44Z",
    "days": [
     "2026-12-21",
@@ -233,7 +233,7 @@
     "uk": "Вінницька область",
     "en": "Vinnytsia region"
    },
-   "source": "voe_data",
+   "source": null,
    "updatedAt": "2026-12-23T22:07:38Z",
    "days": [
     "2026-12-24"
@@ -274,7 +274,7 @@
     "uk": "Запорізька область",
     "en": "Zaporizhzhia region"
    },
-   "source": "oe_data",
+   "source": null,
    "updatedAt": "2026-12-24T20:21:37Z",
    "days": [
     "2026-12-24",
@@ -300,7 +300,7 @@
     "uk": "Київ",
     "en": "Kyiv city"
    },
-   "source": "dtek_data",
+   "source": null,
    "updatedAt": "2026-12-24T19:21:39Z",
    "days": [
     "2026-12-24",
