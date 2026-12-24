@@ -26,7 +26,7 @@
    "name": "OE_OUTAGE_DATA (GitHub)",
    "url": "https://github.com/yaroslav2901/OE_OUTAGE_DATA",
    "ok": false,
-   "error": "no schedule of today for most queues",
+   "error": "the file has no day of today",
    "noSchedule": true
   },
   {
