@@ -55,9 +55,13 @@
     "uk": "Одеська область",
     "en": "Odesa region"
    },
-   "source": "dtek_data",
-   "updatedAt": "2026-12-25T00:49:40Z",
+   "source": "svitlobot",
+   "updatedAt": "2026-12-25T06:07:38Z",
    "days": [
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
     "2026-12-25"
    ]
   },
@@ -79,7 +83,7 @@
     "uk": "Черкаська область",
     "en": "Cherkasy region"
    },
-   "source": "svitlobot",
+   "source": null,
    "updatedAt": "2026-12-25T05:56:36Z",
    "days": [
     "2026-12-21",
@@ -95,7 +99,7 @@
     "uk": "Чернігівська область",
     "en": "Chernihiv region"
    },
-   "source": "svitlobot",
+   "source": null,
    "updatedAt": "2026-12-25T05:00:37Z",
    "days": [
     "2026-12-21",
@@ -178,7 +182,7 @@
     "uk": "Миколаївська область",
     "en": "Mykolaiv region"
    },
-   "source": "svitlobot",
+   "source": null,
    "updatedAt": "2026-12-25T03:56:40Z",
    "days": [
     "2026-12-21",
@@ -206,7 +210,7 @@
     "uk": "Сумська область",
     "en": "Sumy region"
    },
-   "source": "svitlobot",
+   "source": null,
    "updatedAt": "2026-12-25T05:56:36Z",
    "days": [
     "2026-12-21",
@@ -287,7 +291,7 @@
     "uk": "Житомирська область",
     "en": "Zhytomyr region"
    },
-   "source": "oe_data",
+   "source": null,
    "updatedAt": "2026-12-24T22:07:40Z",
    "days": [
     "2026-12-25"
@@ -299,7 +303,7 @@
     "uk": "Київ",
     "en": "Kyiv city"
    },
-   "source": "dtek_data",
+   "source": null,
    "updatedAt": "2026-12-24T22:07:40Z",
    "days": [
     "2026-12-25"
