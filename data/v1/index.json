@@ -19,7 +19,7 @@
     "uk": "Харківська область",
     "en": "Kharkiv region"
    },
-   "source": "oe_data",
+   "source": null,
    "updatedAt": "2026-12-24T22:07:40Z",
    "days": [
     "2026-12-25"
@@ -96,7 +96,7 @@
     "en": "Chernihiv region"
    },
    "source": "svitlobot",
-   "updatedAt": "2026-12-24T22:07:40Z",
+   "updatedAt": "2026-12-25T00:14:40Z",
    "days": [
     "2026-12-21",
     "2026-12-22",
@@ -126,7 +126,7 @@
     "uk": "Івано-Франківська область",
     "en": "Ivano-Frankivsk region"
    },
-   "source": "oe_data",
+   "source": null,
    "updatedAt": "2026-12-24T22:07:40Z",
    "days": [
     "2026-12-25"
@@ -178,7 +178,7 @@
     "uk": "Миколаївська область",
     "en": "Mykolaiv region"
    },
-   "source": "svitlobot",
+   "source": null,
    "updatedAt": "2026-12-24T22:07:40Z",
    "days": [
     "2026-12-21",
@@ -207,7 +207,7 @@
     "en": "Sumy region"
    },
    "source": "svitlobot",
-   "updatedAt": "2026-12-24T18:42:44Z",
+   "updatedAt": "2026-12-25T00:14:40Z",
    "days": [
     "2026-12-21",
     "2026-12-22",
