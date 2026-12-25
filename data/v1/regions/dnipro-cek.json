@@ -19,20 +19,23 @@
   "6.1",
   "6.2"
  ],
- "source": "yasno",
+ "source": null,
  "sources": [
   {
    "id": "yasno",
    "name": "yasno.ua",
    "url": "https://yasno.ua/",
-   "ok": true
+   "ok": false,
+   "error": "no schedule of today for most queues",
+   "noSchedule": true
   },
   {
    "id": "svitlobot",
    "name": "Світлобот / Svitlobot (svitlobot.in.ua, CC BY 4.0)",
    "url": "https://github.com/Svitlobot-official/timetables",
-   "ok": true,
-   "agreement": 1.0
+   "ok": false,
+   "error": "no schedule of today for most queues",
+   "noSchedule": true
   }
  ],
  "days": {
