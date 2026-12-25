@@ -19,7 +19,7 @@
     "uk": "Харківська область",
     "en": "Kharkiv region"
    },
-   "source": null,
+   "source": "oe_data",
    "updatedAt": "2026-12-24T22:07:40Z",
    "days": [
     "2026-12-25"
@@ -55,7 +55,7 @@
     "uk": "Одеська область",
     "en": "Odesa region"
    },
-   "source": null,
+   "source": "dtek_data",
    "updatedAt": "2026-12-25T15:56:39Z",
    "days": [
     "2026-12-25"
@@ -79,7 +79,7 @@
     "uk": "Черкаська область",
     "en": "Cherkasy region"
    },
-   "source": null,
+   "source": "svitlobot",
    "updatedAt": "2026-12-25T05:56:36Z",
    "days": [
     "2026-12-21",
@@ -95,7 +95,7 @@
     "uk": "Чернігівська область",
     "en": "Chernihiv region"
    },
-   "source": null,
+   "source": "oe_data",
    "updatedAt": "2026-12-25T15:07:55Z",
    "days": [
     "2026-12-25"
@@ -122,7 +122,7 @@
     "uk": "Івано-Франківська область",
     "en": "Ivano-Frankivsk region"
    },
-   "source": null,
+   "source": "oe_data",
    "updatedAt": "2026-12-24T22:07:40Z",
    "days": [
     "2026-12-25"
@@ -173,7 +173,7 @@
     "uk": "Миколаївська область",
     "en": "Mykolaiv region"
    },
-   "source": null,
+   "source": "svitlobot",
    "updatedAt": "2026-12-25T15:14:37Z",
    "days": [
     "2026-12-21",
@@ -201,7 +201,7 @@
     "uk": "Сумська область",
     "en": "Sumy region"
    },
-   "source": null,
+   "source": "svitlobot",
    "updatedAt": "2026-12-25T05:56:36Z",
    "days": [
     "2026-12-21",
@@ -229,7 +229,7 @@
     "uk": "Вінницька область",
     "en": "Vinnytsia region"
    },
-   "source": null,
+   "source": "voe_data",
    "updatedAt": "2026-12-25T07:21:39Z",
    "days": [
     "2026-12-25"
@@ -282,13 +282,9 @@
     "uk": "Житомирська область",
     "en": "Zhytomyr region"
    },
-   "source": "svitlobot",
-   "updatedAt": "2026-12-25T16:21:40Z",
+   "source": "oe_data",
+   "updatedAt": "2026-12-25T16:28:38Z",
    "days": [
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23",
-    "2026-12-24",
     "2026-12-25"
    ]
   },
@@ -298,7 +294,7 @@
     "uk": "Київ",
     "en": "Kyiv city"
    },
-   "source": null,
+   "source": "dtek_data",
    "updatedAt": "2026-12-24T22:07:40Z",
    "days": [
     "2026-12-25"
