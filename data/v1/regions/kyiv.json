@@ -67,7 +67,7 @@
   "59.1",
   "60.1"
  ],
- "source": null,
+ "source": "dtek_data",
  "sources": [
   {
    "id": "yasno",
@@ -81,8 +81,7 @@
    "id": "dtek_data",
    "name": "outage-data-ua (GitHub)",
    "url": "https://github.com/Baskerville42/outage-data-ua",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
+   "ok": true
   },
   {
    "id": "svitlobot",
