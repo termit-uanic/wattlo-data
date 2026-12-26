@@ -71,9 +71,10 @@
     "en": "Kyiv region"
    },
    "source": "dtek_data",
-   "updatedAt": "2026-12-26T19:07:36Z",
+   "updatedAt": "2026-12-26T20:14:37Z",
    "days": [
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-27"
    ]
   },
   {
@@ -235,7 +236,7 @@
     "uk": "Вінницька область",
     "en": "Vinnytsia region"
    },
-   "source": null,
+   "source": "voe_data",
    "updatedAt": "2026-12-26T00:07:40Z",
    "days": [
     "2026-12-26"
@@ -276,7 +277,7 @@
     "uk": "Запорізька область",
     "en": "Zaporizhzhia region"
    },
-   "source": null,
+   "source": "oe_data",
    "updatedAt": "2026-12-26T20:00:39Z",
    "days": [
     "2026-12-26",
@@ -302,10 +303,11 @@
     "uk": "Київ",
     "en": "Kyiv city"
    },
-   "source": null,
-   "updatedAt": "2026-12-25T22:07:37Z",
+   "source": "dtek_data",
+   "updatedAt": "2026-12-26T20:14:37Z",
    "days": [
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-27"
    ]
   }
  ]
