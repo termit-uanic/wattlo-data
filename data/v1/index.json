@@ -19,7 +19,7 @@
     "uk": "Харківська область",
     "en": "Kharkiv region"
    },
-   "source": null,
+   "source": "oe_data",
    "updatedAt": "2026-12-26T02:35:38Z",
    "days": [
     "2026-12-26"
@@ -31,7 +31,7 @@
     "uk": "Дніпропетровська область (ДнЕМ)",
     "en": "Dnipropetrovsk region (DnEM)"
    },
-   "source": null,
+   "source": "svitlobot",
    "updatedAt": "2026-12-25T22:07:37Z",
    "days": [
     "2026-12-21",
@@ -48,7 +48,7 @@
     "uk": "Дніпро (ЦЕК)",
     "en": "Dnipro (CEK)"
    },
-   "source": null,
+   "source": "svitlobot",
    "updatedAt": "2026-12-26T01:42:39Z",
    "days": [
     "2026-12-21",
@@ -65,7 +65,7 @@
     "uk": "Одеська область",
     "en": "Odesa region"
    },
-   "source": null,
+   "source": "svitlobot",
    "updatedAt": "2026-12-25T22:07:37Z",
    "days": [
     "2026-12-21",
@@ -82,7 +82,7 @@
     "uk": "Київська область",
     "en": "Kyiv region"
    },
-   "source": null,
+   "source": "dtek_data",
    "updatedAt": "2026-12-25T22:07:37Z",
    "days": [
     "2026-12-26"
@@ -150,7 +150,7 @@
     "uk": "Хмельницька область",
     "en": "Khmelnytskyi region"
    },
-   "source": null,
+   "source": "oe_data",
    "updatedAt": "2026-12-25T22:00:39Z",
    "days": [
     "2026-12-26"
@@ -189,7 +189,7 @@
     "uk": "Миколаївська область",
     "en": "Mykolaiv region"
    },
-   "source": null,
+   "source": "svitlobot",
    "updatedAt": "2026-12-25T22:07:37Z",
    "days": [
     "2026-12-21",
@@ -218,7 +218,7 @@
     "uk": "Сумська область",
     "en": "Sumy region"
    },
-   "source": null,
+   "source": "svitlobot",
    "updatedAt": "2026-12-25T22:07:37Z",
    "days": [
     "2026-12-21",
@@ -235,7 +235,7 @@
     "uk": "Тернопільська область",
     "en": "Ternopil region"
    },
-   "source": null,
+   "source": "oe_data",
    "updatedAt": "2026-12-25T22:00:39Z",
    "days": [
     "2026-12-26"
@@ -288,7 +288,7 @@
     "uk": "Запорізька область",
     "en": "Zaporizhzhia region"
    },
-   "source": null,
+   "source": "svitlobot",
    "updatedAt": "2026-12-25T22:07:37Z",
    "days": [
     "2026-12-21",
@@ -305,7 +305,7 @@
     "uk": "Житомирська область",
     "en": "Zhytomyr region"
    },
-   "source": null,
+   "source": "oe_data",
    "updatedAt": "2026-12-25T22:14:40Z",
    "days": [
     "2026-12-26"
