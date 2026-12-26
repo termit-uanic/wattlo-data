@@ -19,7 +19,7 @@
     "uk": "Харківська область",
     "en": "Kharkiv region"
    },
-   "source": null,
+   "source": "oe_data",
    "updatedAt": "2026-12-26T02:35:38Z",
    "days": [
     "2026-12-26"
@@ -68,7 +68,7 @@
     "en": "Kyiv region"
    },
    "source": "dtek_data",
-   "updatedAt": "2026-12-26T11:35:38Z",
+   "updatedAt": "2026-12-26T14:14:39Z",
    "days": [
     "2026-12-26"
    ]
@@ -135,7 +135,7 @@
     "uk": "Хмельницька область",
     "en": "Khmelnytskyi region"
    },
-   "source": null,
+   "source": "oe_data",
    "updatedAt": "2026-12-25T22:00:39Z",
    "days": [
     "2026-12-26"
@@ -203,7 +203,7 @@
     "uk": "Сумська область",
     "en": "Sumy region"
    },
-   "source": null,
+   "source": "svitlobot",
    "updatedAt": "2026-12-26T10:49:49Z",
    "days": [
     "2026-12-21",
@@ -220,7 +220,7 @@
     "uk": "Тернопільська область",
     "en": "Ternopil region"
    },
-   "source": null,
+   "source": "oe_data",
    "updatedAt": "2026-12-25T22:00:39Z",
    "days": [
     "2026-12-26"
