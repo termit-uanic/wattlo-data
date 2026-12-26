@@ -7,7 +7,7 @@
     "uk": "Полтавська область",
     "en": "Poltava region"
    },
-   "source": "oe_data",
+   "source": "poe",
    "updatedAt": "2026-12-25T22:00:39Z",
    "days": [
     "2026-12-26"
@@ -248,7 +248,7 @@
     "en": "Vinnytsia region"
    },
    "source": "voe_data",
-   "updatedAt": "2026-12-25T23:59:34Z",
+   "updatedAt": "2026-12-26T00:07:40Z",
    "days": [
     "2026-12-26"
    ]
