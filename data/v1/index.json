@@ -123,7 +123,7 @@
     "uk": "Івано-Франківська область",
     "en": "Ivano-Frankivsk region"
    },
-   "source": "oe_data",
+   "source": null,
    "updatedAt": "2026-12-25T22:07:37Z",
    "days": [
     "2026-12-26"
@@ -135,7 +135,7 @@
     "uk": "Хмельницька область",
     "en": "Khmelnytskyi region"
    },
-   "source": "oe_data",
+   "source": null,
    "updatedAt": "2026-12-25T22:00:39Z",
    "days": [
     "2026-12-26"
@@ -174,7 +174,7 @@
     "uk": "Миколаївська область",
     "en": "Mykolaiv region"
    },
-   "source": "svitlobot",
+   "source": null,
    "updatedAt": "2026-12-25T22:07:37Z",
    "days": [
     "2026-12-21",
@@ -203,7 +203,7 @@
     "uk": "Сумська область",
     "en": "Sumy region"
    },
-   "source": "svitlobot",
+   "source": null,
    "updatedAt": "2026-12-25T22:07:37Z",
    "days": [
     "2026-12-21",
@@ -220,7 +220,7 @@
     "uk": "Тернопільська область",
     "en": "Ternopil region"
    },
-   "source": "oe_data",
+   "source": null,
    "updatedAt": "2026-12-25T22:00:39Z",
    "days": [
     "2026-12-26"
