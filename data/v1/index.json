@@ -19,7 +19,7 @@
     "uk": "Харківська область",
     "en": "Kharkiv region"
    },
-   "source": "oe_data",
+   "source": null,
    "updatedAt": "2026-12-26T02:35:38Z",
    "days": [
     "2026-12-26"
@@ -31,7 +31,7 @@
     "uk": "Дніпропетровська область (ДнЕМ)",
     "en": "Dnipropetrovsk region (DnEM)"
    },
-   "source": "svitlobot",
+   "source": null,
    "updatedAt": "2026-12-25T22:07:37Z",
    "days": [
     "2026-12-21",
@@ -60,7 +60,7 @@
     "uk": "Одеська область",
     "en": "Odesa region"
    },
-   "source": "svitlobot",
+   "source": null,
    "updatedAt": "2026-12-25T22:07:37Z",
    "days": [
     "2026-12-21",
@@ -106,7 +106,7 @@
     "uk": "Чернігівська область",
     "en": "Chernihiv region"
    },
-   "source": "oe_data",
+   "source": null,
    "updatedAt": "2026-12-25T22:07:37Z",
    "days": [
     "2026-12-26"
@@ -145,7 +145,7 @@
     "uk": "Хмельницька область",
     "en": "Khmelnytskyi region"
    },
-   "source": "oe_data",
+   "source": null,
    "updatedAt": "2026-12-25T22:00:39Z",
    "days": [
     "2026-12-26"
@@ -184,7 +184,7 @@
     "uk": "Миколаївська область",
     "en": "Mykolaiv region"
    },
-   "source": "svitlobot",
+   "source": null,
    "updatedAt": "2026-12-25T22:07:37Z",
    "days": [
     "2026-12-21",
@@ -213,7 +213,7 @@
     "uk": "Сумська область",
     "en": "Sumy region"
    },
-   "source": "svitlobot",
+   "source": null,
    "updatedAt": "2026-12-25T22:07:37Z",
    "days": [
     "2026-12-21",
@@ -230,7 +230,7 @@
     "uk": "Тернопільська область",
     "en": "Ternopil region"
    },
-   "source": "oe_data",
+   "source": null,
    "updatedAt": "2026-12-25T22:00:39Z",
    "days": [
     "2026-12-26"
@@ -242,7 +242,7 @@
     "uk": "Вінницька область",
     "en": "Vinnytsia region"
    },
-   "source": "voe_data",
+   "source": null,
    "updatedAt": "2026-12-26T00:07:40Z",
    "days": [
     "2026-12-26"
@@ -283,7 +283,7 @@
     "uk": "Запорізька область",
     "en": "Zaporizhzhia region"
    },
-   "source": "svitlobot",
+   "source": null,
    "updatedAt": "2026-12-25T22:07:37Z",
    "days": [
     "2026-12-21",
