@@ -19,20 +19,20 @@
   "6.1",
   "6.2"
  ],
- "source": "poe",
+ "source": "oe_data",
  "sources": [
   {
    "id": "poe",
    "name": "poe.pl.ua",
    "url": "https://www.poe.pl.ua/disconnection/power-outages/",
-   "ok": true
+   "ok": false,
+   "error": "proxy request failed: URLError"
   },
   {
    "id": "oe_data",
    "name": "OE_OUTAGE_DATA (GitHub)",
    "url": "https://github.com/yaroslav2901/OE_OUTAGE_DATA",
-   "ok": true,
-   "agreement": 1.0
+   "ok": true
   },
   {
    "id": "svitlobot",
