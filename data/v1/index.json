@@ -19,7 +19,7 @@
     "uk": "Харківська область",
     "en": "Kharkiv region"
    },
-   "source": null,
+   "source": "oe_data",
    "updatedAt": "2026-12-27T09:28:36Z",
    "days": [
     "2026-12-27"
@@ -67,7 +67,7 @@
     "uk": "Київська область",
     "en": "Kyiv region"
    },
-   "source": null,
+   "source": "dtek_data",
    "updatedAt": "2026-12-27T12:28:37Z",
    "days": [
     "2026-12-27"
@@ -79,7 +79,7 @@
     "uk": "Черкаська область",
     "en": "Cherkasy region"
    },
-   "source": null,
+   "source": "svitlobot",
    "updatedAt": "2026-12-27T09:28:36Z",
    "days": [
     "2026-12-21",
@@ -124,7 +124,7 @@
     "uk": "Івано-Франківська область",
     "en": "Ivano-Frankivsk region"
    },
-   "source": null,
+   "source": "oe_data",
    "updatedAt": "2026-12-26T22:14:40Z",
    "days": [
     "2026-12-27"
@@ -176,7 +176,7 @@
     "uk": "Миколаївська область",
     "en": "Mykolaiv region"
    },
-   "source": null,
+   "source": "svitlobot",
    "updatedAt": "2026-12-26T22:14:40Z",
    "days": [
     "2026-12-21",
@@ -206,7 +206,7 @@
     "uk": "Сумська область",
     "en": "Sumy region"
    },
-   "source": null,
+   "source": "svitlobot",
    "updatedAt": "2026-12-27T09:28:36Z",
    "days": [
     "2026-12-21",
@@ -236,7 +236,7 @@
     "uk": "Вінницька область",
     "en": "Vinnytsia region"
    },
-   "source": null,
+   "source": "voe_data",
    "updatedAt": "2026-12-26T22:07:37Z",
    "days": [
     "2026-12-27"
@@ -248,7 +248,7 @@
     "uk": "Волинська область",
     "en": "Volyn region"
    },
-   "source": null,
+   "source": "svitlobot",
    "updatedAt": "2026-12-27T10:56:38Z",
    "days": [
     "2026-12-21",
@@ -281,7 +281,7 @@
     "uk": "Запорізька область",
     "en": "Zaporizhzhia region"
    },
-   "source": null,
+   "source": "oe_data",
    "updatedAt": "2026-12-27T11:35:37Z",
    "days": [
     "2026-12-27"
@@ -293,7 +293,7 @@
     "uk": "Житомирська область",
     "en": "Zhytomyr region"
    },
-   "source": null,
+   "source": "oe_data",
    "updatedAt": "2026-12-26T22:07:37Z",
    "days": [
     "2026-12-27"
