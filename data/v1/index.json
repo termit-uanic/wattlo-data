@@ -56,9 +56,10 @@
     "en": "Odesa region"
    },
    "source": "dtek_data",
-   "updatedAt": "2026-12-27T22:07:38Z",
+   "updatedAt": "2026-12-27T22:14:37Z",
    "days": [
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
    ]
   },
   {
@@ -216,7 +217,7 @@
     "en": "Vinnytsia region"
    },
    "source": "voe_data",
-   "updatedAt": "2026-12-27T22:07:38Z",
+   "updatedAt": "2026-12-27T22:14:37Z",
    "days": [
     "2026-12-28"
    ]
