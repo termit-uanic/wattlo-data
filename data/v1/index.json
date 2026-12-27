@@ -19,7 +19,7 @@
     "uk": "Харківська область",
     "en": "Kharkiv region"
    },
-   "source": null,
+   "source": "oe_data",
    "updatedAt": "2026-12-26T22:07:37Z",
    "days": [
     "2026-12-27"
@@ -43,7 +43,7 @@
     "uk": "Дніпро (ЦЕК)",
     "en": "Dnipro (CEK)"
    },
-   "source": null,
+   "source": "svitlobot",
    "updatedAt": "2026-12-26T23:28:39Z",
    "days": [
     "2026-12-21",
@@ -61,7 +61,7 @@
     "uk": "Одеська область",
     "en": "Odesa region"
    },
-   "source": null,
+   "source": "dtek_data",
    "updatedAt": "2026-12-26T22:07:37Z",
    "days": [
     "2026-12-27"
@@ -85,7 +85,7 @@
     "uk": "Черкаська область",
     "en": "Cherkasy region"
    },
-   "source": null,
+   "source": "svitlobot",
    "updatedAt": "2026-12-26T22:14:40Z",
    "days": [
     "2026-12-21",
@@ -130,7 +130,7 @@
     "uk": "Івано-Франківська область",
     "en": "Ivano-Frankivsk region"
    },
-   "source": null,
+   "source": "oe_data",
    "updatedAt": "2026-12-26T22:14:40Z",
    "days": [
     "2026-12-27"
@@ -182,7 +182,7 @@
     "uk": "Миколаївська область",
     "en": "Mykolaiv region"
    },
-   "source": null,
+   "source": "svitlobot",
    "updatedAt": "2026-12-26T22:14:40Z",
    "days": [
     "2026-12-21",
@@ -212,7 +212,7 @@
     "uk": "Сумська область",
     "en": "Sumy region"
    },
-   "source": null,
+   "source": "svitlobot",
    "updatedAt": "2026-12-27T04:42:57Z",
    "days": [
     "2026-12-21",
@@ -295,7 +295,7 @@
     "uk": "Житомирська область",
     "en": "Zhytomyr region"
    },
-   "source": null,
+   "source": "oe_data",
    "updatedAt": "2026-12-26T22:07:37Z",
    "days": [
     "2026-12-27"
