@@ -26,14 +26,15 @@
    "name": "OE_OUTAGE_DATA (GitHub)",
    "url": "https://github.com/yaroslav2901/OE_OUTAGE_DATA",
    "ok": false,
-   "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
+   "error": "file not updated since 2026-12-23T14:04:59.260000+00:00",
+   "noSchedule": true
   },
   {
    "id": "svitlobot",
    "name": "Світлобот / Svitlobot (svitlobot.in.ua, CC BY 4.0)",
    "url": "https://github.com/Svitlobot-official/timetables",
    "ok": false,
-   "error": "file not updated since 2026-12-23T16:04:59+02:00",
+   "error": "file not updated since 2026-12-22T16:02:52+02:00",
    "noSchedule": true
   }
  ],
