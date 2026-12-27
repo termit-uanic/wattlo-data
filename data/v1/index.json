@@ -20,15 +20,9 @@
     "uk": "Харківська область",
     "en": "Kharkiv region"
    },
-   "source": "svitlobot",
-   "updatedAt": "2026-12-27T19:14:39Z",
+   "source": "oe_data",
+   "updatedAt": "2026-12-27T19:21:38Z",
    "days": [
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23",
-    "2026-12-24",
-    "2026-12-25",
-    "2026-12-26",
     "2026-12-27",
     "2026-12-28"
    ]
@@ -64,10 +58,11 @@
     "uk": "Одеська область",
     "en": "Odesa region"
    },
-   "source": null,
-   "updatedAt": "2026-12-26T22:07:37Z",
+   "source": "dtek_data",
+   "updatedAt": "2026-12-27T19:21:38Z",
    "days": [
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28"
    ]
   },
   {
@@ -76,7 +71,7 @@
     "uk": "Київська область",
     "en": "Kyiv region"
    },
-   "source": null,
+   "source": "dtek_data",
    "updatedAt": "2026-12-27T18:35:48Z",
    "days": [
     "2026-12-27",
@@ -89,7 +84,7 @@
     "uk": "Черкаська область",
     "en": "Cherkasy region"
    },
-   "source": null,
+   "source": "svitlobot",
    "updatedAt": "2026-12-27T18:42:40Z",
    "days": [
     "2026-12-21",
@@ -136,7 +131,7 @@
     "uk": "Івано-Франківська область",
     "en": "Ivano-Frankivsk region"
    },
-   "source": null,
+   "source": "oe_data",
    "updatedAt": "2026-12-26T22:14:40Z",
    "days": [
     "2026-12-27"
@@ -187,7 +182,7 @@
     "uk": "Миколаївська область",
     "en": "Mykolaiv region"
    },
-   "source": null,
+   "source": "svitlobot",
    "updatedAt": "2026-12-27T19:00:37Z",
    "days": [
     "2026-12-21",
@@ -218,7 +213,7 @@
     "uk": "Сумська область",
     "en": "Sumy region"
    },
-   "source": null,
+   "source": "svitlobot",
    "updatedAt": "2026-12-27T18:14:38Z",
    "days": [
     "2026-12-21",
@@ -249,7 +244,7 @@
     "uk": "Вінницька область",
     "en": "Vinnytsia region"
    },
-   "source": null,
+   "source": "voe_data",
    "updatedAt": "2026-12-26T22:07:37Z",
    "days": [
     "2026-12-27"
@@ -261,8 +256,8 @@
     "uk": "Волинська область",
     "en": "Volyn region"
    },
-   "source": null,
-   "updatedAt": "2026-12-27T10:56:38Z",
+   "source": "svitlobot",
+   "updatedAt": "2026-12-27T19:21:38Z",
    "days": [
     "2026-12-21",
     "2026-12-22",
@@ -294,7 +289,7 @@
     "uk": "Запорізька область",
     "en": "Zaporizhzhia region"
    },
-   "source": null,
+   "source": "oe_data",
    "updatedAt": "2026-12-27T19:07:39Z",
    "days": [
     "2026-12-27",
