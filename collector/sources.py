@@ -225,11 +225,17 @@ def _tg_states(rest: str):
     return "".join(flags)
 
 
+# A post that gives the whole day even if it names only a few queues (those that still have outages)
+_TG_WHOLE_DAY_RE = re.compile(r"внесено зміни до графік|буде діяти наступний графік", re.I)
+_TG_CANCELLED_RE = re.compile(r"застосування графік\w+ погодинних відключень(?:\s*\(ГПВ\))?\s+скасовано", re.I)
+
+
 def parse_telegram(page: str, queues, now: datetime = None):
     """The posts of the channel with lines "Черга 2.1: 12-14, 16-18" under a date ("На 20.12.2026 ... "). For every
     date the latest post that has the date wins (the operator reissues the whole schedule when it changes).
-    Hours "h1-h2" are the hours without power, "24" ends the day. A post that lists less than 80% of the queues, or
-    has no date, is not a schedule and is skipped."""
+    Hours "h1-h2" are the hours without power, "24" ends the day. A post that changes the schedule names only the
+    queues that have outages: the others have none. The same for a day whose schedule is cancelled. Any other post
+    that lists less than 80% of the queues, and a post without a date, is not a schedule and is skipped."""
     now = now or datetime.now(timezone.utc)
     best = {}  # day -> (posted at, {queue: states})
     for m in _TG_POST_RE.finditer(page):
@@ -247,14 +253,20 @@ def parse_telegram(page: str, queues, now: datetime = None):
             posted = datetime.fromisoformat(when.group(1))
         except ValueError:
             continue
-        found = {}
+        found, unread = {}, False
         for line in text.splitlines():
             lm = _TG_LINE_RE.match(line.strip())
             if lm and lm.group(1) in queues:
                 states = _tg_states(lm.group(2))
                 if states is not None:
                     found[lm.group(1)] = states
-        if len(found) >= 0.8 * len(queues) and (day not in best or posted >= best[day][0]):
+                else:
+                    unread = True
+        whole = len(found) >= 0.8 * len(queues)
+        if _TG_CANCELLED_RE.search(text) or (found and not unread and _TG_WHOLE_DAY_RE.search(text)):
+            found = {q: found.get(q, "0" * SLOTS) for q in queues}
+            whole = True
+        if whole and (day not in best or posted >= best[day][0]):
             best[day] = (posted, found)
     out = {}
     for day, (_, found) in best.items():
@@ -331,6 +343,30 @@ def http_post_poe(url: str, body: str, timeout: int = 40) -> str:
     return raw.decode("utf-8", "replace")
 
 
+_POE_MONTHS = ("січня", "лютого", "березня", "квітня", "травня", "червня",
+               "липня", "серпня", "вересня", "жовтня", "листопада", "грудня")
+_POE_DATE_RE = re.compile(r"(\d{1,2}) (%s) (\d{4})" % "|".join(_POE_MONTHS))
+
+
+def parse_poe_day(page: str, queues, day: date):
+    """The schedule of one day of the answer to a request for that day. The page has a notice block per day
+    ("gpvinfodetail"), with the table of that day inside, and it may add the block of the next day: when no outages
+    are expected today, the only table on the page is tomorrow's. So only the block of the asked day counts."""
+    blocks = page.split('class="gpvinfodetail"')[1:]
+    if not blocks:
+        return parse_poe(page, queues)
+    for block in blocks:
+        m = _POE_DATE_RE.search(block)
+        if not m or (int(m.group(3)), _POE_MONTHS.index(m.group(2)) + 1, int(m.group(1))) != (day.year, day.month, day.day):
+            continue
+        if 'class="gpv-hview' in block:
+            return parse_poe(block, queues)
+        if "не прогнозується" in block:
+            return {q: "0" * SLOTS for q in queues}
+        return {}
+    return {}
+
+
 def fetch_poe(region: regions.Region, poster, now: datetime):
     """Today and tomorrow, a request each. Today must work; a failed or empty tomorrow is just not there yet."""
     today = today_kyiv(now)
@@ -339,7 +375,7 @@ def fetch_poe(region: regions.Region, poster, now: datetime):
         day = today + timedelta(days=offset)
         body = "seldate=" + urllib.parse.quote('{"date_in":"%s"}' % day.strftime("%d-%m-%Y"))
         try:
-            queues = parse_poe(poster(POE_URL, body), region.queues)
+            queues = parse_poe_day(poster(POE_URL, body), region.queues, day)
         except SourceError:
             if offset == 0:
                 raise

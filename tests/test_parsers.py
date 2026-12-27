@@ -160,6 +160,18 @@ class Poe(unittest.TestCase):
         self.assertIn("11-12-2026", __import__("urllib.parse").parse.unquote(asked[0]))
         self.assertIn("12-12-2026", __import__("urllib.parse").parse.unquote(asked[1]))
 
+    def test_the_table_of_tomorrow_is_not_taken_for_a_today_without_outages(self):
+        table = fixture("poe_gpv.html")
+        today = ('<div class="gpvinfodetail"> На <b>27 грудня 2026 року</b> застосування графіка погодинного '
+                 'відключення електроенергії у Полтавській області не прогнозується.</div>')
+        tomorrow = '<div class="gpvinfodetail"> <b>28 грудня 2026 року</b> застосовується ГПВ.' + table + "</div>"
+        day, next_day = date(2026, 12, 27), date(2026, 12, 28)
+        r = sources.parse_poe_day(today + tomorrow, regions.TWELVE, day)
+        self.assertEqual(r, {q: "0" * 48 for q in regions.TWELVE})
+        self.assertEqual(sources.parse_poe_day(tomorrow, regions.TWELVE, next_day),
+                         sources.parse_poe(table, regions.TWELVE))
+        self.assertEqual(sources.parse_poe_day(tomorrow, regions.TWELVE, day), {})
+
     def test_a_failed_today_is_an_error_a_failed_tomorrow_is_not(self):
         region = next(r for r in regions.REGIONS if r.slug == "poltavska-oblast")
         now = datetime(2026, 12, 11, 8, 0, tzinfo=timezone.utc)

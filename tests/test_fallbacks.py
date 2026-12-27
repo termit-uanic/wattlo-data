@@ -93,6 +93,20 @@ class Telegram(unittest.TestCase):
         self.assertEqual(r["1.1"]["2026-12-21"], "0" * 17 + "111" + "0" * 28)
         self.assertEqual(r["1.2"]["2026-12-21"], "0" * 48)
 
+    def test_a_change_names_only_the_queues_with_outages(self):
+        def post(n, hour, text):
+            return (f'<div data-post="c/{n}"><time datetime="2026-12-20T{hour}:00:00+00:00"></time>'
+                    f'<div class="tgme_widget_message_text js-message_text">{text}</div></div>')
+        first = post(1, "05", "На 20.12.2026 графік:<br/>Черга 1.1: 10-12<br/>Черга 1.2: 14-16")
+        change = post(2, "09", "На 20.12.2026 внесено зміни до графіка:<br/>Черга 1.2: 14-15")
+        r = sources.parse_telegram(first + change, ["1.1", "1.2"], NOW)
+        self.assertEqual(r["1.1"]["2026-12-20"], "0" * 48)
+        self.assertEqual(r["1.2"]["2026-12-20"], hours((14, 15)))
+        cancel = post(3, "10", "За розпорядженням 20.12.2026 застосування графіка погодинних відключень "
+                               "(ГПВ) скасовано.")
+        r = sources.parse_telegram(first + cancel, ["1.1", "1.2"], NOW)
+        self.assertEqual({d["2026-12-20"] for d in r.values()}, {"0" * 48})
+
     def test_a_post_that_lists_a_few_queues_is_not_a_schedule(self):
         page = ('<div data-post="c/1"><time datetime="2026-12-20T05:00:00+00:00"></time>'
                 '<div class="tgme_widget_message_text js-message_text">На 21.12.2026 уточнення:<br/>'
