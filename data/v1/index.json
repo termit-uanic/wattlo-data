@@ -68,7 +68,7 @@
     "uk": "Київська область",
     "en": "Kyiv region"
    },
-   "source": "dtek_data",
+   "source": null,
    "updatedAt": "2026-12-27T23:56:38Z",
    "days": [
     "2026-12-28"
@@ -92,7 +92,7 @@
     "uk": "Чернігівська область",
     "en": "Chernihiv region"
    },
-   "source": "oe_data",
+   "source": null,
    "updatedAt": "2026-12-27T23:14:37Z",
    "days": [
     "2026-12-28"
@@ -104,7 +104,7 @@
     "uk": "Чернівецька область",
     "en": "Chernivtsi region"
    },
-   "source": "svitlobot",
+   "source": null,
    "updatedAt": "2026-12-27T22:07:38Z",
    "days": [
     "2026-12-28"
@@ -116,7 +116,7 @@
     "uk": "Івано-Франківська область",
     "en": "Ivano-Frankivsk region"
    },
-   "source": "oe_data",
+   "source": null,
    "updatedAt": "2026-12-27T22:07:38Z",
    "days": [
     "2026-12-28"
@@ -168,7 +168,7 @@
     "uk": "Миколаївська область",
     "en": "Mykolaiv region"
    },
-   "source": "svitlobot",
+   "source": null,
    "updatedAt": "2026-12-27T22:07:38Z",
    "days": [
     "2026-12-28"
@@ -192,7 +192,7 @@
     "uk": "Сумська область",
     "en": "Sumy region"
    },
-   "source": "svitlobot",
+   "source": null,
    "updatedAt": "2026-12-27T22:07:38Z",
    "days": [
     "2026-12-28"
@@ -228,7 +228,7 @@
     "uk": "Волинська область",
     "en": "Volyn region"
    },
-   "source": "svitlobot",
+   "source": null,
    "updatedAt": "2026-12-27T22:07:38Z",
    "days": [
     "2026-12-28"
@@ -255,7 +255,7 @@
     "uk": "Запорізька область",
     "en": "Zaporizhzhia region"
    },
-   "source": "oe_data",
+   "source": null,
    "updatedAt": "2026-12-27T22:07:38Z",
    "days": [
     "2026-12-28"
