@@ -55,10 +55,11 @@
     "uk": "Одеська область",
     "en": "Odesa region"
    },
-   "source": "svitlobot",
-   "updatedAt": "2026-12-28T04:56:38Z",
+   "source": "dtek_data",
+   "updatedAt": "2026-12-28T05:00:39Z",
    "days": [
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
    ]
   },
   {
@@ -103,8 +104,8 @@
     "uk": "Чернівецька область",
     "en": "Chernivtsi region"
    },
-   "source": null,
-   "updatedAt": "2026-12-28T02:14:36Z",
+   "source": "svitlobot",
+   "updatedAt": "2026-12-28T05:00:39Z",
    "days": [
     "2026-12-28"
    ]
@@ -115,8 +116,8 @@
     "uk": "Івано-Франківська область",
     "en": "Ivano-Frankivsk region"
    },
-   "source": "oe_data",
-   "updatedAt": "2026-12-28T03:21:40Z",
+   "source": "svitlobot",
+   "updatedAt": "2026-12-28T05:00:39Z",
    "days": [
     "2026-12-28"
    ]
@@ -167,8 +168,8 @@
     "uk": "Миколаївська область",
     "en": "Mykolaiv region"
    },
-   "source": null,
-   "updatedAt": "2026-12-27T22:07:38Z",
+   "source": "svitlobot",
+   "updatedAt": "2026-12-28T05:00:39Z",
    "days": [
     "2026-12-28"
    ]
@@ -227,8 +228,8 @@
     "uk": "Волинська область",
     "en": "Volyn region"
    },
-   "source": null,
-   "updatedAt": "2026-12-27T22:07:38Z",
+   "source": "svitlobot",
+   "updatedAt": "2026-12-28T05:00:39Z",
    "days": [
     "2026-12-28"
    ]
@@ -266,7 +267,7 @@
     "uk": "Житомирська область",
     "en": "Zhytomyr region"
    },
-   "source": null,
+   "source": "oe_data",
    "updatedAt": "2026-12-27T22:07:38Z",
    "days": [
     "2026-12-28"
