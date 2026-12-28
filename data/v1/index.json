@@ -108,7 +108,7 @@
     "en": "Chernivtsi region"
    },
    "source": "svitlobot",
-   "updatedAt": "2026-12-28T19:49:39Z",
+   "updatedAt": "2026-12-28T19:56:39Z",
    "days": [
     "2026-12-28",
     "2026-12-29"
@@ -132,7 +132,7 @@
     "uk": "Хмельницька область",
     "en": "Khmelnytskyi region"
    },
-   "source": null,
+   "source": "oe_data",
    "updatedAt": "2026-12-28T19:21:40Z",
    "days": [
     "2026-12-28",
@@ -175,7 +175,7 @@
     "en": "Mykolaiv region"
    },
    "source": "svitlobot",
-   "updatedAt": "2026-12-28T19:49:39Z",
+   "updatedAt": "2026-12-28T19:56:39Z",
    "days": [
     "2026-12-28",
     "2026-12-29"
@@ -199,7 +199,7 @@
     "uk": "Сумська область",
     "en": "Sumy region"
    },
-   "source": null,
+   "source": "svitlobot",
    "updatedAt": "2026-12-28T19:42:57Z",
    "days": [
     "2026-12-28",
