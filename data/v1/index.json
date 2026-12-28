@@ -46,9 +46,10 @@
     "en": "Dnipro (CEK)"
    },
    "source": "yasno",
-   "updatedAt": "2026-12-27T22:07:38Z",
+   "updatedAt": "2026-12-28T19:49:39Z",
    "days": [
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
    ]
   },
   {
@@ -107,7 +108,7 @@
     "en": "Chernivtsi region"
    },
    "source": "svitlobot",
-   "updatedAt": "2026-12-28T19:00:50Z",
+   "updatedAt": "2026-12-28T19:49:39Z",
    "days": [
     "2026-12-28",
     "2026-12-29"
@@ -131,7 +132,7 @@
     "uk": "Хмельницька область",
     "en": "Khmelnytskyi region"
    },
-   "source": "oe_data",
+   "source": null,
    "updatedAt": "2026-12-28T19:21:40Z",
    "days": [
     "2026-12-28",
@@ -174,7 +175,7 @@
     "en": "Mykolaiv region"
    },
    "source": "svitlobot",
-   "updatedAt": "2026-12-28T19:21:40Z",
+   "updatedAt": "2026-12-28T19:49:39Z",
    "days": [
     "2026-12-28",
     "2026-12-29"
@@ -198,7 +199,7 @@
     "uk": "Сумська область",
     "en": "Sumy region"
    },
-   "source": "svitlobot",
+   "source": null,
    "updatedAt": "2026-12-28T19:42:57Z",
    "days": [
     "2026-12-28",
@@ -276,9 +277,10 @@
     "en": "Zhytomyr region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-28T18:49:38Z",
+   "updatedAt": "2026-12-28T19:49:39Z",
    "days": [
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
    ]
   },
   {
