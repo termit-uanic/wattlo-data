@@ -8,9 +8,10 @@
     "en": "Poltava region"
    },
    "source": "poe",
-   "updatedAt": "2026-12-28T16:28:39Z",
+   "updatedAt": "2026-12-28T18:42:40Z",
    "days": [
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
    ]
   },
   {
@@ -92,7 +93,7 @@
     "uk": "Чернігівська область",
     "en": "Chernihiv region"
    },
-   "source": "oe_data",
+   "source": "svitlobot",
    "updatedAt": "2026-12-28T04:28:47Z",
    "days": [
     "2026-12-28"
@@ -105,7 +106,7 @@
     "en": "Chernivtsi region"
    },
    "source": "svitlobot",
-   "updatedAt": "2026-12-28T17:42:40Z",
+   "updatedAt": "2026-12-28T18:42:40Z",
    "days": [
     "2026-12-28"
    ]
@@ -168,7 +169,7 @@
     "uk": "Миколаївська область",
     "en": "Mykolaiv region"
    },
-   "source": "svitlobot",
+   "source": null,
    "updatedAt": "2026-12-28T16:49:38Z",
    "days": [
     "2026-12-28"
@@ -193,7 +194,7 @@
     "en": "Sumy region"
    },
    "source": "svitlobot",
-   "updatedAt": "2026-12-28T17:42:40Z",
+   "updatedAt": "2026-12-28T18:42:40Z",
    "days": [
     "2026-12-28"
    ]
@@ -204,7 +205,7 @@
     "uk": "Тернопільська область",
     "en": "Ternopil region"
    },
-   "source": "oe_data",
+   "source": null,
    "updatedAt": "2026-12-27T22:00:38Z",
    "days": [
     "2026-12-28"
@@ -228,7 +229,7 @@
     "uk": "Волинська область",
     "en": "Volyn region"
    },
-   "source": "svitlobot",
+   "source": null,
    "updatedAt": "2026-12-28T17:42:40Z",
    "days": [
     "2026-12-28"
@@ -267,8 +268,8 @@
     "uk": "Житомирська область",
     "en": "Zhytomyr region"
    },
-   "source": "oe_data",
-   "updatedAt": "2026-12-28T18:07:37Z",
+   "source": "svitlobot",
+   "updatedAt": "2026-12-28T18:42:40Z",
    "days": [
     "2026-12-28"
    ]
