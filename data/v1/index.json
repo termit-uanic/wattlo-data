@@ -91,7 +91,7 @@
     "uk": "Чернігівська область",
     "en": "Chernihiv region"
    },
-   "source": null,
+   "source": "oe_data",
    "updatedAt": "2026-12-28T22:14:41Z",
    "days": [
     "2026-12-29"
@@ -104,7 +104,7 @@
     "en": "Chernivtsi region"
    },
    "source": "svitlobot",
-   "updatedAt": "2026-12-28T23:21:40Z",
+   "updatedAt": "2026-12-28T23:28:50Z",
    "days": [
     "2026-12-28",
     "2026-12-29"
@@ -116,7 +116,7 @@
     "uk": "Івано-Франківська область",
     "en": "Ivano-Frankivsk region"
    },
-   "source": null,
+   "source": "oe_data",
    "updatedAt": "2026-12-28T22:21:38Z",
    "days": [
     "2026-12-29"
@@ -169,7 +169,7 @@
     "uk": "Миколаївська область",
     "en": "Mykolaiv region"
    },
-   "source": null,
+   "source": "svitlobot",
    "updatedAt": "2026-12-28T22:49:36Z",
    "days": [
     "2026-12-28",
@@ -195,7 +195,7 @@
     "en": "Sumy region"
    },
    "source": "svitlobot",
-   "updatedAt": "2026-12-28T23:21:40Z",
+   "updatedAt": "2026-12-28T23:28:50Z",
    "days": [
     "2026-12-28",
     "2026-12-29"
@@ -207,7 +207,7 @@
     "uk": "Тернопільська область",
     "en": "Ternopil region"
    },
-   "source": null,
+   "source": "svitlobot",
    "updatedAt": "2026-12-28T22:07:39Z",
    "days": [
     "2026-12-28",
@@ -233,7 +233,7 @@
     "en": "Volyn region"
    },
    "source": "svitlobot",
-   "updatedAt": "2026-12-28T23:21:40Z",
+   "updatedAt": "2026-12-28T23:28:50Z",
    "days": [
     "2026-12-28",
     "2026-12-29"
