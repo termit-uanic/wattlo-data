@@ -55,7 +55,7 @@
     "uk": "Одеська область",
     "en": "Odesa region"
    },
-   "source": null,
+   "source": "dtek_data",
    "updatedAt": "2026-12-27T22:14:37Z",
    "days": [
     "2026-12-28",
@@ -104,7 +104,7 @@
     "uk": "Чернівецька область",
     "en": "Chernivtsi region"
    },
-   "source": null,
+   "source": "svitlobot",
    "updatedAt": "2026-12-28T02:14:36Z",
    "days": [
     "2026-12-28"
@@ -116,8 +116,8 @@
     "uk": "Івано-Франківська область",
     "en": "Ivano-Frankivsk region"
    },
-   "source": "svitlobot",
-   "updatedAt": "2026-12-28T03:14:41Z",
+   "source": "oe_data",
+   "updatedAt": "2026-12-28T03:21:40Z",
    "days": [
     "2026-12-28"
    ]
@@ -128,7 +128,7 @@
     "uk": "Хмельницька область",
     "en": "Khmelnytskyi region"
    },
-   "source": null,
+   "source": "oe_data",
    "updatedAt": "2026-12-27T22:00:38Z",
    "days": [
     "2026-12-28"
@@ -168,7 +168,7 @@
     "uk": "Миколаївська область",
     "en": "Mykolaiv region"
    },
-   "source": null,
+   "source": "svitlobot",
    "updatedAt": "2026-12-27T22:07:38Z",
    "days": [
     "2026-12-28"
@@ -193,7 +193,7 @@
     "en": "Sumy region"
    },
    "source": "svitlobot",
-   "updatedAt": "2026-12-28T03:14:41Z",
+   "updatedAt": "2026-12-28T03:21:40Z",
    "days": [
     "2026-12-28"
    ]
@@ -204,7 +204,7 @@
     "uk": "Тернопільська область",
     "en": "Ternopil region"
    },
-   "source": null,
+   "source": "oe_data",
    "updatedAt": "2026-12-27T22:00:38Z",
    "days": [
     "2026-12-28"
@@ -216,7 +216,7 @@
     "uk": "Вінницька область",
     "en": "Vinnytsia region"
    },
-   "source": null,
+   "source": "voe_data",
    "updatedAt": "2026-12-27T22:21:39Z",
    "days": [
     "2026-12-28"
@@ -228,7 +228,7 @@
     "uk": "Волинська область",
     "en": "Volyn region"
    },
-   "source": null,
+   "source": "svitlobot",
    "updatedAt": "2026-12-27T22:07:38Z",
    "days": [
     "2026-12-28"
