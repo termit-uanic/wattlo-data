@@ -105,7 +105,7 @@
     "en": "Chernivtsi region"
    },
    "source": "svitlobot",
-   "updatedAt": "2026-12-28T08:56:36Z",
+   "updatedAt": "2026-12-28T13:42:38Z",
    "days": [
     "2026-12-28"
    ]
@@ -193,7 +193,7 @@
     "en": "Sumy region"
    },
    "source": "svitlobot",
-   "updatedAt": "2026-12-28T09:07:42Z",
+   "updatedAt": "2026-12-28T13:42:38Z",
    "days": [
     "2026-12-28"
    ]
@@ -204,7 +204,7 @@
     "uk": "Тернопільська область",
     "en": "Ternopil region"
    },
-   "source": "oe_data",
+   "source": null,
    "updatedAt": "2026-12-27T22:00:38Z",
    "days": [
     "2026-12-28"
@@ -228,7 +228,7 @@
     "uk": "Волинська область",
     "en": "Volyn region"
    },
-   "source": "svitlobot",
+   "source": null,
    "updatedAt": "2026-12-28T13:21:41Z",
    "days": [
     "2026-12-28"
