@@ -20,9 +20,8 @@
     "en": "Kharkiv region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-28T19:35:50Z",
+   "updatedAt": "2026-12-28T22:14:41Z",
    "days": [
-    "2026-12-28",
     "2026-12-29"
    ]
   },
@@ -69,9 +68,8 @@
     "en": "Kyiv region"
    },
    "source": "dtek_data",
-   "updatedAt": "2026-12-28T21:28:42Z",
+   "updatedAt": "2026-12-28T22:14:41Z",
    "days": [
-    "2026-12-28",
     "2026-12-29"
    ]
   },
@@ -94,7 +92,7 @@
     "en": "Chernihiv region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-28T22:07:39Z",
+   "updatedAt": "2026-12-28T22:14:41Z",
    "days": [
     "2026-12-29"
    ]
@@ -105,7 +103,7 @@
     "uk": "Чернівецька область",
     "en": "Chernivtsi region"
    },
-   "source": "svitlobot",
+   "source": null,
    "updatedAt": "2026-12-28T20:49:37Z",
    "days": [
     "2026-12-28",
@@ -118,9 +116,10 @@
     "uk": "Івано-Франківська область",
     "en": "Ivano-Frankivsk region"
    },
-   "source": "oe_data",
-   "updatedAt": "2026-12-28T22:07:39Z",
+   "source": "svitlobot",
+   "updatedAt": "2026-12-28T22:14:41Z",
    "days": [
+    "2026-12-28",
     "2026-12-29"
    ]
   },
@@ -172,7 +171,7 @@
     "en": "Mykolaiv region"
    },
    "source": "svitlobot",
-   "updatedAt": "2026-12-28T20:49:37Z",
+   "updatedAt": "2026-12-28T22:14:41Z",
    "days": [
     "2026-12-28",
     "2026-12-29"
@@ -196,7 +195,7 @@
     "uk": "Сумська область",
     "en": "Sumy region"
    },
-   "source": "svitlobot",
+   "source": null,
    "updatedAt": "2026-12-28T19:42:57Z",
    "days": [
     "2026-12-28",
@@ -209,7 +208,7 @@
     "uk": "Тернопільська область",
     "en": "Ternopil region"
    },
-   "source": "svitlobot",
+   "source": null,
    "updatedAt": "2026-12-28T22:07:39Z",
    "days": [
     "2026-12-28",
@@ -235,7 +234,7 @@
     "en": "Volyn region"
    },
    "source": "svitlobot",
-   "updatedAt": "2026-12-28T20:49:37Z",
+   "updatedAt": "2026-12-28T22:14:41Z",
    "days": [
     "2026-12-28",
     "2026-12-29"
@@ -262,8 +261,8 @@
     "uk": "Запорізька область",
     "en": "Zaporizhzhia region"
    },
-   "source": "oe_data",
-   "updatedAt": "2026-12-28T19:42:57Z",
+   "source": "svitlobot",
+   "updatedAt": "2026-12-28T22:14:41Z",
    "days": [
     "2026-12-28",
     "2026-12-29"
@@ -287,7 +286,7 @@
     "uk": "Київ",
     "en": "Kyiv city"
    },
-   "source": "svitlobot",
+   "source": null,
    "updatedAt": "2026-12-28T22:07:39Z",
    "days": [
     "2026-12-28",
