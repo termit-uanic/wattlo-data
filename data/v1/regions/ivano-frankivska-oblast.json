@@ -19,20 +19,20 @@
   "6.1",
   "6.2"
  ],
- "source": "svitlobot",
+ "source": "oe_data",
  "sources": [
   {
    "id": "oe_data",
    "name": "OE_OUTAGE_DATA (GitHub)",
    "url": "https://github.com/yaroslav2901/OE_OUTAGE_DATA",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
+   "ok": true
   },
   {
    "id": "svitlobot",
    "name": "Світлобот / Svitlobot (svitlobot.in.ua, CC BY 4.0)",
    "url": "https://github.com/Svitlobot-official/timetables",
-   "ok": true
+   "ok": true,
+   "agreement": 1.0
   }
  ],
  "days": {
@@ -45,11 +45,12 @@
    "3.2": "000000000000000000000000000000000000000000000000",
    "4.1": "000000000000000000000000000000000000000000000000",
    "4.2": "000000000000000000000000000000000000000000000000",
+   "5.1": "000000000000000000000000000000000000000000000000",
    "5.2": "000000000000000000000000000000000000000000000000",
    "6.1": "000000000000000000000000000000000000000000000000",
    "6.2": "000000000000000000000000000000000000000000000000"
   }
  },
- "updatedAt": "2026-12-28T20:21:39Z",
+ "updatedAt": "2026-12-28T20:28:39Z",
  "attribution": "Schedules are collected from public sources (listed in 'sources'); the operators publish the official ones. Wattlo is not an official service."
 }
