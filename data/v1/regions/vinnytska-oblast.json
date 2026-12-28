@@ -19,13 +19,14 @@
   "6.1",
   "6.2"
  ],
- "source": "voe_data",
+ "source": null,
  "sources": [
   {
    "id": "voe_data",
    "name": "gpv-voe-vinnytsia (GitHub)",
    "url": "https://github.com/vn-progr/gpv-voe-vinnytsia",
-   "ok": true
+   "ok": false,
+   "error": "HTTPError: HTTP Error 503: Backend.max_conn reached"
   },
   {
    "id": "svitlobot",
