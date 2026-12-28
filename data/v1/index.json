@@ -68,8 +68,8 @@
     "uk": "Київська область",
     "en": "Kyiv region"
    },
-   "source": "svitlobot",
-   "updatedAt": "2026-12-28T17:35:39Z",
+   "source": "dtek_data",
+   "updatedAt": "2026-12-28T17:42:40Z",
    "days": [
     "2026-12-28"
    ]
@@ -92,7 +92,7 @@
     "uk": "Чернігівська область",
     "en": "Chernihiv region"
    },
-   "source": "svitlobot",
+   "source": "oe_data",
    "updatedAt": "2026-12-28T04:28:47Z",
    "days": [
     "2026-12-28"
@@ -105,7 +105,7 @@
     "en": "Chernivtsi region"
    },
    "source": "svitlobot",
-   "updatedAt": "2026-12-28T17:35:39Z",
+   "updatedAt": "2026-12-28T17:42:40Z",
    "days": [
     "2026-12-28"
    ]
@@ -193,7 +193,7 @@
     "en": "Sumy region"
    },
    "source": "svitlobot",
-   "updatedAt": "2026-12-28T17:35:39Z",
+   "updatedAt": "2026-12-28T17:42:40Z",
    "days": [
     "2026-12-28"
    ]
@@ -216,8 +216,8 @@
     "uk": "Вінницька область",
     "en": "Vinnytsia region"
    },
-   "source": "svitlobot",
-   "updatedAt": "2026-12-28T17:35:39Z",
+   "source": "voe_data",
+   "updatedAt": "2026-12-28T17:42:40Z",
    "days": [
     "2026-12-28"
    ]
@@ -229,7 +229,7 @@
     "en": "Volyn region"
    },
    "source": "svitlobot",
-   "updatedAt": "2026-12-28T16:35:47Z",
+   "updatedAt": "2026-12-28T17:42:40Z",
    "days": [
     "2026-12-28"
    ]
