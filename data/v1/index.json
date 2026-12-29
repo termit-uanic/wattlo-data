@@ -145,7 +145,7 @@
     "en": "Kirovohrad region"
    },
    "source": "telegram",
-   "updatedAt": "2026-12-29T19:42:40Z",
+   "updatedAt": "2026-12-29T20:14:38Z",
    "days": [
     "2026-12-26",
     "2026-12-27",
@@ -213,9 +213,10 @@
     "en": "Ternopil region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-29T03:42:39Z",
+   "updatedAt": "2026-12-29T20:14:38Z",
    "days": [
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-30"
    ]
   },
   {
@@ -265,7 +266,7 @@
     "en": "Zaporizhzhia region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-29T19:56:40Z",
+   "updatedAt": "2026-12-29T20:14:38Z",
    "days": [
     "2026-12-29",
     "2026-12-30"
