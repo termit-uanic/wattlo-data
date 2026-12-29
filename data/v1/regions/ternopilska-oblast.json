@@ -33,8 +33,9 @@
    "id": "svitlobot",
    "name": "Світлобот / Svitlobot (svitlobot.in.ua, CC BY 4.0)",
    "url": "https://github.com/Svitlobot-official/timetables",
-   "ok": true,
-   "agreement": 1.0
+   "ok": false,
+   "error": "file not updated since 2026-12-27T22:30:41+02:00",
+   "noSchedule": true
   }
  ],
  "days": {
