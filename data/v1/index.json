@@ -31,11 +31,9 @@
     "uk": "Дніпропетровська область (ДнЕМ)",
     "en": "Dnipropetrovsk region (DnEM)"
    },
-   "source": "svitlobot",
-   "updatedAt": "2026-12-30T06:07:49Z",
+   "source": "dtek_data",
+   "updatedAt": "2026-12-30T07:00:40Z",
    "days": [
-    "2026-12-28",
-    "2026-12-29",
     "2026-12-30"
    ]
   },
@@ -294,11 +292,9 @@
     "uk": "Київ",
     "en": "Kyiv city"
    },
-   "source": "svitlobot",
-   "updatedAt": "2026-12-29T23:07:36Z",
+   "source": "dtek_data",
+   "updatedAt": "2026-12-30T07:00:40Z",
    "days": [
-    "2026-12-28",
-    "2026-12-29",
     "2026-12-30"
    ]
   }
