@@ -8,9 +8,10 @@
     "en": "Poltava region"
    },
    "source": "poe",
-   "updatedAt": "2026-12-30T06:49:41Z",
+   "updatedAt": "2026-12-30T21:21:39Z",
    "days": [
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
    ]
   },
   {
@@ -70,7 +71,7 @@
     "en": "Kyiv region"
    },
    "source": "dtek_data",
-   "updatedAt": "2026-12-30T14:49:56Z",
+   "updatedAt": "2026-12-30T21:21:39Z",
    "days": [
     "2026-12-30"
    ]
