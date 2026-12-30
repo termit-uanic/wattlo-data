@@ -293,7 +293,7 @@
     "en": "Zhytomyr region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-30T22:14:41Z",
+   "updatedAt": "2026-12-30T22:35:39Z",
    "days": [
     "2026-12-31"
    ]
@@ -304,7 +304,7 @@
     "uk": "Київ",
     "en": "Kyiv city"
    },
-   "source": "dtek_data",
+   "source": "yasno",
    "updatedAt": "2026-12-30T22:28:36Z",
    "days": [
     "2026-12-31"
