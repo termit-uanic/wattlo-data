@@ -34,12 +34,9 @@
     "uk": "Дніпропетровська область (ДнЕМ)",
     "en": "Dnipropetrovsk region (DnEM)"
    },
-   "source": "svitlobot",
-   "updatedAt": "2026-12-30T22:07:38Z",
+   "source": "dtek_data",
+   "updatedAt": "2026-12-30T22:14:41Z",
    "days": [
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
     "2026-12-31"
    ]
   },
@@ -297,9 +294,8 @@
     "en": "Zhytomyr region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-30T21:35:37Z",
+   "updatedAt": "2026-12-30T22:14:41Z",
    "days": [
-    "2026-12-30",
     "2026-12-31"
    ]
   },
