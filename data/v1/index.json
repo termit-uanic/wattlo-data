@@ -57,11 +57,9 @@
     "uk": "Одеська область",
     "en": "Odesa region"
    },
-   "source": "svitlobot",
-   "updatedAt": "2026-12-30T05:56:36Z",
+   "source": "dtek_data",
+   "updatedAt": "2026-12-30T07:07:40Z",
    "days": [
-    "2026-12-28",
-    "2026-12-29",
     "2026-12-30"
    ]
   },
@@ -71,11 +69,9 @@
     "uk": "Київська область",
     "en": "Kyiv region"
    },
-   "source": "svitlobot",
-   "updatedAt": "2026-12-30T06:28:39Z",
+   "source": "dtek_data",
+   "updatedAt": "2026-12-30T07:07:40Z",
    "days": [
-    "2026-12-28",
-    "2026-12-29",
     "2026-12-30"
    ]
   },
