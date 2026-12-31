@@ -74,7 +74,7 @@
     "en": "Kyiv region"
    },
    "source": "dtek_data",
-   "updatedAt": "2026-12-31T17:49:33Z",
+   "updatedAt": "2026-12-31T18:42:35Z",
    "days": [
     "2026-12-31",
     "2027-01-01"
@@ -99,9 +99,10 @@
     "en": "Chernihiv region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-31T16:28:38Z",
+   "updatedAt": "2026-12-31T18:42:35Z",
    "days": [
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
    ]
   },
   {
