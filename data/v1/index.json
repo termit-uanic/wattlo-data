@@ -75,7 +75,7 @@
     "en": "Kyiv region"
    },
    "source": "dtek_data",
-   "updatedAt": "2026-12-31T20:56:37Z",
+   "updatedAt": "2026-12-31T21:49:36Z",
    "days": [
     "2026-12-31",
     "2027-01-01"
@@ -155,9 +155,8 @@
     "en": "Kirovohrad region"
    },
    "source": "telegram",
-   "updatedAt": "2026-12-31T21:42:38Z",
+   "updatedAt": "2026-12-31T21:49:36Z",
    "days": [
-    "2026-12-29",
     "2026-12-30",
     "2026-12-31",
     "2027-01-01"
@@ -209,7 +208,7 @@
     "en": "Sumy region"
    },
    "source": "svitlobot",
-   "updatedAt": "2026-12-31T19:56:34Z",
+   "updatedAt": "2026-12-31T21:49:36Z",
    "days": [
     "2026-12-28",
     "2026-12-29",
@@ -279,7 +278,7 @@
     "en": "Zaporizhzhia region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-31T20:42:52Z",
+   "updatedAt": "2026-12-31T21:49:36Z",
    "days": [
     "2026-12-31",
     "2027-01-01"
@@ -292,7 +291,7 @@
     "en": "Zhytomyr region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-31T20:07:37Z",
+   "updatedAt": "2026-12-31T21:49:36Z",
    "days": [
     "2026-12-31",
     "2027-01-01"
