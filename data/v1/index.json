@@ -8,7 +8,7 @@
     "en": "Poltava region"
    },
    "source": "poe",
-   "updatedAt": "2026-12-31T13:07:36Z",
+   "updatedAt": "2026-12-31T14:56:37Z",
    "days": [
     "2026-12-31"
    ]
@@ -71,7 +71,7 @@
     "en": "Kyiv region"
    },
    "source": "dtek_data",
-   "updatedAt": "2026-12-31T14:28:35Z",
+   "updatedAt": "2026-12-31T14:56:37Z",
    "days": [
     "2026-12-31"
    ]
@@ -95,7 +95,7 @@
     "en": "Chernihiv region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-31T13:14:36Z",
+   "updatedAt": "2026-12-31T14:56:37Z",
    "days": [
     "2026-12-31"
    ]
@@ -149,7 +149,7 @@
     "en": "Kirovohrad region"
    },
    "source": "telegram",
-   "updatedAt": "2026-12-31T13:07:36Z",
+   "updatedAt": "2026-12-31T14:56:37Z",
    "days": [
     "2026-12-29",
     "2026-12-30",
@@ -202,7 +202,7 @@
     "en": "Sumy region"
    },
    "source": "svitlobot",
-   "updatedAt": "2026-12-31T13:21:39Z",
+   "updatedAt": "2026-12-31T14:56:37Z",
    "days": [
     "2026-12-28",
     "2026-12-29",
@@ -283,7 +283,7 @@
     "en": "Zhytomyr region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-31T14:07:34Z",
+   "updatedAt": "2026-12-31T14:56:37Z",
    "days": [
     "2026-12-31"
    ]
