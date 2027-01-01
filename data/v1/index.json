@@ -46,9 +46,10 @@
     "en": "Dnipro (CEK)"
    },
    "source": "yasno",
-   "updatedAt": "2027-01-01T03:28:51Z",
+   "updatedAt": "2027-01-01T18:14:34Z",
    "days": [
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
    ]
   },
   {
@@ -279,7 +280,7 @@
     "en": "Zaporizhzhia region"
    },
    "source": "oe_data",
-   "updatedAt": "2027-01-01T14:56:33Z",
+   "updatedAt": "2027-01-01T18:14:34Z",
    "days": [
     "2027-01-01"
    ]
