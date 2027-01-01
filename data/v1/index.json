@@ -101,9 +101,10 @@
     "en": "Chernihiv region"
    },
    "source": "oe_data",
-   "updatedAt": "2026-12-31T22:14:36Z",
+   "updatedAt": "2027-01-01T18:28:34Z",
    "days": [
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
    ]
   },
   {
@@ -280,9 +281,10 @@
     "en": "Zaporizhzhia region"
    },
    "source": "oe_data",
-   "updatedAt": "2027-01-01T18:14:34Z",
+   "updatedAt": "2027-01-01T18:28:34Z",
    "days": [
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
    ]
   },
   {
