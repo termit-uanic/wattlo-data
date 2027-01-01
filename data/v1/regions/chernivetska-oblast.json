@@ -19,13 +19,15 @@
   "11",
   "12"
  ],
- "source": "svitlobot",
+ "source": null,
  "sources": [
   {
    "id": "svitlobot",
    "name": "Світлобот / Svitlobot (svitlobot.in.ua, CC BY 4.0)",
    "url": "https://github.com/Svitlobot-official/timetables",
-   "ok": true
+   "ok": false,
+   "error": "file not updated since 2026-12-30T07:06:35+02:00",
+   "noSchedule": true
   }
  ],
  "days": {
