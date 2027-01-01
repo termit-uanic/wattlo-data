@@ -32,7 +32,7 @@
    "name": "Світлобот / Svitlobot (svitlobot.in.ua, CC BY 4.0)",
    "url": "https://github.com/Svitlobot-official/timetables",
    "ok": true,
-   "agreement": 1.0
+   "agreement": 0.917
   }
  ],
  "days": {
@@ -48,9 +48,9 @@
    "5.1": "000000000000000000000000000000000000000000001111",
    "5.2": "000000000000000000000000000000000000000000001111",
    "6.1": "000000000000000000000001111111000000011111110000",
-   "6.2": "000000000000000000000000000000000000011111110000"
+   "6.2": "000000000000000000000000000000000000000000000000"
   }
  },
- "updatedAt": "2027-01-01T13:00:34Z",
+ "updatedAt": "2027-01-01T16:21:52Z",
  "attribution": "Schedules are collected from public sources (listed in 'sources'); the operators publish the official ones. Wattlo is not an official service."
 }
