@@ -20,9 +20,8 @@
     "en": "Kharkiv region"
    },
    "source": "oe_data",
-   "updatedAt": "2027-01-01T17:42:36Z",
+   "updatedAt": "2027-01-01T22:14:34Z",
    "days": [
-    "2027-01-01",
     "2027-01-02"
    ]
   },
@@ -73,9 +72,8 @@
     "en": "Kyiv region"
    },
    "source": "dtek_data",
-   "updatedAt": "2027-01-01T21:49:49Z",
+   "updatedAt": "2027-01-01T22:14:34Z",
    "days": [
-    "2027-01-01",
     "2027-01-02"
    ]
   },
@@ -86,9 +84,8 @@
     "en": "Cherkasy region"
    },
    "source": "oe_data",
-   "updatedAt": "2027-01-01T17:42:36Z",
+   "updatedAt": "2027-01-01T22:14:34Z",
    "days": [
-    "2027-01-01",
     "2027-01-02"
    ]
   },
@@ -291,9 +288,8 @@
     "en": "Zhytomyr region"
    },
    "source": "oe_data",
-   "updatedAt": "2027-01-01T21:56:34Z",
+   "updatedAt": "2027-01-01T22:14:34Z",
    "days": [
-    "2027-01-01",
     "2027-01-02"
    ]
   },
