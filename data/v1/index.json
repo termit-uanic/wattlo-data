@@ -43,9 +43,14 @@
     "uk": "Дніпро (ЦЕК)",
     "en": "Dnipro (CEK)"
    },
-   "source": "yasno",
-   "updatedAt": "2027-01-01T22:07:34Z",
+   "source": "svitlobot",
+   "updatedAt": "2027-01-02T10:21:36Z",
    "days": [
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
     "2027-01-02"
    ]
   },
@@ -96,7 +101,7 @@
     "en": "Chernihiv region"
    },
    "source": "oe_data",
-   "updatedAt": "2027-01-02T08:35:33Z",
+   "updatedAt": "2027-01-02T10:21:36Z",
    "days": [
     "2027-01-02"
    ]
@@ -288,7 +293,7 @@
     "en": "Zhytomyr region"
    },
    "source": "oe_data",
-   "updatedAt": "2027-01-02T09:35:35Z",
+   "updatedAt": "2027-01-02T10:21:36Z",
    "days": [
     "2027-01-02"
    ]
@@ -300,7 +305,7 @@
     "en": "Kyiv city"
    },
    "source": "yasno",
-   "updatedAt": "2027-01-02T07:56:34Z",
+   "updatedAt": "2027-01-02T10:21:36Z",
    "days": [
     "2027-01-02"
    ]
